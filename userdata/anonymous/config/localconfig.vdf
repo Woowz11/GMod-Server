@@ -1,0 +1,56 @@
+"UserLocalConfigStore"
+{
+	"AppInfoChangeNumber"		"29804950"
+	"Software"
+	{
+		"Valve"
+		{
+			"Steam"
+			{
+				"apps"
+				{
+					"4020"
+					{
+						"LastPlayed"		"1751143219"
+					}
+				}
+			}
+		}
+	}
+	"depots"
+	{
+		"1004"
+		{
+			"CDN"
+			{
+				"edgenext.cdn.steampipe.steamcontent.com"
+				{
+					"token"		""
+					"Expires"		"1751154021"
+				}
+			}
+		}
+		"4021"
+		{
+			"CDN"
+			{
+				"edgenext.cdn.steampipe.steamcontent.com"
+				{
+					"token"		""
+					"Expires"		"1751154034"
+				}
+			}
+		}
+		"4022"
+		{
+			"CDN"
+			{
+				"edgenext.cdn.steampipe.steamcontent.com"
+				{
+					"token"		""
+					"Expires"		"1751154231"
+				}
+			}
+		}
+	}
+}

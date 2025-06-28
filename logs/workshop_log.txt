@@ -1,0 +1,5 @@
+
+
+[2025-06-28 23:39:26] Client version: 1747702063
+[2025-06-28 23:39:26] Loading workshop items for 0 installed apps for user [a:1:4169205946]:
+[2025-06-28 23:40:23] [AppID 4020] Loaded workshop items in "W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\workshop" (0 installed, 0 needed)

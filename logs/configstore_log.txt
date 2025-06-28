@@ -1,0 +1,28 @@
+
+
+[2025-06-28 23:38:53] Client version: 1747702063
+[2025-06-28 23:38:53] Failed to read store 'install' from 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\config\config.vdf.tmp'
+[2025-06-28 23:38:53] Failed to read store 'install' from 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\config\config.vdf.tmp'
+[2025-06-28 23:38:53] Failed to read store 'install' from 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\config\config.vdf.tmp'
+[2025-06-28 23:38:54] Flushed store 'install' to 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\config\config.vdf'
+[2025-06-28 23:39:11] Loaded store 'install' from 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\config\config.vdf' successfully
+[2025-06-28 23:39:22] Flushed store 'install' to 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\config\config.vdf'
+[2025-06-28 23:39:25] Failed to read store 'userlocal' from 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\userdata\anonymous\config\localconfig.vdf.tmp'
+[2025-06-28 23:39:26] Flushed store 'install' to 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\config\config.vdf'
+[2025-06-28 23:39:27] Flushed store 'userlocal' to 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\userdata\anonymous\config\localconfig.vdf'
+[2025-06-28 23:40:24] Flushed store 'userlocal' to 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\userdata\anonymous\config\localconfig.vdf'
+[2025-06-28 23:40:24] Flushed store 'install' to 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\config\config.vdf'
+[2025-06-28 23:40:25] Flushed store 'userlocal' to 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\userdata\anonymous\config\localconfig.vdf'
+[2025-06-28 23:40:25] Flushed store 'install' to 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\config\config.vdf'
+[2025-06-28 23:40:38] Flushed store 'userlocal' to 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\userdata\anonymous\config\localconfig.vdf'
+[2025-06-28 23:40:55] Loaded store 'install' from 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\config\config.vdf' successfully
+[2025-06-28 23:40:55] Flushed store 'install' to 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\config\config.vdf'
+[2025-06-28 23:41:25] Flushed store 'install' to 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\config\config.vdf'
+[2025-06-28 23:41:55] Flushed store 'install' to 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\config\config.vdf'
+[2025-06-28 23:42:25] Flushed store 'install' to 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\config\config.vdf'
+[2025-06-28 23:42:56] Flushed store 'install' to 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\config\config.vdf'
+[2025-06-28 23:43:26] Flushed store 'install' to 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\config\config.vdf'
+[2025-06-28 23:43:55] Flushed store 'userlocal' to 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\userdata\anonymous\config\localconfig.vdf'
+[2025-06-28 23:43:56] Flushed store 'install' to 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\config\config.vdf'
+[2025-06-28 23:44:26] Flushed store 'install' to 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\config\config.vdf'
+[2025-06-28 23:44:34] Flushed store 'install' to 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\config\config.vdf'
