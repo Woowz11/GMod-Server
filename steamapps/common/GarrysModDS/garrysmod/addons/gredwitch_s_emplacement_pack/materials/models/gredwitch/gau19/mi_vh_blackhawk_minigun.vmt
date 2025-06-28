@@ -1,0 +1,16 @@
+"VertexLitGeneric"
+{
+	$basetexture			"models/gredwitch/gau19/T_VH_BlackHawk_Minigun_A"
+	$bumpmap				"models/gredwitch/gau19/T_VH_BlackHawk_Minigun_N"
+
+    // $envmap 					"env_cubemap"
+    $normalmapalphaenvmapmask 	1
+    $envmaptint 				"[0.20 0.20 0.20]"
+
+    $phong 						1
+    $phongfresnelranges 		"[0.25 0.58 8]"
+    $phongtint 					"[1 0.99 0.79]"
+    $phongexponent 				31
+    $phongboost 				8
+    $phongalbedoboost 			1
+}

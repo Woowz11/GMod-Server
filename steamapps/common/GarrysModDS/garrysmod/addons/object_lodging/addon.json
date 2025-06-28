@@ -1,0 +1,13 @@
+{
+  "title": "Object Lodging",
+  "type": "effects",
+  "tags": [
+    "realism",
+    "roleplay",
+    "movie"
+  ],
+  "ignore": [
+    "data/decentvehicle/gm_somwertx.txt",
+    "scripts/soundscapes_gm_somwertx.txt"
+  ]
+}
