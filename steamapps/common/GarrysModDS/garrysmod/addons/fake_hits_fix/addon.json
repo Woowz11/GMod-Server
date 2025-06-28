@@ -1,0 +1,17 @@
+{
+  "title": "Fake hits fix",
+  "type": "effects",
+  "tags": [
+    "fun",
+    "realism"
+  ],
+  "ignore": [
+    "wtf.txt",
+    "patch_notes.txt",
+    "config_convert/*",
+    "gamemodes*",
+    "unused/*",
+    "*.qc",
+    "*.smd"
+  ]
+}

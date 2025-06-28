@@ -1,0 +1,19 @@
+{
+  "title": "ARC9 Weapon Base",
+  "type": "weapon",
+  "tags": [
+    "fun",
+    "roleplay",
+    "realism"
+  ],
+  "ignore": [
+    ".stuff*",
+    ".gitat*",
+    "*vscode*",
+    "wank*",
+    "*.py",
+    "workfolder/*",
+    "sound_workfiles*",
+    "*selector.jpg"
+  ]
+}
