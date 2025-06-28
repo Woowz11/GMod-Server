@@ -9,3 +9,30 @@
 [2025-06-29 00:11:57] Loaded store 'install' from 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\config\config.vdf' successfully
 [2025-06-29 00:12:12] Flushed store 'install' to 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\config\config.vdf'
 [2025-06-29 00:12:12] Flushed store 'install' to 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\config\config.vdf'
+
+
+[2025-06-29 00:27:43] Client version: no bootstrapper found
+[2025-06-29 00:27:43] Loaded store 'install' from 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\config\config.vdf' successfully
+
+
+[2025-06-29 00:27:45] Client version: no bootstrapper found
+[2025-06-29 00:27:45] Loaded store 'install' from 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\config\config.vdf' successfully
+
+
+[2025-06-29 00:29:59] Client version: no bootstrapper found
+[2025-06-29 00:29:59] Loaded store 'install' from 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\config\config.vdf' successfully
+
+
+[2025-06-29 00:30:01] Client version: no bootstrapper found
+[2025-06-29 00:30:01] Loaded store 'install' from 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\config\config.vdf' successfully
+[2025-06-29 00:30:19] Flushed store 'install' to 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\config\config.vdf'
+
+
+[2025-06-29 00:32:32] Client version: no bootstrapper found
+[2025-06-29 00:32:32] Loaded store 'install' from 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\config\config.vdf' successfully
+
+
+[2025-06-29 00:32:34] Client version: no bootstrapper found
+[2025-06-29 00:32:34] Loaded store 'install' from 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\config\config.vdf' successfully
+[2025-06-29 00:32:48] Flushed store 'install' to 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\config\config.vdf'
+[2025-06-29 00:32:52] Flushed store 'install' to 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\config\config.vdf'
