@@ -26,3 +26,4 @@
 [2025-06-28 23:43:56] Flushed store 'install' to 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\config\config.vdf'
 [2025-06-28 23:44:26] Flushed store 'install' to 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\config\config.vdf'
 [2025-06-28 23:44:34] Flushed store 'install' to 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\config\config.vdf'
+[2025-06-28 23:55:22] Flushed store 'userlocal' to 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\userdata\anonymous\config\localconfig.vdf'

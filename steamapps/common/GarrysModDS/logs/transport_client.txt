@@ -1,0 +1,4 @@
+
+
+[2025-06-29 00:11:47] Client version: no bootstrapper found
+[2025-06-29 00:11:47] WebUITransport: Shutting down

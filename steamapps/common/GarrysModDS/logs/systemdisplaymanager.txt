@@ -1,0 +1,8 @@
+
+
+[2025-06-29 00:11:46] Client version: no bootstrapper found
+[2025-06-29 00:11:46] Initialized system displaymanager: default
+
+
+[2025-06-29 00:11:57] Client version: no bootstrapper found
+[2025-06-29 00:11:57] Initialized system displaymanager: default

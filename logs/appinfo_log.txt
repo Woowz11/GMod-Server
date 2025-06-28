@@ -24,3 +24,7 @@
 [2025-06-28 23:40:23] UpdatesJob: finished OK, apps updated 1 (3 KB), packages updated 0 (0 KB)
 [2025-06-28 23:40:28] ThreadedWriteToDisk: writing appinfo cache to: W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server/appcache/appinfo.vdf
 [2025-06-28 23:40:28] App cache write succeeded W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server/appcache/appinfo.vdf (740 apps, 2213 KB) in 63 ms
+[2025-06-28 23:55:21] Packages changed: force all
+[2025-06-28 23:55:21] Change number 29804950->29805042, apps: 0/68, packages: 0/0
+[2025-06-28 23:55:21] Requesting 0 apps, 1 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2025-06-28 23:55:22] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)

@@ -1,0 +1,11 @@
+
+
+[2025-06-29 00:11:46] Client version: no bootstrapper found
+[2025-06-29 00:11:46] Failed to read store 'install' from 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\config\config.vdf.tmp'
+[2025-06-29 00:11:47] Flushed store 'install' to 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\config\config.vdf'
+
+
+[2025-06-29 00:11:57] Client version: no bootstrapper found
+[2025-06-29 00:11:57] Loaded store 'install' from 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\config\config.vdf' successfully
+[2025-06-29 00:12:12] Flushed store 'install' to 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\config\config.vdf'
+[2025-06-29 00:12:12] Flushed store 'install' to 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\config\config.vdf'
