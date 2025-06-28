@@ -1,0 +1,14 @@
+"VertexLitGeneric"
+{
+	"$basetexture"	"models\weapons\v_arccw_go\atts\lens"
+	"$bumpmap"	"effects/arc9/glass_nm"
+	"$translucent" 	"1"
+	
+	"Proxies"
+	{
+		"arc9_scope_alpha"
+		{
+			"resultVar" "$envmaptint"
+		}
+	}
+}
