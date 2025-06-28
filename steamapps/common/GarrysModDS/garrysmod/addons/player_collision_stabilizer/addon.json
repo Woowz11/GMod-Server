@@ -1,0 +1,13 @@
+{
+  "title": "Player Collision Stabilizer",
+  "type": "tool",
+  "tags": [
+    "build",
+    "fun",
+    "realism"
+  ],
+  "ignore": [
+    "*.md",
+    "*.fgd"
+  ]
+}

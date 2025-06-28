@@ -1,0 +1,14 @@
+{
+  "title": "Realtime Player Updater",
+  "type": "tool",
+  "tags": [
+    "fun",
+    "build",
+    "roleplay"
+  ],
+  "ignore": [
+    "*.yue",
+    ".gitattributes",
+    "*.md"
+  ]
+}

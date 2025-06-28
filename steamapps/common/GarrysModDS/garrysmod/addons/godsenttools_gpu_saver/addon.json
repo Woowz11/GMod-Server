@@ -1,0 +1,13 @@
+{
+  "title": "GodSentTools GPU Saver",
+  "type": "tool",
+  "tags": [
+    "scenic",
+    "build"
+  ],
+  "ignore": [
+    "icon.png",
+    "icon.jpg",
+    "demo.png"
+  ]
+}
