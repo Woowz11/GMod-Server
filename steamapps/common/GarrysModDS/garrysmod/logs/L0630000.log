@@ -1,0 +1,30 @@
+L 06/30/2025 - 23:30:33: Log file started (file "logs\L0630000.log") (game "garrysmod") (version "9680")
+L 06/30/2025 - 23:30:33: server_cvar: "sv_noclipspeed" "8"
+L 06/30/2025 - 23:30:33: server_cvar: "sv_noclipaccelerate" "8"
+L 06/30/2025 - 23:30:33: server_cvar: "sv_cheats" "1"
+L 06/30/2025 - 23:30:33: server_cvar: "sbox_godmode" "1"
+L 06/30/2025 - 23:30:33: server_cvar: "sbox_maxprops" "999"
+L 06/30/2025 - 23:30:33: server_cvar: "sbox_maxragdolls" "999"
+L 06/30/2025 - 23:30:33: server_cvar: "sbox_maxnpcs" "999"
+L 06/30/2025 - 23:30:33: server_cvar: "sbox_maxballoons" "999"
+L 06/30/2025 - 23:30:33: server_cvar: "sbox_maxeffects" "999"
+L 06/30/2025 - 23:30:33: server_cvar: "sbox_maxdynamite" "999"
+L 06/30/2025 - 23:30:33: server_cvar: "sbox_maxlamps" "999"
+L 06/30/2025 - 23:30:33: server_cvar: "sbox_maxthrusters" "999"
+L 06/30/2025 - 23:30:33: server_cvar: "sbox_maxwheels" "999"
+L 06/30/2025 - 23:30:33: server_cvar: "sbox_maxhoverballs" "999"
+L 06/30/2025 - 23:30:33: server_cvar: "sbox_maxvehicles" "999"
+L 06/30/2025 - 23:30:33: server_cvar: "sbox_maxbuttons" "999"
+L 06/30/2025 - 23:30:33: server_cvar: "sbox_maxsents" "999"
+L 06/30/2025 - 23:30:33: server_cvar: "sbox_maxemitters" "999"
+L 06/30/2025 - 23:30:33: server_cvar: "sbox_maxlights" "999"
+L 06/30/2025 - 23:30:43: Connection to Steam servers successful.
+L 06/30/2025 - 23:30:43:    Public IP is 77.234.29.113.
+L 06/30/2025 - 23:30:43: Assigned anonymous gameserver Steam ID [A-1:938776604(46120)].
+L 06/30/2025 - 23:30:43: VAC secure mode disabled.
+L 06/30/2025 - 23:31:09: "Woowz11<2><STEAM_0:0:158204257><>" connected, address "26.166.91.40:27006"
+L 06/30/2025 - 23:31:10: "Woowz11<2><STEAM_0:0:158204257>" STEAM USERID validated
+L 06/30/2025 - 23:31:18: "Woowz11<2><STEAM_0:0:158204257><>" entered the game
+L 06/30/2025 - 23:31:32: "Woowz11<2><STEAM_0:0:158204257><>" disconnected (reason "Disconnect by user.")
+L 06/30/2025 - 23:34:46: server_message: "quit"
+L 06/30/2025 - 23:34:46: Log file closed.

@@ -1,0 +1,32 @@
+"UserLocalConfigStore"
+{
+	"Depots"
+	{
+		"4000"
+		{
+			"CDN"
+			{
+				"fastly.cdn.steampipe.steamcontent.com"
+				{
+					"token"		""
+					"Expires"		"1751326927"
+				}
+				"alibaba.cdn.steampipe.steamcontent.com"
+				{
+					"token"		""
+					"Expires"		"1751328309"
+				}
+				"edgenext.cdn.steampipe.steamcontent.com"
+				{
+					"token"		""
+					"Expires"		"1751328710"
+				}
+				"steampipe.akamaized.net"
+				{
+					"token"		""
+					"Expires"		"1751328321"
+				}
+			}
+		}
+	}
+}

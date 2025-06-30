@@ -1,72 +1,62 @@
 
 
-[2025-06-28 23:39:26] Client version: 1747702063
-[2025-06-28 23:39:26] Load failed: W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\libraryfolders.vdf.
-[2025-06-28 23:39:26] Load failed: W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\config\libraryfolders.vdf.
-[2025-06-28 23:39:26] Steam library folders configuration will be reset.
-[2025-06-28 23:39:26] No install folder configuration files found.
-[2025-06-28 23:39:26] Loaded 0 apps from install folder "W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\appmanifest_*.acf".
-[2025-06-28 23:39:26] Triggered async write of Steam library folders configuration (1 libraries).
-[2025-06-28 23:40:23] AppID 4020 state changed : Update Required,
-[2025-06-28 23:40:23] AppID 4020 scheduler update : Priority First, not played for 4 seconds, update disabled for 0 seconds
-[2025-06-28 23:40:23] AppID 4020 state changed : Update Required,Update Queued,
-[2025-06-28 23:40:23] AppID 4020 scheduler update : Priority First, not played for 4 seconds, update disabled for 0 seconds
-[2025-06-28 23:40:23] AppID 4020 state changed : Update Required,Update Queued,Update Running,
-[2025-06-28 23:40:23] AppID 4020 App update changed : Running Update,
-[2025-06-28 23:40:23] AppID 4020 App update changed : Running Update,Reconfiguring,
-[2025-06-28 23:40:24] Got 6 download sources and 0 caching proxies via ContentServerDirectoryService::BYieldingGetServersForSteamPipe (CellID 7 / Launcher 3)
-[2025-06-28 23:40:24] Moving to source priority class '2'
-[2025-06-28 23:40:24] Created download interface of type 'CDN' (2) to host edgenext.cdn.steampipe.steamcontent.com (edgenext.cdn.steampipe.steamcontent.com)
-[2025-06-28 23:40:24] Created download interface of type 'SteamCache' (7) to host cache2-fra1.steamcontent.com (cache2-fra1.steamcontent.com)
-[2025-06-28 23:40:24] Created download interface of type 'SteamCache' (7) to host cache5-fra1.steamcontent.com (cache5-fra1.steamcontent.com)
-[2025-06-28 23:40:24] HTTP (CDN,29) - edgenext.cdn.steampipe.steamcontent.com (0.0.0.0:0 / 0.0.0.0:0, host: edgenext.cdn.steampipe.steamcontent.com): AuthenticateDepotID (1004) - Success!
-[2025-06-28 23:40:25] HTTP/2 available
-[2025-06-28 23:40:25] Created ipv4-only http client
-[2025-06-28 23:40:25] HTTP (CDN,29) - edgenext.cdn.steampipe.steamcontent.com (156.225.108.40:80 / 156.225.108.40:80, host: edgenext.cdn.steampipe.steamcontent.com): edgenext.cdn.steampipe.steamcontent.com/depot/1004/manifest/7747775778018907449/5/16982363924409870197 - received 200 (OK) HTTP response
-[2025-06-28 23:40:29] HTTPS (SteamCache,53) - cache2-fra1.steamcontent.com (162.254.197.26:443 / 162.254.197.26:443, host: cache2-fra1.steamcontent.com): Negotiated HTTP/2
-[2025-06-28 23:40:30] HTTP/2 (SteamCache,53) - cache2-fra1.steamcontent.com (162.254.197.26:443 / 162.254.197.26:443, host: cache2-fra1.steamcontent.com): cache2-fra1.steamcontent.com/depot/4021/manifest/5070358990555268659/5/13244179828598827806 - received 200 (OK) HTTP response
-[2025-06-28 23:40:30] HTTP/2 (SteamCache,53) - cache2-fra1.steamcontent.com (162.254.197.26:443 / 162.254.197.26:443, host: cache2-fra1.steamcontent.com): cache2-fra1.steamcontent.com/depot/4022/manifest/6770919080120548241/5/17711907344102952537 - received 200 (OK) HTTP response
-[2025-06-28 23:40:30] AppID 4020 App update changed : Running Update,
-[2025-06-28 23:40:30] AppID 4020 App update changed : Running Update,Verifying Installed,
-[2025-06-28 23:40:30] AppID 4020 App update changed : Running Update,
-[2025-06-28 23:40:30] AppID 4020 App update changed : Running Update,Preallocating,
-[2025-06-28 23:40:30] AppID 4020 preallocated 136 files (3690 MB) 
-[2025-06-28 23:40:30] AppID 4020 App update changed : Running Update,
-[2025-06-28 23:40:30] AppID 4020 update started : download 0/2208010160, store 0/0, reuse 0/0, delta 0/0, stage 0/3900824230 
-[2025-06-28 23:40:30] AppID 4020 state changed : Update Required,Update Queued,Update Running,Update Started,
-[2025-06-28 23:40:30] AppID 4020 App update changed : Running Update,Downloading,Staging,
-[2025-06-28 23:40:30] Downloading 47 chunks from depot 1004
-[2025-06-28 23:40:35] HTTPS (SteamCache,245) - cache5-fra1.steamcontent.com (162.254.197.10:443 / 162.254.197.10:443, host: cache5-fra1.steamcontent.com): Negotiated HTTP/2
-[2025-06-28 23:40:37] Increasing target number of download connections to 4 (rate was 0.000, now 12.474)
-[2025-06-28 23:40:37] Downloading 5885 chunks from depot 4021
-[2025-06-28 23:40:38] HTTP (CDN,29) - edgenext.cdn.steampipe.steamcontent.com (156.225.108.40:80 / 156.225.108.40:80, host: edgenext.cdn.steampipe.steamcontent.com): AuthenticateDepotID (4021) - Success!
-[2025-06-28 23:40:49] Increasing target number of download connections to 5 (rate was 12.474, now 67.028)
-[2025-06-28 23:41:01] Increasing target number of download connections to 6 (rate was 67.028, now 82.834)
-[2025-06-28 23:41:38] Current download rate: 86.711 Mbps
-[2025-06-28 23:42:38] Current download rate: 90.493 Mbps
-[2025-06-28 23:43:39] Current download rate: 89.888 Mbps
-[2025-06-28 23:43:54] Downloading 76 chunks from depot 4022
-[2025-06-28 23:43:54] HTTP (CDN,29) - edgenext.cdn.steampipe.steamcontent.com (87.239.27.198:80 / 87.239.27.198:80, host: edgenext.cdn.steampipe.steamcontent.com): AuthenticateDepotID (4022) - Success!
-[2025-06-28 23:43:57] AppID 4020 App update changed : Running Update,
-[2025-06-28 23:43:57] AppID 4020 App update changed : Running Update,Verifying Staged,
-[2025-06-28 23:44:24] Got 6 download sources and 0 caching proxies via ContentServerDirectoryService::BYieldingGetServersForSteamPipe (CellID 7 / Launcher 3)
-[2025-06-28 23:44:33] Verified 2049 MB in 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server', clean bytes tally is now 2049 MB
-[2025-06-28 23:44:33] Triggered async write of Steam library folders configuration (1 libraries).
-[2025-06-28 23:44:33] AppID 4020 App update changed : Running Update,
-[2025-06-28 23:44:33] AppID 4020 App update changed : Running Update,Committing,
-[2025-06-28 23:44:33] AppID 4020 starting commit from "W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\downloading\4020" to "W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS" : 2474 updated, 0 moved, 0 deleted files
-[2025-06-28 23:44:34] AppID 4020 state changed : Fully Installed,Update Queued,Update Running,
-[2025-06-28 23:44:34] AppID 4020 finished update, 3 mounted depots (BuildID 18404484) : 1004 (7747775778018907449),4021 (5070358990555268659),4022 (6770919080120548241),
-[2025-06-28 23:44:34] AppID 4020 App update changed : Running Update,
-[2025-06-28 23:44:34] AppID 4020 App update changed : None
-[2025-06-28 23:44:34] AppID 4020 state changed : Fully Installed,Update Queued,
-[2025-06-28 23:44:34] AppID 4020 state changed : Fully Installed,
-[2025-06-28 23:44:34] AppID 4020 scheduler finished : removed from schedule (result No Error, state 0xc) 
-[2025-06-28 23:44:40] Current download rate: 0.000 Mbps
-[2025-06-28 23:44:57] HTTP/2 (SteamCache,53) - cache2-fra1.steamcontent.com (162.254.197.26:443 / 162.254.197.26:443, host: cache2-fra1.steamcontent.com): Closing connection
-[2025-06-28 23:44:57] HTTP (CDN,29) - edgenext.cdn.steampipe.steamcontent.com (87.239.27.198:80 / 87.239.27.198:80, host: edgenext.cdn.steampipe.steamcontent.com): Closing connection
-[2025-06-28 23:44:57] HTTP/2 (SteamCache,245) - cache5-fra1.steamcontent.com (162.254.197.10:443 / 162.254.197.10:443, host: cache5-fra1.steamcontent.com): Closing connection
-[2025-06-28 23:45:55] stats: (CDN, 29) edgenext.cdn.steampipe.steamcontent.com: 1488691360 Bytes, 205 sec (58.19 Mbps). 0 Hits / 0 Misses (0 %, 0 % bytes)
-[2025-06-28 23:45:55] stats: (Invalid, 0) : 2208513579 Bytes, 211 sec (83.74 Mbps). 1092 Hits / 883 Misses (55 %, 56 % bytes)
-[2025-06-28 23:45:55] stats: (SteamCache, 53) cache2-fra1.steamcontent.com: 431701803 Bytes, 209 sec (16.49 Mbps). 657 Hits / 485 Misses (58 %, 59 % bytes)
-[2025-06-28 23:45:55] stats: (SteamCache, 245) cache5-fra1.steamcontent.com: 288120416 Bytes, 205 sec (11.27 Mbps). 435 Hits / 398 Misses (52 %, 51 % bytes)
+[2025-06-30 22:30:05] Client version: 1747702063
+[2025-06-30 22:30:05] Load failed: W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\libraryfolders.vdf.
+[2025-06-30 22:30:05] Load failed: W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\config\libraryfolders.vdf.
+[2025-06-30 22:30:05] Steam library folders configuration will be reset.
+[2025-06-30 22:30:05] No install folder configuration files found.
+[2025-06-30 22:30:05] Loaded 0 apps from install folder "W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\appmanifest_*.acf".
+[2025-06-30 22:30:05] Triggered async write of Steam library folders configuration (1 libraries).
+[2025-06-30 22:30:11] AppID 4020 state changed : Update Required,
+[2025-06-30 22:30:11] AppID 4020 scheduler update : Priority First, not played for 3 seconds, update disabled for 0 seconds
+[2025-06-30 22:30:11] AppID 4020 state changed : Update Required,Update Queued,
+[2025-06-30 22:30:11] AppID 4020 scheduler update : Priority First, not played for 3 seconds, update disabled for 0 seconds
+[2025-06-30 22:30:11] AppID 4020 state changed : Update Required,Update Queued,Update Running,
+[2025-06-30 22:30:11] AppID 4020 App update changed : Running Update,
+[2025-06-30 22:30:11] AppID 4020 App update changed : Running Update,Reconfiguring,
+[2025-06-30 22:30:12] Got 5 download sources and 0 caching proxies via ContentServerDirectoryService::BYieldingGetServersForSteamPipe (CellID 7 / Launcher 3)
+[2025-06-30 22:30:12] Moving to source priority class '2'
+[2025-06-30 22:30:12] Created download interface of type 'CDN' (2) to host edgenext.cdn.steampipe.steamcontent.com (edgenext.cdn.steampipe.steamcontent.com)
+[2025-06-30 22:30:12] Created download interface of type 'SteamCache' (7) to host cache2-fra1.steamcontent.com (cache2-fra1.steamcontent.com)
+[2025-06-30 22:30:12] HTTP (CDN,29) - edgenext.cdn.steampipe.steamcontent.com (0.0.0.0:0 / 0.0.0.0:0, host: edgenext.cdn.steampipe.steamcontent.com): AuthenticateDepotID (1004) - Success!
+[2025-06-30 22:30:13] HTTP/2 available
+[2025-06-30 22:30:13] Created ipv4-only http client
+[2025-06-30 22:30:13] HTTP (CDN,29) - edgenext.cdn.steampipe.steamcontent.com (154.85.94.31:80 / 154.85.94.31:80, host: edgenext.cdn.steampipe.steamcontent.com): edgenext.cdn.steampipe.steamcontent.com/depot/1004/manifest/7747775778018907449/5/5523321765944481749 - received 200 (OK) HTTP response
+[2025-06-30 22:30:13] HTTP (CDN,29) - edgenext.cdn.steampipe.steamcontent.com (154.85.94.31:80 / 154.85.94.31:80, host: edgenext.cdn.steampipe.steamcontent.com): AuthenticateDepotID (4022) - Success!
+[2025-06-30 22:30:17] HTTP (CDN,29) - edgenext.cdn.steampipe.steamcontent.com (154.85.94.31:80 / 154.85.94.31:80, host: edgenext.cdn.steampipe.steamcontent.com): edgenext.cdn.steampipe.steamcontent.com/depot/4022/manifest/6770919080120548241/5/6272617178093192439 - received 200 (OK) HTTP response
+[2025-06-30 22:30:17] HTTPS (SteamCache,53) - cache2-fra1.steamcontent.com (162.254.197.26:443 / 162.254.197.26:443, host: cache2-fra1.steamcontent.com): Negotiated HTTP/2
+[2025-06-30 22:30:18] HTTP/2 (SteamCache,53) - cache2-fra1.steamcontent.com (162.254.197.26:443 / 162.254.197.26:443, host: cache2-fra1.steamcontent.com): cache2-fra1.steamcontent.com/depot/4021/manifest/5070358990555268659/5/14997908128563451774 - received 200 (OK) HTTP response
+[2025-06-30 22:30:18] AppID 4020 App update changed : Running Update,
+[2025-06-30 22:30:18] AppID 4020 App update changed : Running Update,Verifying Installed,
+[2025-06-30 22:30:18] AppID 4020 App update changed : Running Update,
+[2025-06-30 22:30:18] AppID 4020 App update changed : Running Update,Preallocating,
+[2025-06-30 22:30:18] AppID 4020 preallocated 136 files (3690 MB) 
+[2025-06-30 22:30:18] AppID 4020 App update changed : Running Update,
+[2025-06-30 22:30:18] AppID 4020 update started : download 0/2208010160, store 0/0, reuse 0/0, delta 0/0, stage 0/3900824230 
+[2025-06-30 22:30:18] AppID 4020 state changed : Update Required,Update Queued,Update Running,Update Started,
+[2025-06-30 22:30:18] AppID 4020 App update changed : Running Update,Downloading,Staging,
+[2025-06-30 22:30:18] Downloading 47 chunks from depot 1004
+[2025-06-30 22:30:21] Downloading 5885 chunks from depot 4021
+[2025-06-30 22:30:21] HTTP (CDN,29) - edgenext.cdn.steampipe.steamcontent.com (154.85.94.31:80 / 154.85.94.31:80, host: edgenext.cdn.steampipe.steamcontent.com): AuthenticateDepotID (4021) - Success!
+[2025-06-30 22:30:25] Increasing target number of download connections to 4 (rate was 0.000, now 44.287)
+[2025-06-30 22:30:37] Increasing target number of download connections to 5 (rate was 44.287, now 78.000)
+[2025-06-30 22:31:26] Current download rate: 89.801 Mbps
+[2025-06-30 22:32:27] Current download rate: 87.983 Mbps
+[2025-06-30 22:33:28] Current download rate: 86.024 Mbps
+[2025-06-30 22:33:44] Downloading 76 chunks from depot 4022
+[2025-06-30 22:33:47] AppID 4020 App update changed : Running Update,
+[2025-06-30 22:33:47] AppID 4020 App update changed : Running Update,Verifying Staged,
+[2025-06-30 22:34:17] Verified 2049 MB in 'W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server', clean bytes tally is now 2049 MB
+[2025-06-30 22:34:17] Triggered async write of Steam library folders configuration (1 libraries).
+[2025-06-30 22:34:17] AppID 4020 App update changed : Running Update,
+[2025-06-30 22:34:17] AppID 4020 App update changed : Running Update,Committing,
+[2025-06-30 22:34:17] AppID 4020 starting commit from "W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\downloading\4020" to "W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS" : 2474 updated, 0 moved, 0 deleted files
+[2025-06-30 22:34:18] AppID 4020 state changed : Fully Installed,Update Queued,Update Running,
+[2025-06-30 22:34:18] AppID 4020 finished update, 3 mounted depots (BuildID 18404484) : 1004 (7747775778018907449),4021 (5070358990555268659),4022 (6770919080120548241),
+[2025-06-30 22:34:18] AppID 4020 App update changed : Running Update,
+[2025-06-30 22:34:18] AppID 4020 App update changed : None
+[2025-06-30 22:34:18] AppID 4020 state changed : Fully Installed,Update Queued,
+[2025-06-30 22:34:18] AppID 4020 state changed : Fully Installed,
+[2025-06-30 22:34:18] AppID 4020 scheduler finished : removed from schedule (result No Error, state 0xc) 
+[2025-06-30 22:34:18] HTTP/2 (SteamCache,53) - cache2-fra1.steamcontent.com (162.254.197.26:443 / 162.254.197.26:443, host: cache2-fra1.steamcontent.com): Closing connection
+[2025-06-30 22:34:18] HTTP (CDN,29) - edgenext.cdn.steampipe.steamcontent.com (154.85.94.31:80 / 154.85.94.31:80, host: edgenext.cdn.steampipe.steamcontent.com): Closing connection

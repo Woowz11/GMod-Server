@@ -1,6 +1,6 @@
 "UserLocalConfigStore"
 {
-	"AppInfoChangeNumber"		"29805042"
+	"AppInfoChangeNumber"		"29828955"
 	"Software"
 	{
 		"Valve"
@@ -11,7 +11,7 @@
 				{
 					"4020"
 					{
-						"LastPlayed"		"1751143219"
+						"LastPlayed"		"1751311808"
 					}
 				}
 			}
@@ -26,18 +26,7 @@
 				"edgenext.cdn.steampipe.steamcontent.com"
 				{
 					"token"		""
-					"Expires"		"1751154021"
-				}
-			}
-		}
-		"4021"
-		{
-			"CDN"
-			{
-				"edgenext.cdn.steampipe.steamcontent.com"
-				{
-					"token"		""
-					"Expires"		"1751154034"
+					"Expires"		"1751322610"
 				}
 			}
 		}
@@ -48,7 +37,18 @@
 				"edgenext.cdn.steampipe.steamcontent.com"
 				{
 					"token"		""
-					"Expires"		"1751154231"
+					"Expires"		"1751322611"
+				}
+			}
+		}
+		"4021"
+		{
+			"CDN"
+			{
+				"edgenext.cdn.steampipe.steamcontent.com"
+				{
+					"token"		""
+					"Expires"		"1751322619"
 				}
 			}
 		}

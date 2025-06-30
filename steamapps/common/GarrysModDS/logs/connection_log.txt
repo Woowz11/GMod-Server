@@ -1,1108 +1,379 @@
 
 
-[2025-06-29 00:11:46] Client version: no bootstrapper found
-[2025-06-29 00:11:46] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-29 00:11:46] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-29 00:11:46] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
+[2025-06-30 22:35:58] Client version: no bootstrapper found
+[2025-06-30 22:35:58] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 22:35:58] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
+[2025-06-30 22:35:58] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
 
 
-[2025-06-29 00:11:57] Client version: no bootstrapper found
-[2025-06-29 00:11:57] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-29 00:11:57] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-29 00:11:57] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
+[2025-06-30 22:36:06] Client version: no bootstrapper found
+[2025-06-30 22:36:06] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 22:36:06] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
+[2025-06-30 22:36:06] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
 
 
-[2025-06-29 00:27:43] Client version: no bootstrapper found
-[2025-06-29 00:27:43] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-29 00:27:44] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-29 00:27:44] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
+[2025-06-30 22:36:33] Client version: no bootstrapper found
+[2025-06-30 22:36:33] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 22:36:33] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
+[2025-06-30 22:36:33] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
 
 
-[2025-06-29 00:27:45] Client version: no bootstrapper found
-[2025-06-29 00:27:45] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-29 00:27:45] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-29 00:27:45] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
+[2025-06-30 22:36:55] Client version: no bootstrapper found
+[2025-06-30 22:36:55] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 22:36:56] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
+[2025-06-30 22:36:56] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
 
 
-[2025-06-29 00:29:59] Client version: no bootstrapper found
-[2025-06-29 00:29:59] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-29 00:29:59] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-29 00:29:59] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
+[2025-06-30 22:37:10] Client version: no bootstrapper found
+[2025-06-30 22:37:10] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 22:37:10] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
+[2025-06-30 22:37:10] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
 
 
-[2025-06-29 00:30:01] Client version: no bootstrapper found
-[2025-06-29 00:30:01] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-29 00:30:01] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-29 00:30:01] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
+[2025-06-30 22:38:26] Client version: no bootstrapper found
+[2025-06-30 22:38:26] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 22:38:27] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
+[2025-06-30 22:38:27] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
 
 
-[2025-06-29 00:32:32] Client version: no bootstrapper found
-[2025-06-29 00:32:32] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-29 00:32:32] Connectivity test (2.17.146.24:80 (2.17.146.24:80)): OK!
-[2025-06-29 00:32:32] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
+[2025-06-30 22:39:07] Client version: no bootstrapper found
+[2025-06-30 22:39:07] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 22:39:07] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
+[2025-06-30 22:39:07] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
 
 
-[2025-06-29 00:32:34] Client version: no bootstrapper found
-[2025-06-29 00:32:34] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-29 00:32:34] Connectivity test (2.17.146.24:80 (2.17.146.24:80)): OK!
-[2025-06-29 00:32:34] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
+[2025-06-30 22:43:26] Client version: no bootstrapper found
+[2025-06-30 22:43:26] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 22:43:26] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
+[2025-06-30 22:43:26] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
 
 
-[2025-06-29 01:36:32] Client version: no bootstrapper found
-[2025-06-29 01:36:32] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-29 01:36:32] Connectivity test (2.17.146.17:80 (2.17.146.17:80)): OK!
-[2025-06-29 01:36:32] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
+[2025-06-30 22:43:42] Client version: no bootstrapper found
+[2025-06-30 22:43:42] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 22:43:42] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
+[2025-06-30 22:43:42] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
 
 
-[2025-06-29 01:36:58] Client version: no bootstrapper found
-[2025-06-29 01:36:58] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-29 01:36:58] Connectivity test (2.17.146.17:80 (2.17.146.17:80)): OK!
-[2025-06-29 01:36:58] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
+[2025-06-30 22:49:10] Client version: no bootstrapper found
+[2025-06-30 22:49:10] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 22:49:11] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
+[2025-06-30 22:49:11] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
 
 
-[2025-06-29 01:44:31] Client version: no bootstrapper found
-[2025-06-29 01:44:31] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-29 01:44:31] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-29 01:44:31] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
+[2025-06-30 22:54:47] Client version: no bootstrapper found
+[2025-06-30 22:54:47] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 22:54:47] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
+[2025-06-30 22:54:47] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
 
 
-[2025-06-29 01:44:33] Client version: no bootstrapper found
-[2025-06-29 01:44:33] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-29 01:44:33] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-29 01:44:33] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
+[2025-06-30 22:57:06] Client version: no bootstrapper found
+[2025-06-30 22:57:06] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 22:57:06] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
+[2025-06-30 22:57:06] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
 
 
-[2025-06-29 02:05:06] Client version: no bootstrapper found
-[2025-06-29 02:05:06] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-29 02:05:06] Connectivity test (2.17.146.17:80 (2.17.146.17:80)): OK!
-[2025-06-29 02:05:06] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
+[2025-06-30 23:06:41] Client version: no bootstrapper found
+[2025-06-30 23:06:41] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:06:41] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
+[2025-06-30 23:06:41] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
 
 
-[2025-06-29 02:05:32] Client version: no bootstrapper found
-[2025-06-29 02:05:32] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-29 02:05:33] Connectivity test (2.17.146.17:80 (2.17.146.17:80)): OK!
-[2025-06-29 02:05:33] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
+[2025-06-30 23:07:12] Client version: no bootstrapper found
+[2025-06-30 23:07:12] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:07:12] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
+[2025-06-30 23:07:12] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
 
 
-[2025-06-29 02:09:33] Client version: no bootstrapper found
-[2025-06-29 02:09:33] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-29 02:09:33] Connectivity test (2.17.146.17:80 (2.17.146.17:80)): OK!
-[2025-06-29 02:09:33] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
+[2025-06-30 23:07:15] Client version: no bootstrapper found
+[2025-06-30 23:07:15] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:07:15] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
+[2025-06-30 23:07:15] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
 
 
-[2025-06-29 02:09:55] Client version: no bootstrapper found
-[2025-06-29 02:09:55] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-29 02:09:55] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-29 02:09:55] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
+[2025-06-30 23:09:54] Client version: no bootstrapper found
+[2025-06-30 23:09:54] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:09:54] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
+[2025-06-30 23:09:54] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
 
 
-[2025-06-29 02:10:23] Client version: no bootstrapper found
-[2025-06-29 02:10:23] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-29 02:10:23] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-29 02:10:23] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
+[2025-06-30 23:09:56] Client version: no bootstrapper found
+[2025-06-30 23:09:56] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:09:56] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
+[2025-06-30 23:09:56] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
 
 
-[2025-06-29 02:10:45] Client version: no bootstrapper found
-[2025-06-29 02:10:45] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-29 02:10:45] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-29 02:10:45] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
+[2025-06-30 23:15:08] Client version: no bootstrapper found
+[2025-06-30 23:15:08] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:15:09] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
+[2025-06-30 23:15:09] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
+
+
+[2025-06-30 23:21:31] Client version: no bootstrapper found
+[2025-06-30 23:21:31] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:21:31] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
+[2025-06-30 23:21:31] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
 
+
+[2025-06-30 23:21:48] Client version: no bootstrapper found
+[2025-06-30 23:21:48] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:21:48] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
+[2025-06-30 23:21:48] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
 
-[2025-06-29 02:21:56] Client version: no bootstrapper found
-[2025-06-29 02:21:56] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-29 02:21:56] Connectivity test (2.17.146.24:80 (2.17.146.24:80)): OK!
-[2025-06-29 02:21:56] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
 
-
-[2025-06-29 02:22:20] Client version: no bootstrapper found
-[2025-06-29 02:22:20] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-29 02:22:20] Connectivity test (2.17.146.24:80 (2.17.146.24:80)): OK!
-[2025-06-29 02:22:20] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-29 02:22:38] Client version: no bootstrapper found
-[2025-06-29 02:22:38] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-29 02:22:38] Connectivity test (2.17.146.24:80 (2.17.146.24:80)): OK!
-[2025-06-29 02:22:38] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-29 02:22:46] Client version: no bootstrapper found
-[2025-06-29 02:22:46] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-29 02:22:46] Connectivity test (2.17.146.24:80 (2.17.146.24:80)): OK!
-[2025-06-29 02:22:46] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-29 02:28:06] Client version: no bootstrapper found
-[2025-06-29 02:28:06] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-29 02:28:06] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-29 02:28:06] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-29 02:28:50] Client version: no bootstrapper found
-[2025-06-29 02:28:50] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-29 02:28:50] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-29 02:28:50] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-29 02:34:04] Client version: no bootstrapper found
-[2025-06-29 02:34:04] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-29 02:34:04] Connectivity test (2.17.146.24:80 (2.17.146.24:80)): OK!
-[2025-06-29 02:34:04] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-29 02:34:35] Client version: no bootstrapper found
-[2025-06-29 02:34:35] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-29 02:34:35] Connectivity test (2.17.146.24:80 (2.17.146.24:80)): OK!
-[2025-06-29 02:34:35] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-29 02:37:34] Client version: no bootstrapper found
-[2025-06-29 02:37:34] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-29 02:37:34] Connectivity test (2.17.146.17:80 (2.17.146.17:80)): OK!
-[2025-06-29 02:37:34] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-29 02:39:33] Client version: no bootstrapper found
-[2025-06-29 02:39:33] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-29 02:39:33] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-29 02:39:33] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-29 02:44:09] Client version: no bootstrapper found
-[2025-06-29 02:44:09] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-29 02:44:09] Connectivity test (2.17.146.17:80 (2.17.146.17:80)): OK!
-[2025-06-29 02:44:09] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-29 02:44:31] Client version: no bootstrapper found
-[2025-06-29 02:44:31] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-29 02:44:31] Connectivity test (2.17.146.17:80 (2.17.146.17:80)): OK!
-[2025-06-29 02:44:31] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-29 02:44:33] Client version: no bootstrapper found
-[2025-06-29 02:44:33] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-29 02:44:33] Connectivity test (2.17.146.17:80 (2.17.146.17:80)): OK!
-[2025-06-29 02:44:33] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-29 02:44:35] Client version: no bootstrapper found
-[2025-06-29 02:44:35] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-29 02:44:35] Connectivity test (2.17.146.17:80 (2.17.146.17:80)): OK!
-[2025-06-29 02:44:35] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-29 02:44:36] Client version: no bootstrapper found
-[2025-06-29 02:44:36] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-29 02:44:36] Connectivity test (2.17.146.17:80 (2.17.146.17:80)): OK!
-[2025-06-29 02:44:36] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-29 02:44:37] Client version: no bootstrapper found
-[2025-06-29 02:44:37] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-29 02:44:37] Connectivity test (2.17.146.17:80 (2.17.146.17:80)): OK!
-[2025-06-29 02:44:37] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-29 02:44:38] Client version: no bootstrapper found
-[2025-06-29 02:44:38] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-29 02:44:38] Connectivity test (2.17.146.17:80 (2.17.146.17:80)): OK!
-[2025-06-29 02:44:38] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-29 02:44:40] Client version: no bootstrapper found
-[2025-06-29 02:44:40] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-29 02:44:40] Connectivity test (2.17.146.17:80 (2.17.146.17:80)): OK!
-[2025-06-29 02:44:40] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-29 02:44:41] Client version: no bootstrapper found
-[2025-06-29 02:44:41] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-29 02:44:41] Connectivity test (2.17.146.17:80 (2.17.146.17:80)): OK!
-[2025-06-29 02:44:41] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-29 02:44:42] Client version: no bootstrapper found
-[2025-06-29 02:44:42] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-29 02:44:42] Connectivity test (2.17.146.17:80 (2.17.146.17:80)): OK!
-[2025-06-29 02:44:42] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:21:01] Client version: no bootstrapper found
-[2025-06-30 21:21:01] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:21:01] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:21:01] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:21:38] Client version: no bootstrapper found
-[2025-06-30 21:21:38] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:21:38] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:21:38] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:21:41] Client version: no bootstrapper found
-[2025-06-30 21:21:41] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:21:41] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:21:41] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:21:43] Client version: no bootstrapper found
-[2025-06-30 21:21:43] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:21:43] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:21:43] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:21:44] Client version: no bootstrapper found
-[2025-06-30 21:21:44] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:21:44] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:21:44] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:21:46] Client version: no bootstrapper found
-[2025-06-30 21:21:46] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:21:46] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:21:46] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:21:47] Client version: no bootstrapper found
-[2025-06-30 21:21:47] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:21:47] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:21:47] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:21:49] Client version: no bootstrapper found
-[2025-06-30 21:21:49] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-
-
-[2025-06-30 21:21:50] Client version: no bootstrapper found
-[2025-06-30 21:21:50] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:21:50] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:21:50] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:21:51] Client version: no bootstrapper found
-[2025-06-30 21:21:51] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:21:52] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:21:52] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:21:53] Client version: no bootstrapper found
-[2025-06-30 21:21:53] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:21:53] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:21:53] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:21:54] Client version: no bootstrapper found
-[2025-06-30 21:21:54] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:21:54] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:21:54] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:21:56] Client version: no bootstrapper found
-[2025-06-30 21:21:56] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:21:56] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:21:56] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:21:57] Client version: no bootstrapper found
-[2025-06-30 21:21:57] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:21:57] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:21:57] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:21:59] Client version: no bootstrapper found
-[2025-06-30 21:21:59] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:21:59] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:21:59] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:22:01] Client version: no bootstrapper found
-[2025-06-30 21:22:01] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:22:01] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:22:01] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:22:02] Client version: no bootstrapper found
-[2025-06-30 21:22:02] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:22:02] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:22:02] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:22:04] Client version: no bootstrapper found
-[2025-06-30 21:22:04] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:22:04] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:22:04] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:22:06] Client version: no bootstrapper found
-[2025-06-30 21:22:06] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:22:06] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:22:06] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:22:07] Client version: no bootstrapper found
-[2025-06-30 21:22:07] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:22:07] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:22:07] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:22:09] Client version: no bootstrapper found
-[2025-06-30 21:22:09] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:22:09] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:22:09] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:22:10] Client version: no bootstrapper found
-[2025-06-30 21:22:10] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:22:11] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:22:11] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:22:12] Client version: no bootstrapper found
-[2025-06-30 21:22:12] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:22:12] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:22:12] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:22:13] Client version: no bootstrapper found
-[2025-06-30 21:22:13] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:22:13] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:22:13] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:22:15] Client version: no bootstrapper found
-[2025-06-30 21:22:15] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:22:15] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:22:15] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:22:16] Client version: no bootstrapper found
-[2025-06-30 21:22:16] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-
-
-[2025-06-30 21:22:17] Client version: no bootstrapper found
-[2025-06-30 21:22:17] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:22:17] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:22:17] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:22:19] Client version: no bootstrapper found
-[2025-06-30 21:22:19] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:22:19] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:22:19] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:22:20] Client version: no bootstrapper found
-[2025-06-30 21:22:20] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-
-
-[2025-06-30 21:22:21] Client version: no bootstrapper found
-[2025-06-30 21:22:21] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:22:21] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:22:21] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:22:23] Client version: no bootstrapper found
-[2025-06-30 21:22:23] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-
-
-[2025-06-30 21:22:24] Client version: no bootstrapper found
-[2025-06-30 21:22:24] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-
-
-[2025-06-30 21:22:25] Client version: no bootstrapper found
-[2025-06-30 21:22:25] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-
-
-[2025-06-30 21:22:27] Client version: no bootstrapper found
-[2025-06-30 21:22:27] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:22:27] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:22:27] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:22:28] Client version: no bootstrapper found
-[2025-06-30 21:22:28] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:22:28] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:22:28] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:22:29] Client version: no bootstrapper found
-[2025-06-30 21:22:29] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:22:29] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:22:29] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:22:31] Client version: no bootstrapper found
-[2025-06-30 21:22:31] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:22:31] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:22:31] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:22:32] Client version: no bootstrapper found
-[2025-06-30 21:22:32] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:22:32] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:22:32] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:22:33] Client version: no bootstrapper found
-[2025-06-30 21:22:33] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:22:33] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:22:33] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:22:35] Client version: no bootstrapper found
-[2025-06-30 21:22:35] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:22:35] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:22:35] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:22:36] Client version: no bootstrapper found
-[2025-06-30 21:22:36] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:22:36] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:22:36] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:22:38] Client version: no bootstrapper found
-[2025-06-30 21:22:38] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:22:38] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:22:38] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:22:39] Client version: no bootstrapper found
-[2025-06-30 21:22:39] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:22:39] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:22:39] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:22:40] Client version: no bootstrapper found
-[2025-06-30 21:22:40] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-
-
-[2025-06-30 21:22:41] Client version: no bootstrapper found
-[2025-06-30 21:22:41] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:22:42] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:22:42] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:22:43] Client version: no bootstrapper found
-[2025-06-30 21:22:43] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:22:43] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:22:43] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:22:44] Client version: no bootstrapper found
-[2025-06-30 21:22:44] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:22:44] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:22:44] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:22:45] Client version: no bootstrapper found
-[2025-06-30 21:22:45] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:22:45] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:22:45] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:22:47] Client version: no bootstrapper found
-[2025-06-30 21:22:47] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-
-
-[2025-06-30 21:22:48] Client version: no bootstrapper found
-[2025-06-30 21:22:48] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:22:48] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:22:48] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:22:49] Client version: no bootstrapper found
-[2025-06-30 21:22:49] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-
-
-[2025-06-30 21:22:50] Client version: no bootstrapper found
-[2025-06-30 21:22:50] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:22:51] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:22:51] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:22:52] Client version: no bootstrapper found
-[2025-06-30 21:22:52] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:22:52] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:22:52] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:22:53] Client version: no bootstrapper found
-[2025-06-30 21:22:53] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:22:53] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:22:53] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:22:55] Client version: no bootstrapper found
-[2025-06-30 21:22:55] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:22:55] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:22:55] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:22:56] Client version: no bootstrapper found
-[2025-06-30 21:22:56] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:22:56] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:22:56] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:22:58] Client version: no bootstrapper found
-[2025-06-30 21:22:58] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-
-
-[2025-06-30 21:22:59] Client version: no bootstrapper found
-[2025-06-30 21:22:59] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:22:59] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:22:59] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:00] Client version: no bootstrapper found
-[2025-06-30 21:23:00] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:00] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:23:00] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:02] Client version: no bootstrapper found
-[2025-06-30 21:23:02] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:02] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:23:02] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:03] Client version: no bootstrapper found
-[2025-06-30 21:23:03] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:03] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:23:03] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:04] Client version: no bootstrapper found
-[2025-06-30 21:23:04] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:04] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:23:04] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:05] Client version: no bootstrapper found
-[2025-06-30 21:23:05] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:05] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:23:05] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:06] Client version: no bootstrapper found
-[2025-06-30 21:23:06] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:07] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:23:07] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:08] Client version: no bootstrapper found
-[2025-06-30 21:23:08] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:08] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:23:08] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:09] Client version: no bootstrapper found
-[2025-06-30 21:23:09] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:09] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:23:09] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:10] Client version: no bootstrapper found
-[2025-06-30 21:23:10] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:10] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:23:10] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:12] Client version: no bootstrapper found
-[2025-06-30 21:23:12] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:12] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:23:12] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:13] Client version: no bootstrapper found
-[2025-06-30 21:23:13] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:13] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:23:13] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:14] Client version: no bootstrapper found
-[2025-06-30 21:23:14] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:14] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:23:14] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:15] Client version: no bootstrapper found
-[2025-06-30 21:23:15] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:15] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:23:15] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:16] Client version: no bootstrapper found
-[2025-06-30 21:23:16] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:16] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:23:16] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:17] Client version: no bootstrapper found
-[2025-06-30 21:23:17] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:18] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:23:18] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:19] Client version: no bootstrapper found
-[2025-06-30 21:23:19] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:19] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:23:19] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:20] Client version: no bootstrapper found
-[2025-06-30 21:23:20] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:20] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:23:20] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:21] Client version: no bootstrapper found
-[2025-06-30 21:23:21] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:21] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:23:21] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:22] Client version: no bootstrapper found
-[2025-06-30 21:23:22] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:22] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:23:22] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:23] Client version: no bootstrapper found
-[2025-06-30 21:23:23] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:23] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:23:23] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:24] Client version: no bootstrapper found
-[2025-06-30 21:23:24] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:24] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:23:24] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:25] Client version: no bootstrapper found
-[2025-06-30 21:23:25] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:26] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:23:26] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:27] Client version: no bootstrapper found
-[2025-06-30 21:23:27] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:27] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:23:27] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:28] Client version: no bootstrapper found
-[2025-06-30 21:23:28] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:28] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:23:28] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:29] Client version: no bootstrapper found
-[2025-06-30 21:23:29] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:29] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:23:29] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:31] Client version: no bootstrapper found
-[2025-06-30 21:23:31] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:31] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:23:31] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:32] Client version: no bootstrapper found
-[2025-06-30 21:23:32] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:32] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:23:32] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:33] Client version: no bootstrapper found
-[2025-06-30 21:23:33] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:33] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:23:33] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:34] Client version: no bootstrapper found
-[2025-06-30 21:23:34] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:34] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:23:34] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:35] Client version: no bootstrapper found
-[2025-06-30 21:23:35] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:35] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:23:35] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:36] Client version: no bootstrapper found
-[2025-06-30 21:23:36] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:36] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:23:36] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:37] Client version: no bootstrapper found
-[2025-06-30 21:23:37] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:37] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:23:37] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:38] Client version: no bootstrapper found
-[2025-06-30 21:23:38] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:38] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:23:38] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:39] Client version: no bootstrapper found
-[2025-06-30 21:23:39] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:39] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:23:39] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:40] Client version: no bootstrapper found
-[2025-06-30 21:23:40] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:40] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:23:40] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:41] Client version: no bootstrapper found
-[2025-06-30 21:23:41] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:41] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:23:41] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:42] Client version: no bootstrapper found
-[2025-06-30 21:23:42] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:42] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:23:42] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:43] Client version: no bootstrapper found
-[2025-06-30 21:23:43] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:43] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:23:43] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:44] Client version: no bootstrapper found
-[2025-06-30 21:23:44] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:44] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:23:44] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:45] Client version: no bootstrapper found
-[2025-06-30 21:23:45] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:45] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:23:45] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:46] Client version: no bootstrapper found
-[2025-06-30 21:23:46] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:46] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:23:46] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:47] Client version: no bootstrapper found
-[2025-06-30 21:23:47] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:47] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:23:47] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:49] Client version: no bootstrapper found
-[2025-06-30 21:23:49] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:49] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:23:49] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:50] Client version: no bootstrapper found
-[2025-06-30 21:23:50] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:50] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:23:50] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:53] Client version: no bootstrapper found
-[2025-06-30 21:23:53] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:53] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:23:53] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:54] Client version: no bootstrapper found
-[2025-06-30 21:23:54] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:54] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:23:54] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:55] Client version: no bootstrapper found
-[2025-06-30 21:23:55] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:55] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:23:55] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:56] Client version: no bootstrapper found
-[2025-06-30 21:23:56] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:56] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:23:56] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:57] Client version: no bootstrapper found
-[2025-06-30 21:23:57] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:57] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:23:57] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:58] Client version: no bootstrapper found
-[2025-06-30 21:23:58] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:23:58] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:23:58] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:23:59] Client version: no bootstrapper found
-[2025-06-30 21:23:59] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:24:00] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:24:00] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:24:01] Client version: no bootstrapper found
-[2025-06-30 21:24:01] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:24:01] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:24:01] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:24:02] Client version: no bootstrapper found
-[2025-06-30 21:24:02] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:24:02] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:24:02] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:24:03] Client version: no bootstrapper found
-[2025-06-30 21:24:03] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:24:03] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:24:03] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:24:04] Client version: no bootstrapper found
-[2025-06-30 21:24:04] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:24:04] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:24:04] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:24:05] Client version: no bootstrapper found
-[2025-06-30 21:24:05] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:24:05] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:24:05] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:24:06] Client version: no bootstrapper found
-[2025-06-30 21:24:06] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:24:06] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:24:06] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:24:07] Client version: no bootstrapper found
-[2025-06-30 21:24:07] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:24:07] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:24:07] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:24:08] Client version: no bootstrapper found
-[2025-06-30 21:24:08] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:24:09] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:24:09] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:24:10] Client version: no bootstrapper found
-[2025-06-30 21:24:10] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:24:10] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:24:10] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:24:11] Client version: no bootstrapper found
-[2025-06-30 21:24:11] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:24:11] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:24:11] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:24:12] Client version: no bootstrapper found
-[2025-06-30 21:24:12] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:24:12] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:24:12] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:24:13] Client version: no bootstrapper found
-[2025-06-30 21:24:13] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:24:13] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:24:13] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:24:14] Client version: no bootstrapper found
-[2025-06-30 21:24:14] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:24:14] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:24:14] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:24:15] Client version: no bootstrapper found
-[2025-06-30 21:24:15] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:24:15] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:24:15] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:24:16] Client version: no bootstrapper found
-[2025-06-30 21:24:16] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:24:16] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:24:16] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:24:18] Client version: no bootstrapper found
-[2025-06-30 21:24:18] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:24:18] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:24:18] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:24:19] Client version: no bootstrapper found
-[2025-06-30 21:24:19] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:24:19] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:24:19] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:24:20] Client version: no bootstrapper found
-[2025-06-30 21:24:20] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:24:20] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:24:20] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:24:21] Client version: no bootstrapper found
-[2025-06-30 21:24:21] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:24:21] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:24:21] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:24:22] Client version: no bootstrapper found
-[2025-06-30 21:24:22] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:24:22] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:24:22] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:24:23] Client version: no bootstrapper found
-[2025-06-30 21:24:23] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:24:23] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:24:23] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:24:24] Client version: no bootstrapper found
-[2025-06-30 21:24:24] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:24:25] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:24:25] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:24:26] Client version: no bootstrapper found
-[2025-06-30 21:24:26] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:24:26] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:24:26] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:24:26] Client version: no bootstrapper found
-[2025-06-30 21:24:26] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:24:27] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:24:27] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:24:27] Client version: no bootstrapper found
-[2025-06-30 21:24:27] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:24:28] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:24:28] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:24:28] Client version: no bootstrapper found
-[2025-06-30 21:24:28] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:24:28] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:24:28] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:25:01] Client version: no bootstrapper found
-[2025-06-30 21:25:01] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:25:02] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:25:02] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:25:04] Client version: no bootstrapper found
-[2025-06-30 21:25:04] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:25:04] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:25:04] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:25:05] Client version: no bootstrapper found
-[2025-06-30 21:25:05] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:25:05] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:25:05] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:25:06] Client version: no bootstrapper found
-[2025-06-30 21:25:06] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:25:06] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:25:06] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:25:06] Client version: no bootstrapper found
-[2025-06-30 21:25:06] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:25:07] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:25:07] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:25:07] Client version: no bootstrapper found
-[2025-06-30 21:25:07] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:25:08] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:25:08] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:26:20] Client version: no bootstrapper found
-[2025-06-30 21:26:20] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:26:20] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:26:20] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:26:22] Client version: no bootstrapper found
-[2025-06-30 21:26:22] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:26:22] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:26:22] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:26:23] Client version: no bootstrapper found
-[2025-06-30 21:26:23] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:26:23] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:26:23] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:26:24] Client version: no bootstrapper found
-[2025-06-30 21:26:24] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:26:25] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:26:25] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:26:25] Client version: no bootstrapper found
-[2025-06-30 21:26:25] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:26:25] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
-[2025-06-30 21:26:25] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:27:18] Client version: no bootstrapper found
-[2025-06-30 21:27:18] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:27:18] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:27:18] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:27:21] Client version: no bootstrapper found
-[2025-06-30 21:27:21] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:27:21] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:27:21] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:29:25] Client version: no bootstrapper found
-[2025-06-30 21:29:25] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:29:25] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:29:25] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
-
-
-[2025-06-30 21:29:41] Client version: no bootstrapper found
-[2025-06-30 21:29:41] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
-[2025-06-30 21:29:41] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
-[2025-06-30 21:29:41] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
+[2025-06-30 23:30:18] Client version: no bootstrapper found
+[2025-06-30 23:30:18] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:30:18] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
+[2025-06-30 23:30:18] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
+
+
+[2025-06-30 23:30:33] Client version: no bootstrapper found
+[2025-06-30 23:30:33] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:30:33] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
+[2025-06-30 23:30:33] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
+
+
+[2025-06-30 23:34:50] Client version: no bootstrapper found
+[2025-06-30 23:34:50] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:34:50] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
+[2025-06-30 23:34:50] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
+
+
+[2025-06-30 23:39:01] Client version: no bootstrapper found
+[2025-06-30 23:39:01] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:39:01] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
+[2025-06-30 23:39:01] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
+
+
+[2025-06-30 23:39:22] Client version: no bootstrapper found
+[2025-06-30 23:39:22] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:39:22] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
+[2025-06-30 23:39:22] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
+
+
+[2025-06-30 23:39:27] Client version: no bootstrapper found
+[2025-06-30 23:39:27] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:39:42] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): HTTP fetch failed
+[2025-06-30 23:39:42] Connectivity test: result=TimedOut (since 0.0s ago), prev=Unknown, in progress=0
+[2025-06-30 23:39:49] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:40:04] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): HTTP fetch failed
+[2025-06-30 23:40:04] Connectivity test: result=TimedOut (since 21.8s ago), prev=Unknown, in progress=0
+[2025-06-30 23:40:11] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:40:26] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): HTTP fetch failed
+[2025-06-30 23:40:26] Connectivity test: result=TimedOut (since 44.1s ago), prev=Unknown, in progress=0
+[2025-06-30 23:40:32] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:40:47] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): HTTP fetch failed
+[2025-06-30 23:40:47] Connectivity test: result=TimedOut (since 65.2s ago), prev=Unknown, in progress=0
+[2025-06-30 23:40:54] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:41:09] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): HTTP fetch failed
+[2025-06-30 23:41:09] Connectivity test: result=TimedOut (since 87.1s ago), prev=Unknown, in progress=0
+[2025-06-30 23:41:17] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:41:32] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): HTTP fetch failed
+[2025-06-30 23:41:32] Connectivity test: result=TimedOut (since 110.4s ago), prev=Unknown, in progress=0
+[2025-06-30 23:41:43] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+
+
+[2025-06-30 23:42:05] Client version: no bootstrapper found
+[2025-06-30 23:42:05] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:42:05] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
+[2025-06-30 23:42:05] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
+
+
+[2025-06-30 23:42:39] Client version: no bootstrapper found
+[2025-06-30 23:42:39] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:42:54] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): HTTP fetch failed
+[2025-06-30 23:42:54] Connectivity test: result=TimedOut (since 0.0s ago), prev=Unknown, in progress=0
+[2025-06-30 23:43:00] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:43:15] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): HTTP fetch failed
+[2025-06-30 23:43:15] Connectivity test: result=TimedOut (since 20.8s ago), prev=Unknown, in progress=0
+[2025-06-30 23:43:21] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:43:36] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): HTTP fetch failed
+[2025-06-30 23:43:36] Connectivity test: result=TimedOut (since 42.4s ago), prev=Unknown, in progress=0
+
+
+[2025-06-30 23:43:49] Client version: no bootstrapper found
+[2025-06-30 23:43:49] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:43:50] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
+[2025-06-30 23:43:50] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
+
+
+[2025-06-30 23:43:54] Client version: no bootstrapper found
+[2025-06-30 23:43:54] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:44:09] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): HTTP fetch failed
+[2025-06-30 23:44:09] Connectivity test: result=TimedOut (since 0.0s ago), prev=Unknown, in progress=0
+[2025-06-30 23:44:16] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:44:31] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): HTTP fetch failed
+[2025-06-30 23:44:31] Connectivity test: result=TimedOut (since 22.0s ago), prev=Unknown, in progress=0
+[2025-06-30 23:44:37] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:44:52] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): HTTP fetch failed
+[2025-06-30 23:44:52] Connectivity test: result=TimedOut (since 42.8s ago), prev=Unknown, in progress=0
+[2025-06-30 23:44:58] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:45:13] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): HTTP fetch failed
+[2025-06-30 23:45:13] Connectivity test: result=TimedOut (since 64.0s ago), prev=Unknown, in progress=0
+[2025-06-30 23:45:20] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+
+
+[2025-06-30 23:46:35] Client version: no bootstrapper found
+[2025-06-30 23:46:35] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:46:36] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
+[2025-06-30 23:46:36] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
+
+
+[2025-06-30 23:46:40] Client version: no bootstrapper found
+[2025-06-30 23:46:40] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:46:55] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): HTTP fetch failed
+[2025-06-30 23:46:55] Connectivity test: result=TimedOut (since 0.0s ago), prev=Unknown, in progress=0
+[2025-06-30 23:47:01] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:47:16] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): HTTP fetch failed
+[2025-06-30 23:47:16] Connectivity test: result=TimedOut (since 21.1s ago), prev=Unknown, in progress=0
+[2025-06-30 23:47:23] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:47:38] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): HTTP fetch failed
+[2025-06-30 23:47:38] Connectivity test: result=TimedOut (since 43.2s ago), prev=Unknown, in progress=0
+[2025-06-30 23:47:46] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:48:01] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): HTTP fetch failed
+[2025-06-30 23:48:01] Connectivity test: result=TimedOut (since 65.7s ago), prev=Unknown, in progress=0
+[2025-06-30 23:48:09] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:48:24] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): HTTP fetch failed
+[2025-06-30 23:48:24] Connectivity test: result=TimedOut (since 88.8s ago), prev=Unknown, in progress=0
+[2025-06-30 23:48:34] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:48:49] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): HTTP fetch failed
+[2025-06-30 23:48:49] Connectivity test: result=TimedOut (since 113.2s ago), prev=Unknown, in progress=0
+[2025-06-30 23:48:57] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+
+
+[2025-06-30 23:50:24] Client version: no bootstrapper found
+[2025-06-30 23:50:24] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:50:24] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
+[2025-06-30 23:50:24] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
+
+
+[2025-06-30 23:50:30] Client version: no bootstrapper found
+[2025-06-30 23:50:30] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:50:45] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): HTTP fetch failed
+[2025-06-30 23:50:45] Connectivity test: result=TimedOut (since 0.0s ago), prev=Unknown, in progress=0
+[2025-06-30 23:50:50] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:51:05] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): HTTP fetch failed
+[2025-06-30 23:51:05] Connectivity test: result=TimedOut (since 20.6s ago), prev=Unknown, in progress=0
+[2025-06-30 23:51:12] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:51:27] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): HTTP fetch failed
+[2025-06-30 23:51:27] Connectivity test: result=TimedOut (since 41.9s ago), prev=Unknown, in progress=0
+[2025-06-30 23:51:34] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:51:49] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): HTTP fetch failed
+[2025-06-30 23:51:49] Connectivity test: result=TimedOut (since 64.7s ago), prev=Unknown, in progress=0
+[2025-06-30 23:51:57] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:52:12] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): HTTP fetch failed
+[2025-06-30 23:52:12] Connectivity test: result=TimedOut (since 87.0s ago), prev=Unknown, in progress=0
+[2025-06-30 23:52:20] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:52:35] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): HTTP fetch failed
+[2025-06-30 23:52:35] Connectivity test: result=TimedOut (since 109.9s ago), prev=Unknown, in progress=0
+[2025-06-30 23:52:45] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:53:00] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): HTTP fetch failed
+[2025-06-30 23:53:00] Connectivity test: result=TimedOut (since 135.6s ago), prev=Unknown, in progress=0
+[2025-06-30 23:53:10] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:53:25] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): HTTP fetch failed
+[2025-06-30 23:53:25] Connectivity test: result=TimedOut (since 160.4s ago), prev=Unknown, in progress=0
+[2025-06-30 23:53:37] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:53:52] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): HTTP fetch failed
+[2025-06-30 23:53:52] Connectivity test: result=TimedOut (since 187.2s ago), prev=Unknown, in progress=0
+[2025-06-30 23:54:03] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:54:18] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): HTTP fetch failed
+[2025-06-30 23:54:18] Connectivity test: result=TimedOut (since 213.8s ago), prev=Unknown, in progress=0
+[2025-06-30 23:54:31] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:54:46] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): HTTP fetch failed
+[2025-06-30 23:54:46] Connectivity test: result=TimedOut (since 241.5s ago), prev=Unknown, in progress=0
+[2025-06-30 23:54:59] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:55:14] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): HTTP fetch failed
+[2025-06-30 23:55:14] Connectivity test: result=TimedOut (since 269.8s ago), prev=Unknown, in progress=0
+[2025-06-30 23:55:31] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:55:46] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): HTTP fetch failed
+[2025-06-30 23:55:46] Connectivity test: result=TimedOut (since 301.6s ago), prev=Unknown, in progress=0
+[2025-06-30 23:56:05] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:56:20] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): HTTP fetch failed
+[2025-06-30 23:56:20] Connectivity test: result=TimedOut (since 335.6s ago), prev=Unknown, in progress=0
+[2025-06-30 23:56:42] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:56:57] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): HTTP fetch failed
+[2025-06-30 23:56:57] Connectivity test: result=TimedOut (since 371.9s ago), prev=Unknown, in progress=0
+[2025-06-30 23:57:21] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:57:36] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): HTTP fetch failed
+[2025-06-30 23:57:36] Connectivity test: result=TimedOut (since 411.0s ago), prev=Unknown, in progress=0
+[2025-06-30 23:57:58] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:58:13] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): HTTP fetch failed
+[2025-06-30 23:58:13] Connectivity test: result=TimedOut (since 447.9s ago), prev=Unknown, in progress=0
+[2025-06-30 23:58:40] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-06-30 23:58:55] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): HTTP fetch failed
+[2025-06-30 23:58:55] Connectivity test: result=TimedOut (since 490.7s ago), prev=Unknown, in progress=0
+
+
+[2025-07-01 00:02:12] Client version: no bootstrapper found
+[2025-07-01 00:02:12] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-07-01 00:02:12] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
+[2025-07-01 00:02:12] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
+
+
+[2025-07-01 00:02:17] Client version: no bootstrapper found
+[2025-07-01 00:02:17] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-07-01 00:02:32] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): HTTP fetch failed
+[2025-07-01 00:02:32] Connectivity test: result=TimedOut (since 0.0s ago), prev=Unknown, in progress=0
+[2025-07-01 00:02:37] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-07-01 00:02:52] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): HTTP fetch failed
+[2025-07-01 00:02:52] Connectivity test: result=TimedOut (since 20.4s ago), prev=Unknown, in progress=0
+[2025-07-01 00:03:00] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+
+
+[2025-07-01 00:03:24] Client version: no bootstrapper found
+[2025-07-01 00:03:24] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-07-01 00:03:24] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
+[2025-07-01 00:03:24] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
+
+
+[2025-07-01 00:03:29] Client version: no bootstrapper found
+[2025-07-01 00:03:29] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-07-01 00:03:29] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
+[2025-07-01 00:03:29] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
+
+
+[2025-07-01 00:05:08] Client version: no bootstrapper found
+[2025-07-01 00:05:08] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-07-01 00:05:08] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
+[2025-07-01 00:05:08] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
+
+
+[2025-07-01 00:05:27] Client version: no bootstrapper found
+[2025-07-01 00:05:27] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-07-01 00:05:27] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
+[2025-07-01 00:05:27] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
+
+
+[2025-07-01 00:11:49] Client version: no bootstrapper found
+[2025-07-01 00:11:49] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-07-01 00:11:49] Connectivity test (2.16.53.48:80 (2.16.53.48:80)): OK!
+[2025-07-01 00:11:49] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
+
+
+[2025-07-01 00:13:56] Client version: no bootstrapper found
+[2025-07-01 00:13:56] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-07-01 00:13:56] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
+[2025-07-01 00:13:56] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
+
+
+[2025-07-01 00:14:10] Client version: no bootstrapper found
+[2025-07-01 00:14:10] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-07-01 00:14:10] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
+[2025-07-01 00:14:10] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
+
+
+[2025-07-01 00:14:29] Client version: no bootstrapper found
+[2025-07-01 00:14:29] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-07-01 00:14:29] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
+[2025-07-01 00:14:29] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
+
+
+[2025-07-01 00:59:29] Client version: no bootstrapper found
+[2025-07-01 00:59:29] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-07-01 00:59:29] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
+[2025-07-01 00:59:29] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0
+
+
+[2025-07-01 00:59:53] Client version: no bootstrapper found
+[2025-07-01 00:59:53] Connectivity test: Starting test, fetching 'http://test.steampowered.com/204'
+[2025-07-01 00:59:53] Connectivity test (2.16.53.41:80 (2.16.53.41:80)): OK!
+[2025-07-01 00:59:53] Connectivity test: result=Connected (since 0.0s ago), prev=Unknown, in progress=0

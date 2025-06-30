@@ -1,0 +1,4 @@
+"srcds_addons"
+{
+	"3511283606"		"W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\steam_cache\content\4000\3511283606"
+}

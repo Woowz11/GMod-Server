@@ -1,0 +1,42 @@
+
+
+[2025-06-30 23:34:34] Client version: no bootstrapper found
+[2025-06-30 23:34:34] Log session started
+[2025-06-30 23:34:34] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 23:34:34] Log session started
+[2025-06-30 23:34:34] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 23:34:34] Log session started
+[2025-06-30 23:34:34] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 23:34:34] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 23:34:34] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 23:34:34] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 23:34:34] CCMInterface::YieldingConnect -- calling ISteamDirectory/GetCMListForConnect web api
+[2025-06-30 23:34:34] GetCMListForConnect -- got 8 Netfilter CMs and 152 WebSocket CMs
+[2025-06-30 23:34:34] GetCMListForConnect -- DC 'fra2' count: 23
+[2025-06-30 23:34:34] GetCMListForConnect -- DC 'fra1' count: 24
+[2025-06-30 23:34:34] GetCMListForConnect -- DC 'sto2' count: 21
+[2025-06-30 23:34:34] GetCMListForConnect -- DC 'sto1' count: 22
+[2025-06-30 23:34:34] GetCMListForConnect -- DC 'ams1' count: 20
+[2025-06-30 23:34:34] GetCMListForConnect -- DC 'vie1' count: 22
+[2025-06-30 23:34:34] GetCMListForConnect -- DC 'par1' count: 21
+[2025-06-30 23:34:34] GetCMListForConnect -- DC 'lhr1' count: 7
+[2025-06-30 23:34:34] [Connecting, 4, 0] [A:1:0:0] CM Directory list says 95% of connections should be websockets, we rolled 80 - using WebSockets as default.
+[2025-06-30 23:34:34] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra1.steamserver.net:27020) starting...
+[2025-06-30 23:34:34] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra1.steamserver.net:27024) starting...
+[2025-06-30 23:34:34] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra1.steamserver.net:27018) starting...
+[2025-06-30 23:34:34] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra2.steamserver.net:27023) starting...
+[2025-06-30 23:34:35] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra1.steamserver.net:27018) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-30 23:34:35] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra2.steamserver.net:27023) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-30 23:34:35] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra1.steamserver.net:27020) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-30 23:34:35] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra1.steamserver.net:27024) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-30 23:34:35] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-sto1.steamserver.net:443) starting...
+[2025-06-30 23:34:35] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-sto2.steamserver.net:27021) starting...
+[2025-06-30 23:34:35] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto2.steamserver.net:27022) starting...
+[2025-06-30 23:34:35] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-sto1.steamserver.net:27018) starting...
+[2025-06-30 23:34:40] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-sto1.steamserver.net:443) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-30 23:34:40] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto2.steamserver.net:27022) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-30 23:34:40] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-sto1.steamserver.net:27018) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-30 23:34:40] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-sto2.steamserver.net:27021) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-30 23:34:40] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto1.steamserver.net:27019) starting...
+[2025-06-30 23:34:40] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra2.steamserver.net:443) starting...
+[2025-06-30 23:34:48] [Connecting, 4, 0] [A:1:0:0] Log session ended

@@ -1,9 +1,0 @@
-"patch"
-{
-	include "materials/models/gredwitch/common/base_wt.vmt"
-	insert
-	{
-	$basetexture				"models/gredwitch/common/rifled_barrel_a_c"
-	$bumpmap					"models/gredwitch/common/rifled_barrel_a_n"
-}
-}

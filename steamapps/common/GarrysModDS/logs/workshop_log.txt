@@ -1,0 +1,112 @@
+
+
+[2025-06-30 23:39:25] Client version: no bootstrapper found
+[2025-06-30 23:39:25] [AppID 4000] Loaded workshop items in "W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\steam_cache" (0 installed, 0 needed)
+[2025-06-30 23:39:25] [AppID 4000] GetDetails request 0x1 - batch (0-1 of 1) => not in cache, requesting from Steam
+
+
+[2025-06-30 23:42:07] Client version: no bootstrapper found
+[2025-06-30 23:42:07] [AppID 4000] Loaded workshop items in "W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\steam_cache" (0 installed, 0 needed)
+[2025-06-30 23:42:07] [AppID 4000] GetDetails request 0x1 - batch (0-1 of 1) => not in cache, requesting from Steam
+[2025-06-30 23:42:07] [AppID 4000] GetDetails request 0x2 - batch (0-5 of 5) => not in cache, requesting from Steam
+[2025-06-30 23:42:08] [AppID 4000] Download item 3504739480 requested by app
+[2025-06-30 23:42:08] [AppID 4000] Starting Workshop download job (requested item 3504739480 )
+[2025-06-30 23:42:08] [AppID 4000] Detected workshop change (latest from server) : changed cached item 3504739480, new manifest 6661425908119148638
+[2025-06-30 23:42:08] [AppID 4000] Workshop update job started while app is running, commit : yes
+[2025-06-30 23:42:11] [AppID 4000] Download item 3504739480 result : OK
+[2025-06-30 23:42:11] [AppID 4000] Finished Workshop download job : No Error
+[2025-06-30 23:42:12] [AppID 4000] Updating workshop item details failed with Access Denied
+[2025-06-30 23:42:12] [AppID 4000] Download item 1987462330 requested by app
+[2025-06-30 23:42:12] [AppID 4000] Starting Workshop download job (requested item 1987462330 )
+[2025-06-30 23:42:12] [AppID 4000] Detected workshop change (latest from server) : changed cached item 1987462330, new manifest 1001506957870100783
+[2025-06-30 23:42:12] [AppID 4000] Workshop update job started while app is running, commit : yes
+[2025-06-30 23:42:25] [AppID 4000] Download item 1987462330 result : OK
+[2025-06-30 23:42:25] [AppID 4000] Finished Workshop download job : No Error
+[2025-06-30 23:42:25] [AppID 4000] Download item 2916632257 requested by app
+[2025-06-30 23:42:25] [AppID 4000] Starting Workshop download job (requested item 2916632257 )
+[2025-06-30 23:42:25] [AppID 4000] Detected workshop change (latest from server) : changed cached item 2916632257, new manifest 4061984708195981243
+[2025-06-30 23:42:25] [AppID 4000] Workshop update job started while app is running, commit : yes
+[2025-06-30 23:42:30] [AppID 4000] Download item 2916632257 result : OK
+[2025-06-30 23:42:30] [AppID 4000] Finished Workshop download job : No Error
+[2025-06-30 23:42:31] [AppID 4000] Download item 1724606547 requested by app
+[2025-06-30 23:42:31] [AppID 4000] Starting Workshop download job (requested item 1724606547 )
+[2025-06-30 23:42:31] [AppID 4000] Detected workshop change (latest from server) : changed cached item 1724606547, new manifest 4726779731762578451
+[2025-06-30 23:42:31] [AppID 4000] Workshop update job started while app is running, commit : yes
+[2025-06-30 23:42:32] [AppID 4000] Download item 1724606547 result : OK
+[2025-06-30 23:42:32] [AppID 4000] Finished Workshop download job : No Error
+[2025-06-30 23:42:33] [AppID 4000] Download item 3313894749 requested by app
+[2025-06-30 23:42:33] [AppID 4000] Starting Workshop download job (requested item 3313894749 )
+[2025-06-30 23:42:33] [AppID 4000] Detected workshop change (latest from server) : changed cached item 3313894749, new manifest 4665698005161861485
+[2025-06-30 23:42:33] [AppID 4000] Workshop update job started while app is running, commit : yes
+[2025-06-30 23:42:36] [AppID 4000] Download item 3313894749 result : OK
+[2025-06-30 23:42:36] [AppID 4000] Finished Workshop download job : No Error
+
+
+[2025-06-30 23:43:51] Client version: no bootstrapper found
+[2025-06-30 23:43:51] [AppID 4000] Loaded workshop items in "W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\steam_cache" (5 installed, 5 needed)
+[2025-06-30 23:43:51] [AppID 4000] GetDetails request 0x1 - batch (0-1 of 1) => not in cache, requesting from Steam
+[2025-06-30 23:43:52] [AppID 4000] GetDetails request 0x2 - batch (0-5 of 5) => not in cache, requesting from Steam
+
+
+[2025-06-30 23:46:38] Client version: no bootstrapper found
+[2025-06-30 23:46:38] [AppID 4000] Loaded workshop items in "W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\steam_cache" (5 installed, 5 needed)
+[2025-06-30 23:46:38] [AppID 4000] GetDetails request 0x1 - batch (0-1 of 1) => not in cache, requesting from Steam
+[2025-06-30 23:46:38] [AppID 4000] GetDetails request 0x2 - batch (0-5 of 5) => not in cache, requesting from Steam
+
+
+[2025-06-30 23:50:27] Client version: no bootstrapper found
+[2025-06-30 23:50:27] [AppID 4000] Loaded workshop items in "W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\steam_cache" (5 installed, 5 needed)
+[2025-06-30 23:50:27] [AppID 4000] GetDetails request 0x1 - batch (0-1 of 1) => not in cache, requesting from Steam
+[2025-06-30 23:50:27] [AppID 4000] GetDetails request 0x2 - batch (0-5 of 5) => not in cache, requesting from Steam
+
+
+[2025-07-01 00:02:14] Client version: no bootstrapper found
+[2025-07-01 00:02:14] [AppID 4000] Loaded workshop items in "W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\steam_cache" (5 installed, 5 needed)
+[2025-07-01 00:02:14] [AppID 4000] GetDetails request 0x1 - batch (0-1 of 1) => not in cache, requesting from Steam
+[2025-07-01 00:02:14] [AppID 4000] GetDetails request 0x2 - batch (0-5 of 5) => not in cache, requesting from Steam
+
+
+[2025-07-01 00:03:26] Client version: no bootstrapper found
+[2025-07-01 00:03:26] [AppID 4000] Loaded workshop items in "W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\steam_cache" (5 installed, 5 needed)
+[2025-07-01 00:03:26] [AppID 4000] GetDetails request 0x1 - batch (0-1 of 1) => not in cache, requesting from Steam
+[2025-07-01 00:03:26] [AppID 4000] GetDetails request 0x2 - batch (0-5 of 5) => not in cache, requesting from Steam
+
+
+[2025-07-01 00:05:10] Client version: no bootstrapper found
+[2025-07-01 00:05:10] [AppID 4000] Loaded workshop items in "W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\steam_cache" (5 installed, 5 needed)
+[2025-07-01 00:05:10] [AppID 4000] GetDetails request 0x1 - batch (0-1 of 1) => not in cache, requesting from Steam
+[2025-07-01 00:05:10] [AppID 4000] GetDetails request 0x2 - batch (0-6 of 6) => not in cache, requesting from Steam
+[2025-07-01 00:05:10] [AppID 4000] Download item 2214712098 requested by app
+[2025-07-01 00:05:10] [AppID 4000] Starting Workshop download job (requested item 2214712098 )
+[2025-07-01 00:05:11] [AppID 4000] Detected workshop change (latest from server) : changed cached item 2214712098, new manifest 4875762516634031230
+[2025-07-01 00:05:11] [AppID 4000] Workshop update job started while app is running, commit : yes
+[2025-07-01 00:05:24] [AppID 4000] Download item 2214712098 result : OK
+[2025-07-01 00:05:24] [AppID 4000] Finished Workshop download job : No Error
+[2025-07-01 00:05:24] [AppID 4000] Updating workshop item details failed with Access Denied
+
+
+[2025-07-01 00:11:51] Client version: no bootstrapper found
+[2025-07-01 00:11:51] [AppID 4000] Loaded workshop items in "W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\steam_cache" (0 installed, 0 needed)
+[2025-07-01 00:11:51] [AppID 4000] GetDetails request 0x1 - batch (0-1 of 1) => not in cache, requesting from Steam
+[2025-07-01 00:11:51] [AppID 4000] GetDetails request 0x2 - batch (0-1 of 1) => not in cache, requesting from Steam
+[2025-07-01 00:11:51] [AppID 4000] Download item 3511283606 requested by app
+[2025-07-01 00:11:51] [AppID 4000] Starting Workshop download job (requested item 3511283606 )
+[2025-07-01 00:11:52] [AppID 4000] Detected workshop change (latest from server) : changed cached item 3511283606, new manifest 1315277886478142077
+[2025-07-01 00:11:52] [AppID 4000] Workshop update job started while app is running, commit : yes
+[2025-07-01 00:13:53] [AppID 4000] Download item 3511283606 result : OK
+[2025-07-01 00:13:53] [AppID 4000] Finished Workshop download job : No Error
+[2025-07-01 00:13:54] [AppID 4000] Updating workshop item details failed with Access Denied
+
+
+[2025-07-01 00:14:12] Client version: no bootstrapper found
+[2025-07-01 00:14:12] [AppID 4000] Loaded workshop items in "W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\steam_cache" (1 installed, 1 needed)
+[2025-07-01 00:14:12] [AppID 4000] GetDetails request 0x1 - batch (0-1 of 1) => not in cache, requesting from Steam
+[2025-07-01 00:14:12] [AppID 4000] GetDetails request 0x2 - batch (0-1 of 1) => not in cache, requesting from Steam
+[2025-07-01 00:14:13] [AppID 4000] Updating workshop item details failed with Access Denied
+
+
+[2025-07-01 00:59:31] Client version: no bootstrapper found
+[2025-07-01 00:59:31] [AppID 4000] Loaded workshop items in "W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\steam_cache" (1 installed, 1 needed)
+[2025-07-01 00:59:31] [AppID 4000] GetDetails request 0x1 - batch (0-1 of 1) => not in cache, requesting from Steam
+[2025-07-01 00:59:31] [AppID 4000] GetDetails request 0x2 - batch (0-1 of 1) => not in cache, requesting from Steam
+[2025-07-01 00:59:32] [AppID 4000] Updating workshop item details failed with Access Denied

@@ -1,704 +1,112 @@
 
 
-[2025-06-29 00:11:47] Client version: no bootstrapper found
-[2025-06-29 00:11:47] WebUITransport: Shutting down
+[2025-06-30 22:35:59] Client version: no bootstrapper found
+[2025-06-30 22:35:59] WebUITransport: Shutting down
 
 
-[2025-06-29 00:27:44] Client version: no bootstrapper found
-[2025-06-29 00:27:44] WebUITransport: Shutting down
+[2025-06-30 22:39:18] Client version: no bootstrapper found
+[2025-06-30 22:39:18] WebUITransport: Shutting down
 
 
-[2025-06-29 00:30:00] Client version: no bootstrapper found
-[2025-06-29 00:30:00] WebUITransport: Shutting down
+[2025-06-30 22:49:21] Client version: no bootstrapper found
+[2025-06-30 22:49:21] WebUITransport: Shutting down
 
 
-[2025-06-29 00:32:32] Client version: no bootstrapper found
-[2025-06-29 00:32:32] WebUITransport: Shutting down
+[2025-06-30 22:54:58] Client version: no bootstrapper found
+[2025-06-30 22:54:58] WebUITransport: Shutting down
 
 
-[2025-06-29 01:36:33] Client version: no bootstrapper found
-[2025-06-29 01:36:33] WebUITransport: Shutting down
+[2025-06-30 22:57:17] Client version: no bootstrapper found
+[2025-06-30 22:57:17] WebUITransport: Shutting down
 
 
-[2025-06-29 01:44:31] Client version: no bootstrapper found
-[2025-06-29 01:44:31] WebUITransport: Shutting down
+[2025-06-30 23:07:13] Client version: no bootstrapper found
+[2025-06-30 23:07:13] WebUITransport: Shutting down
 
 
-[2025-06-29 02:05:17] Client version: no bootstrapper found
-[2025-06-29 02:05:17] WebUITransport: Shutting down
+[2025-06-30 23:09:47] Client version: no bootstrapper found
+[2025-06-30 23:09:47] WebUITransport: Shutting down
 
 
-[2025-06-29 02:09:44] Client version: no bootstrapper found
-[2025-06-29 02:09:44] WebUITransport: Shutting down
+[2025-06-30 23:09:54] Client version: no bootstrapper found
+[2025-06-30 23:09:54] WebUITransport: Shutting down
 
 
-[2025-06-29 02:10:34] Client version: no bootstrapper found
-[2025-06-29 02:10:34] WebUITransport: Shutting down
+[2025-06-30 23:10:51] Client version: no bootstrapper found
+[2025-06-30 23:10:51] WebUITransport: Shutting down
 
 
-[2025-06-29 02:21:56] Client version: no bootstrapper found
-[2025-06-29 02:21:56] WebUITransport: Shutting down
+[2025-06-30 23:15:19] Client version: no bootstrapper found
+[2025-06-30 23:15:19] WebUITransport: Shutting down
 
 
-[2025-06-29 02:22:21] Client version: no bootstrapper found
-[2025-06-29 02:22:21] WebUITransport: Shutting down
+[2025-06-30 23:21:42] Client version: no bootstrapper found
+[2025-06-30 23:21:42] WebUITransport: Shutting down
 
 
-[2025-06-29 02:22:39] Client version: no bootstrapper found
-[2025-06-29 02:22:39] WebUITransport: Shutting down
+[2025-06-30 23:23:54] Client version: no bootstrapper found
+[2025-06-30 23:23:54] WebUITransport: Shutting down
 
 
-[2025-06-29 02:22:59] Client version: no bootstrapper found
-[2025-06-29 02:22:59] WebUITransport: Shutting down
+[2025-06-30 23:30:29] Client version: no bootstrapper found
+[2025-06-30 23:30:29] WebUITransport: Shutting down
 
 
-[2025-06-29 02:28:17] Client version: no bootstrapper found
-[2025-06-29 02:28:17] WebUITransport: Shutting down
+[2025-06-30 23:34:30] Client version: no bootstrapper found
+[2025-06-30 23:34:30] WebUITransport: Shutting down
 
 
-[2025-06-29 02:34:15] Client version: no bootstrapper found
-[2025-06-29 02:34:15] WebUITransport: Shutting down
+[2025-06-30 23:34:46] Client version: no bootstrapper found
+[2025-06-30 23:34:46] WebUITransport: Shutting down
 
 
-[2025-06-29 02:34:47] Client version: no bootstrapper found
-[2025-06-29 02:34:47] WebUITransport: Shutting down
+[2025-06-30 23:34:48] Client version: no bootstrapper found
+[2025-06-30 23:34:48] WebUITransport: Shutting down
 
 
-[2025-06-29 02:37:45] Client version: no bootstrapper found
-[2025-06-29 02:37:45] WebUITransport: Shutting down
+[2025-06-30 23:39:01] Client version: no bootstrapper found
+[2025-06-30 23:39:01] WebUITransport: Shutting down
 
 
-[2025-06-29 02:39:43] Client version: no bootstrapper found
-[2025-06-29 02:39:43] WebUITransport: Shutting down
+[2025-06-30 23:39:25] Client version: no bootstrapper found
+[2025-06-30 23:39:25] WebUITransport: Shutting down
 
 
-[2025-06-29 02:44:19] Client version: no bootstrapper found
-[2025-06-29 02:44:19] WebUITransport: Shutting down
+[2025-06-30 23:42:37] Client version: no bootstrapper found
+[2025-06-30 23:42:37] WebUITransport: Shutting down
 
 
-[2025-06-29 02:44:31] Client version: no bootstrapper found
-[2025-06-29 02:44:31] WebUITransport: Shutting down
+[2025-06-30 23:43:52] Client version: no bootstrapper found
+[2025-06-30 23:43:52] WebUITransport: Shutting down
 
 
-[2025-06-29 02:44:34] Client version: no bootstrapper found
-[2025-06-29 02:44:34] WebUITransport: Shutting down
+[2025-06-30 23:46:39] Client version: no bootstrapper found
+[2025-06-30 23:46:39] WebUITransport: Shutting down
 
 
-[2025-06-29 02:44:35] Client version: no bootstrapper found
-[2025-06-29 02:44:35] WebUITransport: Shutting down
+[2025-06-30 23:50:28] Client version: no bootstrapper found
+[2025-06-30 23:50:28] WebUITransport: Shutting down
 
 
-[2025-06-29 02:44:36] Client version: no bootstrapper found
-[2025-06-29 02:44:36] WebUITransport: Shutting down
+[2025-07-01 00:02:15] Client version: no bootstrapper found
+[2025-07-01 00:02:15] WebUITransport: Shutting down
 
 
-[2025-06-29 02:44:37] Client version: no bootstrapper found
-[2025-06-29 02:44:37] WebUITransport: Shutting down
+[2025-07-01 00:03:27] Client version: no bootstrapper found
+[2025-07-01 00:03:27] WebUITransport: Shutting down
 
 
-[2025-06-29 02:44:39] Client version: no bootstrapper found
-[2025-06-29 02:44:39] WebUITransport: Shutting down
+[2025-07-01 00:05:25] Client version: no bootstrapper found
+[2025-07-01 00:05:25] WebUITransport: Shutting down
 
 
-[2025-06-29 02:44:40] Client version: no bootstrapper found
-[2025-06-29 02:44:40] WebUITransport: Shutting down
+[2025-07-01 00:13:54] Client version: no bootstrapper found
+[2025-07-01 00:13:54] WebUITransport: Shutting down
 
 
-[2025-06-29 02:44:41] Client version: no bootstrapper found
-[2025-06-29 02:44:41] WebUITransport: Shutting down
+[2025-07-01 00:14:13] Client version: no bootstrapper found
+[2025-07-01 00:14:13] WebUITransport: Shutting down
 
 
-[2025-06-29 02:44:42] Client version: no bootstrapper found
-[2025-06-29 02:44:42] WebUITransport: Shutting down
-
-
-[2025-06-30 21:21:15] Client version: no bootstrapper found
-[2025-06-30 21:21:15] WebUITransport: Shutting down
-
-
-[2025-06-30 21:21:39] Client version: no bootstrapper found
-[2025-06-30 21:21:39] WebUITransport: Shutting down
-
-
-[2025-06-30 21:21:42] Client version: no bootstrapper found
-[2025-06-30 21:21:42] WebUITransport: Shutting down
-
-
-[2025-06-30 21:21:43] Client version: no bootstrapper found
-[2025-06-30 21:21:43] WebUITransport: Shutting down
-
-
-[2025-06-30 21:21:45] Client version: no bootstrapper found
-[2025-06-30 21:21:45] WebUITransport: Shutting down
-
-
-[2025-06-30 21:21:46] Client version: no bootstrapper found
-[2025-06-30 21:21:46] WebUITransport: Shutting down
-
-
-[2025-06-30 21:21:48] Client version: no bootstrapper found
-[2025-06-30 21:21:48] WebUITransport: Shutting down
-
-
-[2025-06-30 21:21:49] Client version: no bootstrapper found
-[2025-06-30 21:21:49] WebUITransport: Shutting down
-
-
-[2025-06-30 21:21:51] Client version: no bootstrapper found
-[2025-06-30 21:21:51] WebUITransport: Shutting down
-
-
-[2025-06-30 21:21:52] Client version: no bootstrapper found
-[2025-06-30 21:21:52] WebUITransport: Shutting down
-
-
-[2025-06-30 21:21:53] Client version: no bootstrapper found
-[2025-06-30 21:21:53] WebUITransport: Shutting down
-
-
-[2025-06-30 21:21:55] Client version: no bootstrapper found
-[2025-06-30 21:21:55] WebUITransport: Shutting down
-
-
-[2025-06-30 21:21:56] Client version: no bootstrapper found
-[2025-06-30 21:21:56] WebUITransport: Shutting down
-
-
-[2025-06-30 21:21:58] Client version: no bootstrapper found
-[2025-06-30 21:21:58] WebUITransport: Shutting down
-
-
-[2025-06-30 21:22:00] Client version: no bootstrapper found
-[2025-06-30 21:22:00] WebUITransport: Shutting down
-
-
-[2025-06-30 21:22:01] Client version: no bootstrapper found
-[2025-06-30 21:22:01] WebUITransport: Shutting down
-
-
-[2025-06-30 21:22:03] Client version: no bootstrapper found
-[2025-06-30 21:22:03] WebUITransport: Shutting down
-
-
-[2025-06-30 21:22:04] Client version: no bootstrapper found
-[2025-06-30 21:22:04] WebUITransport: Shutting down
-
-
-[2025-06-30 21:22:06] Client version: no bootstrapper found
-[2025-06-30 21:22:06] WebUITransport: Shutting down
-
-
-[2025-06-30 21:22:07] Client version: no bootstrapper found
-[2025-06-30 21:22:07] WebUITransport: Shutting down
-
-
-[2025-06-30 21:22:09] Client version: no bootstrapper found
-[2025-06-30 21:22:09] WebUITransport: Shutting down
-
-
-[2025-06-30 21:22:11] Client version: no bootstrapper found
-[2025-06-30 21:22:11] WebUITransport: Shutting down
-
-
-[2025-06-30 21:22:12] Client version: no bootstrapper found
-[2025-06-30 21:22:12] WebUITransport: Shutting down
-
-
-[2025-06-30 21:22:14] Client version: no bootstrapper found
-[2025-06-30 21:22:14] WebUITransport: Shutting down
-
-
-[2025-06-30 21:22:15] Client version: no bootstrapper found
-[2025-06-30 21:22:15] WebUITransport: Shutting down
-
-
-[2025-06-30 21:22:16] Client version: no bootstrapper found
-[2025-06-30 21:22:16] WebUITransport: Shutting down
-
-
-[2025-06-30 21:22:17] Client version: no bootstrapper found
-[2025-06-30 21:22:17] WebUITransport: Shutting down
-
-
-[2025-06-30 21:22:19] Client version: no bootstrapper found
-[2025-06-30 21:22:19] WebUITransport: Shutting down
-
-
-[2025-06-30 21:22:20] Client version: no bootstrapper found
-[2025-06-30 21:22:20] WebUITransport: Shutting down
-
-
-[2025-06-30 21:22:21] Client version: no bootstrapper found
-[2025-06-30 21:22:21] WebUITransport: Shutting down
-
-
-[2025-06-30 21:22:23] Client version: no bootstrapper found
-[2025-06-30 21:22:23] WebUITransport: Shutting down
-
-
-[2025-06-30 21:22:24] Client version: no bootstrapper found
-[2025-06-30 21:22:24] WebUITransport: Shutting down
-
-
-[2025-06-30 21:22:26] Client version: no bootstrapper found
-[2025-06-30 21:22:26] WebUITransport: Shutting down
-
-
-[2025-06-30 21:22:27] Client version: no bootstrapper found
-[2025-06-30 21:22:27] WebUITransport: Shutting down
-
-
-[2025-06-30 21:22:28] Client version: no bootstrapper found
-[2025-06-30 21:22:28] WebUITransport: Shutting down
-
-
-[2025-06-30 21:22:30] Client version: no bootstrapper found
-[2025-06-30 21:22:30] WebUITransport: Shutting down
-
-
-[2025-06-30 21:22:31] Client version: no bootstrapper found
-[2025-06-30 21:22:31] WebUITransport: Shutting down
-
-
-[2025-06-30 21:22:32] Client version: no bootstrapper found
-[2025-06-30 21:22:32] WebUITransport: Shutting down
-
-
-[2025-06-30 21:22:33] Client version: no bootstrapper found
-[2025-06-30 21:22:33] WebUITransport: Shutting down
-
-
-[2025-06-30 21:22:35] Client version: no bootstrapper found
-[2025-06-30 21:22:35] WebUITransport: Shutting down
-
-
-[2025-06-30 21:22:36] Client version: no bootstrapper found
-[2025-06-30 21:22:36] WebUITransport: Shutting down
-
-
-[2025-06-30 21:22:38] Client version: no bootstrapper found
-[2025-06-30 21:22:38] WebUITransport: Shutting down
-
-
-[2025-06-30 21:22:39] Client version: no bootstrapper found
-[2025-06-30 21:22:39] WebUITransport: Shutting down
-
-
-[2025-06-30 21:22:40] Client version: no bootstrapper found
-[2025-06-30 21:22:40] WebUITransport: Shutting down
-
-
-[2025-06-30 21:22:42] Client version: no bootstrapper found
-[2025-06-30 21:22:42] WebUITransport: Shutting down
-
-
-[2025-06-30 21:22:43] Client version: no bootstrapper found
-[2025-06-30 21:22:43] WebUITransport: Shutting down
-
-
-[2025-06-30 21:22:44] Client version: no bootstrapper found
-[2025-06-30 21:22:44] WebUITransport: Shutting down
-
-
-[2025-06-30 21:22:45] Client version: no bootstrapper found
-[2025-06-30 21:22:45] WebUITransport: Shutting down
-
-
-[2025-06-30 21:22:47] Client version: no bootstrapper found
-[2025-06-30 21:22:47] WebUITransport: Shutting down
-
-
-[2025-06-30 21:22:48] Client version: no bootstrapper found
-[2025-06-30 21:22:48] WebUITransport: Shutting down
-
-
-[2025-06-30 21:22:49] Client version: no bootstrapper found
-[2025-06-30 21:22:49] WebUITransport: Shutting down
-
-
-[2025-06-30 21:22:51] Client version: no bootstrapper found
-[2025-06-30 21:22:51] WebUITransport: Shutting down
-
-
-[2025-06-30 21:22:52] Client version: no bootstrapper found
-[2025-06-30 21:22:52] WebUITransport: Shutting down
-
-
-[2025-06-30 21:22:54] Client version: no bootstrapper found
-[2025-06-30 21:22:54] WebUITransport: Shutting down
-
-
-[2025-06-30 21:22:55] Client version: no bootstrapper found
-[2025-06-30 21:22:55] WebUITransport: Shutting down
-
-
-[2025-06-30 21:22:57] Client version: no bootstrapper found
-[2025-06-30 21:22:57] WebUITransport: Shutting down
-
-
-[2025-06-30 21:22:58] Client version: no bootstrapper found
-[2025-06-30 21:22:58] WebUITransport: Shutting down
-
-
-[2025-06-30 21:22:59] Client version: no bootstrapper found
-[2025-06-30 21:22:59] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:01] Client version: no bootstrapper found
-[2025-06-30 21:23:01] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:02] Client version: no bootstrapper found
-[2025-06-30 21:23:02] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:03] Client version: no bootstrapper found
-[2025-06-30 21:23:03] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:04] Client version: no bootstrapper found
-[2025-06-30 21:23:04] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:05] Client version: no bootstrapper found
-[2025-06-30 21:23:05] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:07] Client version: no bootstrapper found
-[2025-06-30 21:23:07] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:08] Client version: no bootstrapper found
-[2025-06-30 21:23:08] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:09] Client version: no bootstrapper found
-[2025-06-30 21:23:09] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:11] Client version: no bootstrapper found
-[2025-06-30 21:23:11] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:12] Client version: no bootstrapper found
-[2025-06-30 21:23:12] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:13] Client version: no bootstrapper found
-[2025-06-30 21:23:13] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:14] Client version: no bootstrapper found
-[2025-06-30 21:23:14] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:15] Client version: no bootstrapper found
-[2025-06-30 21:23:15] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:16] Client version: no bootstrapper found
-[2025-06-30 21:23:16] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:18] Client version: no bootstrapper found
-[2025-06-30 21:23:18] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:19] Client version: no bootstrapper found
-[2025-06-30 21:23:19] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:20] Client version: no bootstrapper found
-[2025-06-30 21:23:20] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:21] Client version: no bootstrapper found
-[2025-06-30 21:23:21] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:22] Client version: no bootstrapper found
-[2025-06-30 21:23:22] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:23] Client version: no bootstrapper found
-[2025-06-30 21:23:23] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:25] Client version: no bootstrapper found
-[2025-06-30 21:23:25] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:26] Client version: no bootstrapper found
-[2025-06-30 21:23:26] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:27] Client version: no bootstrapper found
-[2025-06-30 21:23:27] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:28] Client version: no bootstrapper found
-[2025-06-30 21:23:28] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:30] Client version: no bootstrapper found
-[2025-06-30 21:23:30] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:31] Client version: no bootstrapper found
-[2025-06-30 21:23:31] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:32] Client version: no bootstrapper found
-[2025-06-30 21:23:32] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:33] Client version: no bootstrapper found
-[2025-06-30 21:23:33] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:34] Client version: no bootstrapper found
-[2025-06-30 21:23:34] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:35] Client version: no bootstrapper found
-[2025-06-30 21:23:35] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:36] Client version: no bootstrapper found
-[2025-06-30 21:23:36] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:37] Client version: no bootstrapper found
-[2025-06-30 21:23:37] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:38] Client version: no bootstrapper found
-[2025-06-30 21:23:38] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:39] Client version: no bootstrapper found
-[2025-06-30 21:23:39] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:40] Client version: no bootstrapper found
-[2025-06-30 21:23:40] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:41] Client version: no bootstrapper found
-[2025-06-30 21:23:41] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:42] Client version: no bootstrapper found
-[2025-06-30 21:23:42] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:43] Client version: no bootstrapper found
-[2025-06-30 21:23:43] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:44] Client version: no bootstrapper found
-[2025-06-30 21:23:44] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:45] Client version: no bootstrapper found
-[2025-06-30 21:23:45] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:46] Client version: no bootstrapper found
-[2025-06-30 21:23:46] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:48] Client version: no bootstrapper found
-[2025-06-30 21:23:48] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:49] Client version: no bootstrapper found
-[2025-06-30 21:23:49] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:50] Client version: no bootstrapper found
-[2025-06-30 21:23:50] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:53] Client version: no bootstrapper found
-[2025-06-30 21:23:53] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:54] Client version: no bootstrapper found
-[2025-06-30 21:23:54] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:55] Client version: no bootstrapper found
-[2025-06-30 21:23:55] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:56] Client version: no bootstrapper found
-[2025-06-30 21:23:56] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:57] Client version: no bootstrapper found
-[2025-06-30 21:23:57] WebUITransport: Shutting down
-
-
-[2025-06-30 21:23:58] Client version: no bootstrapper found
-[2025-06-30 21:23:58] WebUITransport: Shutting down
-
-
-[2025-06-30 21:24:00] Client version: no bootstrapper found
-[2025-06-30 21:24:00] WebUITransport: Shutting down
-
-
-[2025-06-30 21:24:01] Client version: no bootstrapper found
-[2025-06-30 21:24:01] WebUITransport: Shutting down
-
-
-[2025-06-30 21:24:02] Client version: no bootstrapper found
-[2025-06-30 21:24:02] WebUITransport: Shutting down
-
-
-[2025-06-30 21:24:03] Client version: no bootstrapper found
-[2025-06-30 21:24:03] WebUITransport: Shutting down
-
-
-[2025-06-30 21:24:04] Client version: no bootstrapper found
-[2025-06-30 21:24:04] WebUITransport: Shutting down
-
-
-[2025-06-30 21:24:05] Client version: no bootstrapper found
-[2025-06-30 21:24:05] WebUITransport: Shutting down
-
-
-[2025-06-30 21:24:06] Client version: no bootstrapper found
-[2025-06-30 21:24:06] WebUITransport: Shutting down
-
-
-[2025-06-30 21:24:07] Client version: no bootstrapper found
-[2025-06-30 21:24:07] WebUITransport: Shutting down
-
-
-[2025-06-30 21:24:09] Client version: no bootstrapper found
-[2025-06-30 21:24:09] WebUITransport: Shutting down
-
-
-[2025-06-30 21:24:10] Client version: no bootstrapper found
-[2025-06-30 21:24:10] WebUITransport: Shutting down
-
-
-[2025-06-30 21:24:11] Client version: no bootstrapper found
-[2025-06-30 21:24:11] WebUITransport: Shutting down
-
-
-[2025-06-30 21:24:12] Client version: no bootstrapper found
-[2025-06-30 21:24:12] WebUITransport: Shutting down
-
-
-[2025-06-30 21:24:13] Client version: no bootstrapper found
-[2025-06-30 21:24:13] WebUITransport: Shutting down
-
-
-[2025-06-30 21:24:14] Client version: no bootstrapper found
-[2025-06-30 21:24:14] WebUITransport: Shutting down
-
-
-[2025-06-30 21:24:16] Client version: no bootstrapper found
-[2025-06-30 21:24:16] WebUITransport: Shutting down
-
-
-[2025-06-30 21:24:17] Client version: no bootstrapper found
-[2025-06-30 21:24:17] WebUITransport: Shutting down
-
-
-[2025-06-30 21:24:18] Client version: no bootstrapper found
-[2025-06-30 21:24:18] WebUITransport: Shutting down
-
-
-[2025-06-30 21:24:19] Client version: no bootstrapper found
-[2025-06-30 21:24:19] WebUITransport: Shutting down
-
-
-[2025-06-30 21:24:20] Client version: no bootstrapper found
-[2025-06-30 21:24:20] WebUITransport: Shutting down
-
-
-[2025-06-30 21:24:21] Client version: no bootstrapper found
-[2025-06-30 21:24:21] WebUITransport: Shutting down
-
-
-[2025-06-30 21:24:23] Client version: no bootstrapper found
-[2025-06-30 21:24:23] WebUITransport: Shutting down
-
-
-[2025-06-30 21:24:24] Client version: no bootstrapper found
-[2025-06-30 21:24:24] WebUITransport: Shutting down
-
-
-[2025-06-30 21:24:25] Client version: no bootstrapper found
-[2025-06-30 21:24:25] WebUITransport: Shutting down
-
-
-[2025-06-30 21:24:26] Client version: no bootstrapper found
-[2025-06-30 21:24:26] WebUITransport: Shutting down
-
-
-[2025-06-30 21:24:27] Client version: no bootstrapper found
-[2025-06-30 21:24:27] WebUITransport: Shutting down
-
-
-[2025-06-30 21:24:28] Client version: no bootstrapper found
-[2025-06-30 21:24:28] WebUITransport: Shutting down
-
-
-[2025-06-30 21:24:29] Client version: no bootstrapper found
-[2025-06-30 21:24:29] WebUITransport: Shutting down
-
-
-[2025-06-30 21:25:02] Client version: no bootstrapper found
-[2025-06-30 21:25:02] WebUITransport: Shutting down
-
-
-[2025-06-30 21:25:04] Client version: no bootstrapper found
-[2025-06-30 21:25:04] WebUITransport: Shutting down
-
-
-[2025-06-30 21:25:05] Client version: no bootstrapper found
-[2025-06-30 21:25:05] WebUITransport: Shutting down
-
-
-[2025-06-30 21:25:06] Client version: no bootstrapper found
-[2025-06-30 21:25:06] WebUITransport: Shutting down
-
-
-[2025-06-30 21:25:07] Client version: no bootstrapper found
-[2025-06-30 21:25:07] WebUITransport: Shutting down
-
-
-[2025-06-30 21:25:08] Client version: no bootstrapper found
-[2025-06-30 21:25:08] WebUITransport: Shutting down
-
-
-[2025-06-30 21:26:21] Client version: no bootstrapper found
-[2025-06-30 21:26:21] WebUITransport: Shutting down
-
-
-[2025-06-30 21:26:22] Client version: no bootstrapper found
-[2025-06-30 21:26:22] WebUITransport: Shutting down
-
-
-[2025-06-30 21:26:24] Client version: no bootstrapper found
-[2025-06-30 21:26:24] WebUITransport: Shutting down
-
-
-[2025-06-30 21:26:25] Client version: no bootstrapper found
-[2025-06-30 21:26:25] WebUITransport: Shutting down
-
-
-[2025-06-30 21:26:26] Client version: no bootstrapper found
-[2025-06-30 21:26:26] WebUITransport: Shutting down
-
-
-[2025-06-30 21:27:19] Client version: no bootstrapper found
-[2025-06-30 21:27:19] WebUITransport: Shutting down
-
-
-[2025-06-30 21:29:26] Client version: no bootstrapper found
-[2025-06-30 21:29:26] WebUITransport: Shutting down
+[2025-07-01 00:59:32] Client version: no bootstrapper found
+[2025-07-01 00:59:32] WebUITransport: Shutting down
