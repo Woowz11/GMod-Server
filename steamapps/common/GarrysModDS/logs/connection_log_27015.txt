@@ -177,3 +177,2283 @@
 [2025-06-29 00:32:51] [Connecting, 4, 3] [A:1:0:0] Client thinks it can connect via: UDP - yes, TCP - yes, WebSocket:443 - yes, WebSocket:Non443 - yes
 [2025-06-29 00:32:51] [Connected, 4, 3] [A:1:0:0] Logging on [A:1:0:0]
 [2025-06-29 00:32:52] [Logging On, 4, 3] [A:1:0:0] RecvMsgClientLogOnResponse() : [A:1:1047481372:46083] 'OK'
+
+
+[2025-06-29 01:36:58] Client version: no bootstrapper found
+[2025-06-29 01:36:58] Log session started
+[2025-06-29 01:36:58] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-29 01:36:58] Log session started
+[2025-06-29 01:36:58] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-29 01:36:58] Log session started
+[2025-06-29 01:36:58] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-29 01:36:58] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-29 01:36:58] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-29 01:36:58] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-29 01:36:58] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-29 01:36:58] CCMInterface::YieldingConnect -- calling ISteamDirectory/GetCMListForConnect web api
+[2025-06-29 01:36:58] GetCMListForConnect -- got 6 Netfilter CMs and 154 WebSocket CMs
+[2025-06-29 01:36:58] GetCMListForConnect -- DC 'fra1' count: 24
+[2025-06-29 01:36:58] GetCMListForConnect -- DC 'sto2' count: 23
+[2025-06-29 01:36:58] GetCMListForConnect -- DC 'sto1' count: 23
+[2025-06-29 01:36:58] GetCMListForConnect -- DC 'fra2' count: 24
+[2025-06-29 01:36:58] GetCMListForConnect -- DC 'ams1' count: 21
+[2025-06-29 01:36:58] GetCMListForConnect -- DC 'par1' count: 21
+[2025-06-29 01:36:58] GetCMListForConnect -- DC 'vie1' count: 20
+[2025-06-29 01:36:58] GetCMListForConnect -- DC 'lhr1' count: 4
+[2025-06-29 01:36:58] [Connecting, 4, 0] [A:1:0:0] CM Directory list says 96% of connections should be websockets, we rolled 2 - using WebSockets as default.
+[2025-06-29 01:36:58] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra1.steamserver.net:27020) starting...
+[2025-06-29 01:36:58] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto2.steamserver.net:27021) starting...
+[2025-06-29 01:36:58] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto1.steamserver.net:27020) starting...
+[2025-06-29 01:36:58] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto1.steamserver.net:443) starting...
+[2025-06-29 01:36:59] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto1.steamserver.net:27020) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-29 01:36:59] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto1.steamserver.net:443) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-29 01:36:59] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra1.steamserver.net:27020) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-29 01:36:59] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto2.steamserver.net:27021) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-29 01:36:59] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto2.steamserver.net:27019) starting...
+[2025-06-29 01:36:59] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra2.steamserver.net:27022) starting...
+[2025-06-29 01:36:59] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra1.steamserver.net:27018) starting...
+[2025-06-29 01:36:59] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-sto2.steamserver.net:27018) starting...
+[2025-06-29 01:37:11] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto2.steamserver.net:27019) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-29 01:37:11] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra1.steamserver.net:27018) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-29 01:37:11] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-sto2.steamserver.net:27018) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-29 01:37:11] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra2.steamserver.net:27022) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-29 01:37:11] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra1.steamserver.net:27023) starting...
+[2025-06-29 01:37:11] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra2.steamserver.net:443) starting...
+[2025-06-29 01:37:16] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra1.steamserver.net:27023) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-29 01:37:16] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra2.steamserver.net:443) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-29 01:37:16] [Connecting, 4, 3] [A:1:0:0] Connect() starting connection (eNetQOSLevelMedium, cmp2-fra1.steamserver.net:27020, WebSocket)
+[2025-06-29 01:37:19] [Connecting, 4, 3] [A:1:0:0] ConnectionCompleted() (155.133.250.20:27020, WebSocket) local address (192.168.1.103:61548)
+[2025-06-29 01:37:19] [Connecting, 4, 3] [A:1:0:0] Client thinks it can connect via: UDP - yes, TCP - yes, WebSocket:443 - yes, WebSocket:Non443 - yes
+[2025-06-29 01:37:19] [Connected, 4, 3] [A:1:0:0] Logging on [A:1:0:0]
+[2025-06-29 01:37:19] [Logging On, 4, 3] [A:1:0:0] RecvMsgClientLogOnResponse() : [A:1:2038889500:46083] 'OK'
+
+
+[2025-06-29 01:44:33] Client version: no bootstrapper found
+[2025-06-29 01:44:33] Log session started
+[2025-06-29 01:44:33] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-29 01:44:33] Log session started
+[2025-06-29 01:44:33] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-29 01:44:33] Log session started
+[2025-06-29 01:44:33] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-29 01:44:33] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-29 01:44:33] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-29 01:44:33] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-29 01:44:33] CCMInterface::YieldingConnect -- calling ISteamDirectory/GetCMListForConnect web api
+[2025-06-29 01:44:34] GetCMListForConnect -- got 6 Netfilter CMs and 154 WebSocket CMs
+[2025-06-29 01:44:34] GetCMListForConnect -- DC 'fra2' count: 24
+[2025-06-29 01:44:34] GetCMListForConnect -- DC 'fra1' count: 23
+[2025-06-29 01:44:34] GetCMListForConnect -- DC 'sto2' count: 21
+[2025-06-29 01:44:34] GetCMListForConnect -- DC 'sto1' count: 22
+[2025-06-29 01:44:34] GetCMListForConnect -- DC 'ams1' count: 22
+[2025-06-29 01:44:34] GetCMListForConnect -- DC 'par1' count: 20
+[2025-06-29 01:44:34] GetCMListForConnect -- DC 'vie1' count: 22
+[2025-06-29 01:44:34] GetCMListForConnect -- DC 'lhr1' count: 6
+[2025-06-29 01:44:34] [Connecting, 4, 0] [A:1:0:0] CM Directory list says 96% of connections should be websockets, we rolled 87 - using WebSockets as default.
+[2025-06-29 01:44:34] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra2.steamserver.net:27023) starting...
+[2025-06-29 01:44:34] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto1.steamserver.net:27019) starting...
+[2025-06-29 01:44:34] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra2.steamserver.net:27020) starting...
+[2025-06-29 01:44:34] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra1.steamserver.net:27018) starting...
+[2025-06-29 01:44:35] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra2.steamserver.net:27020) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-29 01:44:35] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra1.steamserver.net:27018) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-29 01:44:35] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra2.steamserver.net:27023) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-29 01:44:35] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto1.steamserver.net:27019) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-29 01:44:35] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra2.steamserver.net:27023) starting...
+[2025-06-29 01:44:35] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-sto2.steamserver.net:27020) starting...
+[2025-06-29 01:44:35] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto2.steamserver.net:27021) starting...
+[2025-06-29 01:44:35] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-sto1.steamserver.net:27019) starting...
+[2025-06-29 01:44:43] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra2.steamserver.net:27023) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-29 01:44:43] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto2.steamserver.net:27021) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-29 01:44:43] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-sto1.steamserver.net:27019) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-29 01:44:43] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-sto2.steamserver.net:27020) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-29 01:44:43] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-sto2.steamserver.net:443) starting...
+[2025-06-29 01:44:43] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra1.steamserver.net:443) starting...
+[2025-06-29 01:44:51] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-sto2.steamserver.net:443) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-29 01:44:51] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra1.steamserver.net:443) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-29 01:44:51] [Connecting, 4, 3] [A:1:0:0] Connect() starting connection (eNetQOSLevelMedium, cmp1-fra2.steamserver.net:27023, WebSocket)
+[2025-06-29 01:44:54] [Connecting, 4, 3] [A:1:0:0] ConnectionCompleted() (155.133.229.4:27023, WebSocket) local address (192.168.1.103:61620)
+[2025-06-29 01:44:54] [Connecting, 4, 3] [A:1:0:0] Client thinks it can connect via: UDP - yes, TCP - yes, WebSocket:443 - yes, WebSocket:Non443 - yes
+[2025-06-29 01:44:54] [Connected, 4, 3] [A:1:0:0] Logging on [A:1:0:0]
+[2025-06-29 01:44:55] [Logging On, 4, 3] [A:1:0:0] RecvMsgClientLogOnResponse() : [A:1:2215738396:46083] 'OK'
+
+
+[2025-06-29 02:05:32] Client version: no bootstrapper found
+[2025-06-29 02:05:32] Log session started
+[2025-06-29 02:05:32] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-29 02:05:32] Log session started
+[2025-06-29 02:05:32] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-29 02:05:32] Log session started
+[2025-06-29 02:05:32] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-29 02:05:32] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-29 02:05:32] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-29 02:05:32] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-29 02:05:32] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-29 02:05:32] CCMInterface::YieldingConnect -- calling ISteamDirectory/GetCMListForConnect web api
+[2025-06-29 02:05:34] GetCMListForConnect -- got 8 Netfilter CMs and 152 WebSocket CMs
+[2025-06-29 02:05:34] GetCMListForConnect -- DC 'fra1' count: 22
+[2025-06-29 02:05:34] GetCMListForConnect -- DC 'sto1' count: 22
+[2025-06-29 02:05:34] GetCMListForConnect -- DC 'fra2' count: 22
+[2025-06-29 02:05:34] GetCMListForConnect -- DC 'sto2' count: 22
+[2025-06-29 02:05:34] GetCMListForConnect -- DC 'ams1' count: 21
+[2025-06-29 02:05:34] GetCMListForConnect -- DC 'par1' count: 21
+[2025-06-29 02:05:34] GetCMListForConnect -- DC 'vie1' count: 21
+[2025-06-29 02:05:34] GetCMListForConnect -- DC 'lhr1' count: 9
+[2025-06-29 02:05:34] [Connecting, 4, 0] [A:1:0:0] CM Directory list says 95% of connections should be websockets, we rolled 17 - using WebSockets as default.
+[2025-06-29 02:05:34] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra1.steamserver.net:27021) starting...
+[2025-06-29 02:05:34] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-sto2.steamserver.net:443) starting...
+[2025-06-29 02:05:34] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra2.steamserver.net:27023) starting...
+[2025-06-29 02:05:34] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto1.steamserver.net:27018) starting...
+[2025-06-29 02:05:35] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra2.steamserver.net:27023) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-29 02:05:35] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto1.steamserver.net:27018) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-29 02:05:35] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra1.steamserver.net:27021) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-29 02:05:35] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-sto2.steamserver.net:443) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-29 02:05:35] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra1.steamserver.net:27018) starting...
+[2025-06-29 02:05:35] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra1.steamserver.net:27020) starting...
+[2025-06-29 02:05:35] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto1.steamserver.net:27021) starting...
+[2025-06-29 02:05:35] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-sto1.steamserver.net:27021) starting...
+[2025-06-29 02:05:43] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra1.steamserver.net:27018) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-29 02:05:43] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto1.steamserver.net:27021) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-29 02:05:43] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-sto1.steamserver.net:27021) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-29 02:05:43] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra1.steamserver.net:27020) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-29 02:05:43] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-sto1.steamserver.net:27018) starting...
+[2025-06-29 02:05:43] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra2.steamserver.net:443) starting...
+[2025-06-29 02:05:47] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-sto1.steamserver.net:27018) results: 92.0315ms + load 43.0000
+[2025-06-29 02:05:48] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra2.steamserver.net:443) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-29 02:05:48] [Connecting, 4, 3] [A:1:0:0] Connect() starting connection (eNetQOSLevelMedium, cmp1-sto1.steamserver.net:27018, WebSocket)
+[2025-06-29 02:05:48] [Connecting, 4, 3] [A:1:0:0] ConnectionCompleted() (162.254.198.68:27018, WebSocket) local address (192.168.1.103:62067)
+[2025-06-29 02:05:48] [Connecting, 4, 3] [A:1:0:0] Client thinks it can connect via: UDP - yes, TCP - yes, WebSocket:443 - yes, WebSocket:Non443 - yes
+[2025-06-29 02:05:48] [Connected, 4, 3] [A:1:0:0] Logging on [A:1:0:0]
+[2025-06-29 02:05:48] [Logging On, 4, 3] [A:1:0:0] RecvMsgClientLogOnResponse() : [A:1:2360644636:46083] 'OK'
+
+
+[2025-06-29 02:09:55] Client version: no bootstrapper found
+[2025-06-29 02:09:55] Log session started
+[2025-06-29 02:09:55] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-29 02:09:55] Log session started
+[2025-06-29 02:09:55] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-29 02:09:55] Log session started
+[2025-06-29 02:09:55] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-29 02:09:55] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-29 02:09:55] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-29 02:09:55] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-29 02:09:55] CCMInterface::YieldingConnect -- calling ISteamDirectory/GetCMListForConnect web api
+[2025-06-29 02:09:56] GetCMListForConnect -- got 6 Netfilter CMs and 154 WebSocket CMs
+[2025-06-29 02:09:56] GetCMListForConnect -- DC 'fra1' count: 22
+[2025-06-29 02:09:56] GetCMListForConnect -- DC 'sto2' count: 21
+[2025-06-29 02:09:56] GetCMListForConnect -- DC 'fra2' count: 23
+[2025-06-29 02:09:56] GetCMListForConnect -- DC 'sto1' count: 23
+[2025-06-29 02:09:56] GetCMListForConnect -- DC 'ams1' count: 20
+[2025-06-29 02:09:56] GetCMListForConnect -- DC 'par1' count: 21
+[2025-06-29 02:09:56] GetCMListForConnect -- DC 'vie1' count: 22
+[2025-06-29 02:09:56] GetCMListForConnect -- DC 'lhr1' count: 8
+[2025-06-29 02:09:56] [Connecting, 4, 0] [A:1:0:0] CM Directory list says 96% of connections should be websockets, we rolled 85 - using WebSockets as default.
+[2025-06-29 02:09:56] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra2.steamserver.net:27020) starting...
+[2025-06-29 02:09:56] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-sto1.steamserver.net:27020) starting...
+[2025-06-29 02:09:56] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra2.steamserver.net:27020) starting...
+[2025-06-29 02:09:56] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra1.steamserver.net:27021) starting...
+[2025-06-29 02:09:57] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra2.steamserver.net:27020) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-29 02:09:57] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra1.steamserver.net:27021) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-29 02:09:57] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra2.steamserver.net:27020) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-29 02:09:57] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-sto1.steamserver.net:27020) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-29 02:09:57] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-sto1.steamserver.net:443) starting...
+[2025-06-29 02:09:57] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto2.steamserver.net:27021) starting...
+[2025-06-29 02:09:57] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra1.steamserver.net:27023) starting...
+[2025-06-29 02:09:57] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra1.steamserver.net:443) starting...
+[2025-06-29 02:10:05] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-sto1.steamserver.net:443) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-29 02:10:05] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra1.steamserver.net:27023) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-29 02:10:05] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra1.steamserver.net:443) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-29 02:10:05] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto2.steamserver.net:27021) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-29 02:10:05] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto2.steamserver.net:27019) starting...
+[2025-06-29 02:10:05] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto2.steamserver.net:27019) starting...
+[2025-06-29 02:10:08] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto2.steamserver.net:27019) results: 94.7123ms + load 42.0000
+[2025-06-29 02:10:08] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto2.steamserver.net:27019) results: 48.9979ms + load 42.0000
+[2025-06-29 02:10:08] [Connecting, 4, 3] [A:1:0:0] Connect() starting connection (eNetQOSLevelMedium, cmp2-sto2.steamserver.net:27019, WebSocket)
+[2025-06-29 02:10:08] [Connecting, 4, 3] [A:1:0:0] ConnectionCompleted() (155.133.252.69:27019, WebSocket) local address (192.168.1.103:62176)
+[2025-06-29 02:10:08] [Connecting, 4, 3] [A:1:0:0] Client thinks it can connect via: UDP - yes, TCP - yes, WebSocket:443 - yes, WebSocket:Non443 - yes
+[2025-06-29 02:10:08] [Connected, 4, 3] [A:1:0:0] Logging on [A:1:0:0]
+[2025-06-29 02:10:09] [Logging On, 4, 3] [A:1:0:0] RecvMsgClientLogOnResponse() : [A:1:2361960476:46083] 'OK'
+
+
+[2025-06-29 02:10:45] Client version: no bootstrapper found
+[2025-06-29 02:10:45] Log session started
+[2025-06-29 02:10:45] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-29 02:10:45] Log session started
+[2025-06-29 02:10:45] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-29 02:10:45] Log session started
+[2025-06-29 02:10:45] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-29 02:10:45] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-29 02:10:45] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-29 02:10:45] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-29 02:10:45] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-29 02:10:45] CCMInterface::YieldingConnect -- calling ISteamDirectory/GetCMListForConnect web api
+[2025-06-29 02:10:46] GetCMListForConnect -- got 7 Netfilter CMs and 153 WebSocket CMs
+[2025-06-29 02:10:46] GetCMListForConnect -- DC 'sto2' count: 21
+[2025-06-29 02:10:46] GetCMListForConnect -- DC 'fra2' count: 24
+[2025-06-29 02:10:46] GetCMListForConnect -- DC 'sto1' count: 23
+[2025-06-29 02:10:46] GetCMListForConnect -- DC 'fra1' count: 23
+[2025-06-29 02:10:46] GetCMListForConnect -- DC 'ams1' count: 21
+[2025-06-29 02:10:46] GetCMListForConnect -- DC 'par1' count: 20
+[2025-06-29 02:10:46] GetCMListForConnect -- DC 'vie1' count: 21
+[2025-06-29 02:10:46] GetCMListForConnect -- DC 'lhr1' count: 7
+[2025-06-29 02:10:46] [Connecting, 4, 0] [A:1:0:0] CM Directory list says 95% of connections should be websockets, we rolled 80 - using WebSockets as default.
+[2025-06-29 02:10:46] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-sto2.steamserver.net:27018) starting...
+[2025-06-29 02:10:46] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-sto2.steamserver.net:443) starting...
+[2025-06-29 02:10:46] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-sto2.steamserver.net:27020) starting...
+[2025-06-29 02:10:46] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra2.steamserver.net:27022) starting...
+[2025-06-29 02:10:47] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-sto2.steamserver.net:27020) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-29 02:10:47] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra2.steamserver.net:27022) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-29 02:10:47] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-sto2.steamserver.net:27018) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-29 02:10:47] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-sto2.steamserver.net:443) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-29 02:10:47] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra1.steamserver.net:443) starting...
+[2025-06-29 02:10:47] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra1.steamserver.net:27020) starting...
+[2025-06-29 02:10:47] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto2.steamserver.net:27020) starting...
+[2025-06-29 02:10:47] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra2.steamserver.net:27023) starting...
+[2025-06-29 02:10:55] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra1.steamserver.net:443) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-29 02:10:55] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto2.steamserver.net:27020) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-29 02:10:55] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra2.steamserver.net:27023) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-29 02:10:55] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra1.steamserver.net:27020) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-29 02:10:55] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra2.steamserver.net:27020) starting...
+[2025-06-29 02:10:55] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto2.steamserver.net:27019) starting...
+[2025-06-29 02:11:02] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto2.steamserver.net:27019) results: 44.4374ms + load 43.0000
+[2025-06-29 02:11:02] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra2.steamserver.net:27020) results: 91.9323ms + load 42.0000
+[2025-06-29 02:11:02] [Connecting, 4, 3] [A:1:0:0] Connect() starting connection (eNetQOSLevelMedium, cmp2-sto2.steamserver.net:27019, WebSocket)
+[2025-06-29 02:11:03] [Connecting, 4, 3] [A:1:0:0] ConnectionCompleted() (155.133.252.69:27019, WebSocket) local address (192.168.1.103:62234)
+[2025-06-29 02:11:03] [Connecting, 4, 3] [A:1:0:0] Client thinks it can connect via: UDP - yes, TCP - yes, WebSocket:443 - yes, WebSocket:Non443 - yes
+[2025-06-29 02:11:03] [Connected, 4, 3] [A:1:0:0] Logging on [A:1:0:0]
+[2025-06-29 02:11:03] [Logging On, 4, 3] [A:1:0:0] RecvMsgClientLogOnResponse() : [A:1:2362300444:46083] 'OK'
+
+
+[2025-06-29 02:44:31] Client version: no bootstrapper found
+[2025-06-29 02:44:31] Log session started
+[2025-06-29 02:44:31] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-29 02:44:31] Log session started
+[2025-06-29 02:44:31] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-29 02:44:31] Log session started
+[2025-06-29 02:44:31] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-29 02:44:31] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-29 02:44:31] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-29 02:44:31] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-29 02:44:31] CCMInterface::YieldingConnect -- calling ISteamDirectory/GetCMListForConnect web api
+[2025-06-29 02:44:31] [Connecting, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-29 02:44:33] Client version: no bootstrapper found
+[2025-06-29 02:44:33] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-29 02:44:33] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-29 02:44:33] Log session started
+[2025-06-29 02:44:33] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-29 02:44:33] Log session started
+[2025-06-29 02:44:33] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-29 02:44:33] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-29 02:44:33] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-29 02:44:33] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-29 02:44:35] Client version: no bootstrapper found
+[2025-06-29 02:44:35] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-29 02:44:35] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-29 02:44:35] Log session started
+[2025-06-29 02:44:35] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-29 02:44:35] Log session started
+[2025-06-29 02:44:35] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-29 02:44:35] Log session started
+[2025-06-29 02:44:35] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-29 02:44:35] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-29 02:44:35] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-29 02:44:36] Client version: no bootstrapper found
+[2025-06-29 02:44:36] Log session started
+[2025-06-29 02:44:36] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-29 02:44:36] Log session started
+[2025-06-29 02:44:36] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-29 02:44:36] Log session started
+[2025-06-29 02:44:36] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-29 02:44:36] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-29 02:44:36] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-29 02:44:36] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-29 02:44:36] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-29 02:44:37] Client version: no bootstrapper found
+[2025-06-29 02:44:37] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-29 02:44:37] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-29 02:44:37] Log session started
+[2025-06-29 02:44:37] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-29 02:44:37] Log session started
+[2025-06-29 02:44:37] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-29 02:44:37] Log session started
+[2025-06-29 02:44:37] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-29 02:44:37] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-29 02:44:37] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-29 02:44:38] Client version: no bootstrapper found
+[2025-06-29 02:44:38] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-29 02:44:38] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-29 02:44:38] Log session started
+[2025-06-29 02:44:38] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-29 02:44:38] Log session started
+[2025-06-29 02:44:38] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-29 02:44:38] Log session started
+[2025-06-29 02:44:38] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-29 02:44:38] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-29 02:44:38] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-29 02:44:40] Client version: no bootstrapper found
+[2025-06-29 02:44:40] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-29 02:44:40] Log session started
+[2025-06-29 02:44:40] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-29 02:44:40] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-29 02:44:40] Log session started
+[2025-06-29 02:44:40] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-29 02:44:40] Log session started
+[2025-06-29 02:44:40] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-29 02:44:40] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-29 02:44:40] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-29 02:44:41] Client version: no bootstrapper found
+[2025-06-29 02:44:41] Log session started
+[2025-06-29 02:44:41] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-29 02:44:41] Log session started
+[2025-06-29 02:44:41] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-29 02:44:41] Log session started
+[2025-06-29 02:44:41] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-29 02:44:41] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-29 02:44:41] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-29 02:44:41] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-29 02:44:41] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-29 02:44:42] Client version: no bootstrapper found
+[2025-06-29 02:44:42] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-29 02:44:42] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-29 02:44:42] Log session started
+[2025-06-29 02:44:42] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-29 02:44:42] Log session started
+[2025-06-29 02:44:42] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-29 02:44:42] Log session started
+[2025-06-29 02:44:42] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-29 02:44:42] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-29 02:44:42] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:21:38] Client version: no bootstrapper found
+[2025-06-30 21:21:38] Log session started
+[2025-06-30 21:21:38] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:21:38] Log session started
+[2025-06-30 21:21:38] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:21:38] Log session started
+[2025-06-30 21:21:38] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:21:38] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:21:38] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:21:38] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:21:38] CCMInterface::YieldingConnect -- calling ISteamDirectory/GetCMListForConnect web api
+[2025-06-30 21:21:39] [Connecting, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:21:41] Client version: no bootstrapper found
+[2025-06-30 21:21:41] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:21:41] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:21:41] Log session started
+[2025-06-30 21:21:41] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:21:41] Log session started
+[2025-06-30 21:21:41] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:21:41] Log session started
+[2025-06-30 21:21:41] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:21:41] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:21:41] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:21:43] Client version: no bootstrapper found
+[2025-06-30 21:21:43] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:21:43] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:21:43] Log session started
+[2025-06-30 21:21:43] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:21:43] Log session started
+[2025-06-30 21:21:43] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:21:43] Log session started
+[2025-06-30 21:21:43] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:21:43] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:21:43] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:21:44] Client version: no bootstrapper found
+[2025-06-30 21:21:44] Log session started
+[2025-06-30 21:21:44] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:21:44] Log session started
+[2025-06-30 21:21:44] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:21:44] Log session started
+[2025-06-30 21:21:44] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:21:44] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:21:44] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:21:44] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:21:44] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:21:44] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:21:46] Client version: no bootstrapper found
+[2025-06-30 21:21:46] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:21:46] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:21:46] Log session started
+[2025-06-30 21:21:46] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:21:46] Log session started
+[2025-06-30 21:21:46] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:21:46] Log session started
+[2025-06-30 21:21:46] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:21:46] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:21:46] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:21:47] Client version: no bootstrapper found
+[2025-06-30 21:21:47] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:21:47] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:21:47] Log session started
+[2025-06-30 21:21:47] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:21:47] Log session started
+[2025-06-30 21:21:47] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:21:47] Log session started
+[2025-06-30 21:21:47] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:21:47] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:21:47] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:21:49] Client version: no bootstrapper found
+[2025-06-30 21:21:49] Log session started
+[2025-06-30 21:21:49] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:21:49] Log session started
+[2025-06-30 21:21:49] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:21:49] Log session started
+[2025-06-30 21:21:49] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:21:49] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:21:49] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:21:49] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:21:49] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:21:50] Client version: no bootstrapper found
+[2025-06-30 21:21:50] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:21:50] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:21:50] Log session started
+[2025-06-30 21:21:50] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:21:50] Log session started
+[2025-06-30 21:21:50] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:21:50] Log session started
+[2025-06-30 21:21:50] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:21:50] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:21:50] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:21:51] Client version: no bootstrapper found
+[2025-06-30 21:21:51] Log session started
+[2025-06-30 21:21:51] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:21:51] Log session started
+[2025-06-30 21:21:51] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:21:51] Log session started
+[2025-06-30 21:21:51] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:21:51] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:21:51] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:21:51] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:21:52] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:21:53] Client version: no bootstrapper found
+[2025-06-30 21:21:53] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:21:53] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:21:53] Log session started
+[2025-06-30 21:21:53] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:21:53] Log session started
+[2025-06-30 21:21:53] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:21:53] Log session started
+[2025-06-30 21:21:53] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:21:53] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:21:53] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:21:54] Client version: no bootstrapper found
+[2025-06-30 21:21:54] Log session started
+[2025-06-30 21:21:54] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:21:54] Log session started
+[2025-06-30 21:21:54] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:21:54] Log session started
+[2025-06-30 21:21:54] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:21:54] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:21:54] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:21:54] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:21:54] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:21:56] Client version: no bootstrapper found
+[2025-06-30 21:21:56] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:21:56] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:21:56] Log session started
+[2025-06-30 21:21:56] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:21:56] Log session started
+[2025-06-30 21:21:56] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:21:56] Log session started
+[2025-06-30 21:21:56] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:21:56] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:21:56] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:21:57] Client version: no bootstrapper found
+[2025-06-30 21:21:57] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:21:57] Log session started
+[2025-06-30 21:21:57] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:21:57] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:21:57] Log session started
+[2025-06-30 21:21:57] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:21:57] Log session started
+[2025-06-30 21:21:57] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:21:57] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:21:57] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:21:59] Client version: no bootstrapper found
+[2025-06-30 21:21:59] Log session started
+[2025-06-30 21:21:59] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:21:59] Log session started
+[2025-06-30 21:21:59] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:21:59] Log session started
+[2025-06-30 21:21:59] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:21:59] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:21:59] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:21:59] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:21:59] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:22:01] Client version: no bootstrapper found
+[2025-06-30 21:22:01] Log session started
+[2025-06-30 21:22:01] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:22:01] Log session started
+[2025-06-30 21:22:01] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:01] Log session started
+[2025-06-30 21:22:01] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:22:01] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:22:01] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:22:01] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:01] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:22:02] Client version: no bootstrapper found
+[2025-06-30 21:22:02] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:22:02] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:22:02] Log session started
+[2025-06-30 21:22:02] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:22:02] Log session started
+[2025-06-30 21:22:02] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:02] Log session started
+[2025-06-30 21:22:02] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:22:02] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:02] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:22:04] Client version: no bootstrapper found
+[2025-06-30 21:22:04] Log session started
+[2025-06-30 21:22:04] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:22:04] Log session started
+[2025-06-30 21:22:04] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:04] Log session started
+[2025-06-30 21:22:04] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:22:04] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:22:04] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:22:04] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:04] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:22:06] Client version: no bootstrapper found
+[2025-06-30 21:22:06] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:22:06] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:22:06] Log session started
+[2025-06-30 21:22:06] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:22:06] Log session started
+[2025-06-30 21:22:06] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:06] Log session started
+[2025-06-30 21:22:06] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:22:06] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:06] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:22:07] Client version: no bootstrapper found
+[2025-06-30 21:22:07] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:22:07] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:22:07] Log session started
+[2025-06-30 21:22:07] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:22:07] Log session started
+[2025-06-30 21:22:07] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:07] Log session started
+[2025-06-30 21:22:07] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:22:07] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:07] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:22:09] Client version: no bootstrapper found
+[2025-06-30 21:22:09] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:22:09] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:22:09] Log session started
+[2025-06-30 21:22:09] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:22:09] Log session started
+[2025-06-30 21:22:09] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:09] Log session started
+[2025-06-30 21:22:09] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:22:09] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:09] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:22:10] Client version: no bootstrapper found
+[2025-06-30 21:22:10] Log session started
+[2025-06-30 21:22:10] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:22:10] Log session started
+[2025-06-30 21:22:10] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:10] Log session started
+[2025-06-30 21:22:10] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:22:10] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:22:10] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:22:11] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:11] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:22:12] Client version: no bootstrapper found
+[2025-06-30 21:22:12] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:22:12] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:22:12] Log session started
+[2025-06-30 21:22:12] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:22:12] Log session started
+[2025-06-30 21:22:12] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:12] Log session started
+[2025-06-30 21:22:12] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:22:12] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:12] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:22:13] Client version: no bootstrapper found
+[2025-06-30 21:22:13] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:22:13] Log session started
+[2025-06-30 21:22:13] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:22:13] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:22:13] Log session started
+[2025-06-30 21:22:13] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:13] Log session started
+[2025-06-30 21:22:13] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:22:13] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:13] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:22:15] Client version: no bootstrapper found
+[2025-06-30 21:22:15] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:22:15] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:22:15] Log session started
+[2025-06-30 21:22:15] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:22:15] Log session started
+[2025-06-30 21:22:15] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:15] Log session started
+[2025-06-30 21:22:15] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:22:15] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:15] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:22:16] Client version: no bootstrapper found
+[2025-06-30 21:22:16] Log session started
+[2025-06-30 21:22:16] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:22:16] Log session started
+[2025-06-30 21:22:16] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:16] Log session started
+[2025-06-30 21:22:16] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:22:16] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:22:16] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:22:16] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:16] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:22:17] Client version: no bootstrapper found
+[2025-06-30 21:22:17] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:22:17] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:22:17] Log session started
+[2025-06-30 21:22:17] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:22:17] Log session started
+[2025-06-30 21:22:17] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:17] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:22:17] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:17] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:22:19] Client version: no bootstrapper found
+[2025-06-30 21:22:19] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:22:19] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:22:19] Log session started
+[2025-06-30 21:22:19] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:22:19] Log session started
+[2025-06-30 21:22:19] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:19] Log session started
+[2025-06-30 21:22:19] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:22:19] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:19] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:22:20] Client version: no bootstrapper found
+[2025-06-30 21:22:20] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:22:20] Log session started
+[2025-06-30 21:22:20] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:22:20] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:22:20] Log session started
+[2025-06-30 21:22:20] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:20] Log session started
+[2025-06-30 21:22:20] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:22:20] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:20] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:22:21] Client version: no bootstrapper found
+[2025-06-30 21:22:21] Log session started
+[2025-06-30 21:22:21] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:22:21] Log session started
+[2025-06-30 21:22:21] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:21] Log session started
+[2025-06-30 21:22:21] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:22:21] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:22:21] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:22:21] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:21] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:22:23] Client version: no bootstrapper found
+[2025-06-30 21:22:23] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:22:23] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:22:23] Log session started
+[2025-06-30 21:22:23] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:22:23] Log session started
+[2025-06-30 21:22:23] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:23] Log session started
+[2025-06-30 21:22:23] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:22:23] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:23] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:22:24] Client version: no bootstrapper found
+[2025-06-30 21:22:24] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:22:24] Log session started
+[2025-06-30 21:22:24] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:22:24] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:22:24] Log session started
+[2025-06-30 21:22:24] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:24] Log session started
+[2025-06-30 21:22:24] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:22:24] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:24] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:22:25] Client version: no bootstrapper found
+[2025-06-30 21:22:25] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:22:25] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:22:25] Log session started
+[2025-06-30 21:22:25] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:22:25] Log session started
+[2025-06-30 21:22:25] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:25] Log session started
+[2025-06-30 21:22:25] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:22:25] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:25] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:22:27] Client version: no bootstrapper found
+[2025-06-30 21:22:27] Log session started
+[2025-06-30 21:22:27] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:22:27] Log session started
+[2025-06-30 21:22:27] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:27] Log session started
+[2025-06-30 21:22:27] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:22:27] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:22:27] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:22:27] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:27] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:22:28] Client version: no bootstrapper found
+[2025-06-30 21:22:28] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:22:28] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:22:28] Log session started
+[2025-06-30 21:22:28] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:22:28] Log session started
+[2025-06-30 21:22:28] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:28] Log session started
+[2025-06-30 21:22:28] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:22:28] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:28] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:22:29] Client version: no bootstrapper found
+[2025-06-30 21:22:29] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:22:29] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:22:29] Log session started
+[2025-06-30 21:22:29] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:22:29] Log session started
+[2025-06-30 21:22:29] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:29] Log session started
+[2025-06-30 21:22:29] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:22:29] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:29] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:22:31] Client version: no bootstrapper found
+[2025-06-30 21:22:31] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:22:31] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:22:31] Log session started
+[2025-06-30 21:22:31] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:22:31] Log session started
+[2025-06-30 21:22:31] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:31] Log session started
+[2025-06-30 21:22:31] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:22:31] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:31] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:22:32] Client version: no bootstrapper found
+[2025-06-30 21:22:32] Log session started
+[2025-06-30 21:22:32] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:22:32] Log session started
+[2025-06-30 21:22:32] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:32] Log session started
+[2025-06-30 21:22:32] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:22:32] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:22:32] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:22:32] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:32] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:22:33] Client version: no bootstrapper found
+[2025-06-30 21:22:33] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:22:33] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:22:33] Log session started
+[2025-06-30 21:22:33] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:22:33] Log session started
+[2025-06-30 21:22:33] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:33] Log session started
+[2025-06-30 21:22:33] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:22:33] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:33] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:22:35] Client version: no bootstrapper found
+[2025-06-30 21:22:35] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:22:35] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:22:35] Log session started
+[2025-06-30 21:22:35] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:22:35] Log session started
+[2025-06-30 21:22:35] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:35] Log session started
+[2025-06-30 21:22:35] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:22:35] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:35] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:22:36] Client version: no bootstrapper found
+[2025-06-30 21:22:36] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:22:36] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:22:36] Log session started
+[2025-06-30 21:22:36] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:22:36] Log session started
+[2025-06-30 21:22:36] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:36] Log session started
+[2025-06-30 21:22:36] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:22:36] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:36] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:22:38] Client version: no bootstrapper found
+[2025-06-30 21:22:38] Log session started
+[2025-06-30 21:22:38] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:22:38] Log session started
+[2025-06-30 21:22:38] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:38] Log session started
+[2025-06-30 21:22:38] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:22:38] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:22:38] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:22:38] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:38] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:22:39] Client version: no bootstrapper found
+[2025-06-30 21:22:39] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:22:39] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:22:39] Log session started
+[2025-06-30 21:22:39] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:22:39] Log session started
+[2025-06-30 21:22:39] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:39] Log session started
+[2025-06-30 21:22:39] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:22:39] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:39] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:22:40] Client version: no bootstrapper found
+[2025-06-30 21:22:40] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:22:40] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:22:40] Log session started
+[2025-06-30 21:22:40] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:22:40] Log session started
+[2025-06-30 21:22:40] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:40] Log session started
+[2025-06-30 21:22:40] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:22:40] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:40] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:22:41] Client version: no bootstrapper found
+[2025-06-30 21:22:41] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:22:41] Log session started
+[2025-06-30 21:22:41] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:22:41] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:22:41] Log session started
+[2025-06-30 21:22:41] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:41] Log session started
+[2025-06-30 21:22:41] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:22:42] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:42] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:22:43] Client version: no bootstrapper found
+[2025-06-30 21:22:43] Log session started
+[2025-06-30 21:22:43] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:22:43] Log session started
+[2025-06-30 21:22:43] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:43] Log session started
+[2025-06-30 21:22:43] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:22:43] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:22:43] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:22:43] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:43] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:22:44] Client version: no bootstrapper found
+[2025-06-30 21:22:44] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:22:44] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:22:44] Log session started
+[2025-06-30 21:22:44] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:22:44] Log session started
+[2025-06-30 21:22:44] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:44] Log session started
+[2025-06-30 21:22:44] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:22:44] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:44] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:22:45] Client version: no bootstrapper found
+[2025-06-30 21:22:45] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:22:45] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:22:45] Log session started
+[2025-06-30 21:22:45] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:22:45] Log session started
+[2025-06-30 21:22:45] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:45] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:22:45] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:45] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:22:47] Client version: no bootstrapper found
+[2025-06-30 21:22:47] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:22:47] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:22:47] Log session started
+[2025-06-30 21:22:47] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:22:47] Log session started
+[2025-06-30 21:22:47] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:47] Log session started
+[2025-06-30 21:22:47] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:22:47] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:47] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:22:48] Client version: no bootstrapper found
+[2025-06-30 21:22:48] Log session started
+[2025-06-30 21:22:48] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:22:48] Log session started
+[2025-06-30 21:22:48] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:48] Log session started
+[2025-06-30 21:22:48] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:22:48] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:22:48] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:22:48] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:48] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:22:49] Client version: no bootstrapper found
+[2025-06-30 21:22:49] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:22:49] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:22:49] Log session started
+[2025-06-30 21:22:49] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:22:49] Log session started
+[2025-06-30 21:22:49] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:49] Log session started
+[2025-06-30 21:22:49] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:22:49] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:49] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:22:50] Client version: no bootstrapper found
+[2025-06-30 21:22:50] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:22:50] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:22:50] Log session started
+[2025-06-30 21:22:50] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:22:50] Log session started
+[2025-06-30 21:22:50] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:50] Log session started
+[2025-06-30 21:22:50] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:22:51] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:51] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:22:52] Client version: no bootstrapper found
+[2025-06-30 21:22:52] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:22:52] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:22:52] Log session started
+[2025-06-30 21:22:52] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:22:52] Log session started
+[2025-06-30 21:22:52] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:52] Log session started
+[2025-06-30 21:22:52] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:22:52] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:52] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:22:53] Client version: no bootstrapper found
+[2025-06-30 21:22:53] Log session started
+[2025-06-30 21:22:53] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:22:53] Log session started
+[2025-06-30 21:22:53] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:53] Log session started
+[2025-06-30 21:22:53] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:22:53] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:22:53] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:22:53] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:53] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:22:55] Client version: no bootstrapper found
+[2025-06-30 21:22:55] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:22:55] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:22:55] Log session started
+[2025-06-30 21:22:55] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:22:55] Log session started
+[2025-06-30 21:22:55] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:55] Log session started
+[2025-06-30 21:22:55] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:22:55] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:55] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:22:56] Client version: no bootstrapper found
+[2025-06-30 21:22:56] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:22:56] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:22:56] Log session started
+[2025-06-30 21:22:56] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:22:56] Log session started
+[2025-06-30 21:22:56] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:56] Log session started
+[2025-06-30 21:22:56] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:22:56] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:56] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:22:58] Client version: no bootstrapper found
+[2025-06-30 21:22:58] Log session started
+[2025-06-30 21:22:58] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:22:58] Log session started
+[2025-06-30 21:22:58] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:58] Log session started
+[2025-06-30 21:22:58] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:22:58] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:58] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:22:58] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:22:58] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:22:59] Client version: no bootstrapper found
+[2025-06-30 21:22:59] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:22:59] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:22:59] Log session started
+[2025-06-30 21:22:59] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:22:59] Log session started
+[2025-06-30 21:22:59] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:59] Log session started
+[2025-06-30 21:22:59] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:22:59] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:22:59] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:00] Client version: no bootstrapper found
+[2025-06-30 21:23:00] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:00] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:00] Log session started
+[2025-06-30 21:23:00] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:00] Log session started
+[2025-06-30 21:23:00] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:00] Log session started
+[2025-06-30 21:23:00] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:00] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:00] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:02] Client version: no bootstrapper found
+[2025-06-30 21:23:02] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:02] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:02] Log session started
+[2025-06-30 21:23:02] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:02] Log session started
+[2025-06-30 21:23:02] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:02] Log session started
+[2025-06-30 21:23:02] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:02] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:02] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:03] Client version: no bootstrapper found
+[2025-06-30 21:23:03] Log session started
+[2025-06-30 21:23:03] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:03] Log session started
+[2025-06-30 21:23:03] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:03] Log session started
+[2025-06-30 21:23:03] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:03] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:03] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:03] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:03] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:04] Client version: no bootstrapper found
+[2025-06-30 21:23:04] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:04] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:04] Log session started
+[2025-06-30 21:23:04] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:04] Log session started
+[2025-06-30 21:23:04] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:04] Log session started
+[2025-06-30 21:23:04] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:04] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:04] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:05] Client version: no bootstrapper found
+[2025-06-30 21:23:05] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:05] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:05] Log session started
+[2025-06-30 21:23:05] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:05] Log session started
+[2025-06-30 21:23:05] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:05] Log session started
+[2025-06-30 21:23:05] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:05] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:05] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:06] Client version: no bootstrapper found
+[2025-06-30 21:23:06] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:06] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:06] Log session started
+[2025-06-30 21:23:06] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:06] Log session started
+[2025-06-30 21:23:06] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:06] Log session started
+[2025-06-30 21:23:06] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:07] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:07] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:08] Client version: no bootstrapper found
+[2025-06-30 21:23:08] Log session started
+[2025-06-30 21:23:08] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:08] Log session started
+[2025-06-30 21:23:08] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:08] Log session started
+[2025-06-30 21:23:08] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:08] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:08] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:08] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:08] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:09] Client version: no bootstrapper found
+[2025-06-30 21:23:09] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:09] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:09] Log session started
+[2025-06-30 21:23:09] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:09] Log session started
+[2025-06-30 21:23:09] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:09] Log session started
+[2025-06-30 21:23:09] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:09] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:09] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:10] Client version: no bootstrapper found
+[2025-06-30 21:23:10] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:10] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:10] Log session started
+[2025-06-30 21:23:10] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:10] Log session started
+[2025-06-30 21:23:10] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:10] Log session started
+[2025-06-30 21:23:10] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:10] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:10] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:12] Client version: no bootstrapper found
+[2025-06-30 21:23:12] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:12] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:12] Log session started
+[2025-06-30 21:23:12] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:12] Log session started
+[2025-06-30 21:23:12] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:12] Log session started
+[2025-06-30 21:23:12] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:12] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:12] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:13] Client version: no bootstrapper found
+[2025-06-30 21:23:13] Log session started
+[2025-06-30 21:23:13] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:13] Log session started
+[2025-06-30 21:23:13] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:13] Log session started
+[2025-06-30 21:23:13] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:13] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:13] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:13] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:13] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:14] Client version: no bootstrapper found
+[2025-06-30 21:23:14] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:14] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:14] Log session started
+[2025-06-30 21:23:14] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:14] Log session started
+[2025-06-30 21:23:14] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:14] Log session started
+[2025-06-30 21:23:14] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:14] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:14] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:15] Client version: no bootstrapper found
+[2025-06-30 21:23:15] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:15] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:15] Log session started
+[2025-06-30 21:23:15] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:15] Log session started
+[2025-06-30 21:23:15] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:15] Log session started
+[2025-06-30 21:23:15] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:15] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:15] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:16] Client version: no bootstrapper found
+[2025-06-30 21:23:16] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:16] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:16] Log session started
+[2025-06-30 21:23:16] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:16] Log session started
+[2025-06-30 21:23:16] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:16] Log session started
+[2025-06-30 21:23:16] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:16] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:16] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:17] Client version: no bootstrapper found
+[2025-06-30 21:23:17] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:17] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:17] Log session started
+[2025-06-30 21:23:17] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:17] Log session started
+[2025-06-30 21:23:17] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:17] Log session started
+[2025-06-30 21:23:17] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:17] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:18] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:19] Client version: no bootstrapper found
+[2025-06-30 21:23:19] Log session started
+[2025-06-30 21:23:19] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:19] Log session started
+[2025-06-30 21:23:19] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:19] Log session started
+[2025-06-30 21:23:19] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:19] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:19] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:19] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:19] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:20] Client version: no bootstrapper found
+[2025-06-30 21:23:20] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:20] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:20] Log session started
+[2025-06-30 21:23:20] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:20] Log session started
+[2025-06-30 21:23:20] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:20] Log session started
+[2025-06-30 21:23:20] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:20] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:20] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:21] Client version: no bootstrapper found
+[2025-06-30 21:23:21] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:21] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:21] Log session started
+[2025-06-30 21:23:21] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:21] Log session started
+[2025-06-30 21:23:21] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:21] Log session started
+[2025-06-30 21:23:21] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:21] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:21] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:22] Client version: no bootstrapper found
+[2025-06-30 21:23:22] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:22] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:22] Log session started
+[2025-06-30 21:23:22] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:22] Log session started
+[2025-06-30 21:23:22] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:22] Log session started
+[2025-06-30 21:23:22] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:22] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:22] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:23] Client version: no bootstrapper found
+[2025-06-30 21:23:23] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:23] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:23] Log session started
+[2025-06-30 21:23:23] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:23] Log session started
+[2025-06-30 21:23:23] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:23] Log session started
+[2025-06-30 21:23:23] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:23] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:23] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:24] Client version: no bootstrapper found
+[2025-06-30 21:23:24] Log session started
+[2025-06-30 21:23:24] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:24] Log session started
+[2025-06-30 21:23:24] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:24] Log session started
+[2025-06-30 21:23:24] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:24] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:24] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:24] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:24] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:25] Client version: no bootstrapper found
+[2025-06-30 21:23:25] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:25] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:25] Log session started
+[2025-06-30 21:23:25] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:25] Log session started
+[2025-06-30 21:23:25] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:25] Log session started
+[2025-06-30 21:23:25] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:26] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:26] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:27] Client version: no bootstrapper found
+[2025-06-30 21:23:27] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:27] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:27] Log session started
+[2025-06-30 21:23:27] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:27] Log session started
+[2025-06-30 21:23:27] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:27] Log session started
+[2025-06-30 21:23:27] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:27] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:27] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:28] Client version: no bootstrapper found
+[2025-06-30 21:23:28] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:28] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:28] Log session started
+[2025-06-30 21:23:28] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:28] Log session started
+[2025-06-30 21:23:28] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:28] Log session started
+[2025-06-30 21:23:28] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:28] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:28] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:29] Client version: no bootstrapper found
+[2025-06-30 21:23:29] Log session started
+[2025-06-30 21:23:29] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:29] Log session started
+[2025-06-30 21:23:29] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:29] Log session started
+[2025-06-30 21:23:29] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:29] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:29] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:29] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:29] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:31] Client version: no bootstrapper found
+[2025-06-30 21:23:31] Log session started
+[2025-06-30 21:23:31] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:31] Log session started
+[2025-06-30 21:23:31] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:31] Log session started
+[2025-06-30 21:23:31] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:31] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:31] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:31] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:31] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:32] Client version: no bootstrapper found
+[2025-06-30 21:23:32] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:32] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:32] Log session started
+[2025-06-30 21:23:32] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:32] Log session started
+[2025-06-30 21:23:32] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:32] Log session started
+[2025-06-30 21:23:32] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:32] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:32] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:33] Client version: no bootstrapper found
+[2025-06-30 21:23:33] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:33] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:33] Log session started
+[2025-06-30 21:23:33] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:33] Log session started
+[2025-06-30 21:23:33] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:33] Log session started
+[2025-06-30 21:23:33] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:33] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:33] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:34] Client version: no bootstrapper found
+[2025-06-30 21:23:34] Log session started
+[2025-06-30 21:23:34] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:34] Log session started
+[2025-06-30 21:23:34] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:34] Log session started
+[2025-06-30 21:23:34] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:34] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:34] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:34] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:34] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:35] Client version: no bootstrapper found
+[2025-06-30 21:23:35] Log session started
+[2025-06-30 21:23:35] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:35] Log session started
+[2025-06-30 21:23:35] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:35] Log session started
+[2025-06-30 21:23:35] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:35] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:35] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:35] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:35] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:36] Client version: no bootstrapper found
+[2025-06-30 21:23:36] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:36] Log session started
+[2025-06-30 21:23:36] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:36] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:36] Log session started
+[2025-06-30 21:23:36] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:36] Log session started
+[2025-06-30 21:23:36] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:36] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:36] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:37] Client version: no bootstrapper found
+[2025-06-30 21:23:37] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:37] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:37] Log session started
+[2025-06-30 21:23:37] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:37] Log session started
+[2025-06-30 21:23:37] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:37] Log session started
+[2025-06-30 21:23:37] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:37] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:37] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:38] Client version: no bootstrapper found
+[2025-06-30 21:23:38] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:38] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:38] Log session started
+[2025-06-30 21:23:38] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:38] Log session started
+[2025-06-30 21:23:38] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:38] Log session started
+[2025-06-30 21:23:38] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:38] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:38] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:39] Client version: no bootstrapper found
+[2025-06-30 21:23:39] Log session started
+[2025-06-30 21:23:39] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:39] Log session started
+[2025-06-30 21:23:39] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:39] Log session started
+[2025-06-30 21:23:39] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:39] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:39] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:39] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:39] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:40] Client version: no bootstrapper found
+[2025-06-30 21:23:40] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:40] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:40] Log session started
+[2025-06-30 21:23:40] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:40] Log session started
+[2025-06-30 21:23:40] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:40] Log session started
+[2025-06-30 21:23:40] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:40] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:40] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:41] Client version: no bootstrapper found
+[2025-06-30 21:23:41] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:41] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:41] Log session started
+[2025-06-30 21:23:41] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:41] Log session started
+[2025-06-30 21:23:41] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:41] Log session started
+[2025-06-30 21:23:41] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:41] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:41] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:42] Client version: no bootstrapper found
+[2025-06-30 21:23:42] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:42] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:42] Log session started
+[2025-06-30 21:23:42] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:42] Log session started
+[2025-06-30 21:23:42] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:42] Log session started
+[2025-06-30 21:23:42] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:42] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:42] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:43] Client version: no bootstrapper found
+[2025-06-30 21:23:43] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:43] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:43] Log session started
+[2025-06-30 21:23:43] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:43] Log session started
+[2025-06-30 21:23:43] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:43] Log session started
+[2025-06-30 21:23:43] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:43] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:43] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:44] Client version: no bootstrapper found
+[2025-06-30 21:23:44] Log session started
+[2025-06-30 21:23:44] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:44] Log session started
+[2025-06-30 21:23:44] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:44] Log session started
+[2025-06-30 21:23:44] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:44] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:44] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:44] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:44] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:45] Client version: no bootstrapper found
+[2025-06-30 21:23:45] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:45] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:45] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:45] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:45] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:45] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:45] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:46] Client version: no bootstrapper found
+[2025-06-30 21:23:46] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:46] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:46] Log session started
+[2025-06-30 21:23:46] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:46] Log session started
+[2025-06-30 21:23:46] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:46] Log session started
+[2025-06-30 21:23:46] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:46] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:46] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:47] Client version: no bootstrapper found
+[2025-06-30 21:23:47] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:47] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:47] Log session started
+[2025-06-30 21:23:47] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:47] Log session started
+[2025-06-30 21:23:47] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:47] Log session started
+[2025-06-30 21:23:47] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:47] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:47] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:49] Client version: no bootstrapper found
+[2025-06-30 21:23:49] Log session started
+[2025-06-30 21:23:49] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:49] Log session started
+[2025-06-30 21:23:49] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:49] Log session started
+[2025-06-30 21:23:49] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:49] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:49] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:49] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:49] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:50] Client version: no bootstrapper found
+[2025-06-30 21:23:50] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:50] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:50] Log session started
+[2025-06-30 21:23:50] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:50] Log session started
+[2025-06-30 21:23:50] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:50] Log session started
+[2025-06-30 21:23:50] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:50] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:50] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:53] Client version: no bootstrapper found
+[2025-06-30 21:23:53] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:53] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:53] Log session started
+[2025-06-30 21:23:53] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:53] Log session started
+[2025-06-30 21:23:53] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:53] Log session started
+[2025-06-30 21:23:53] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:53] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:53] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:54] Client version: no bootstrapper found
+[2025-06-30 21:23:54] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:54] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:54] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:54] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:54] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:54] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:54] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:55] Client version: no bootstrapper found
+[2025-06-30 21:23:55] Log session started
+[2025-06-30 21:23:55] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:55] Log session started
+[2025-06-30 21:23:55] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:55] Log session started
+[2025-06-30 21:23:55] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:55] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:55] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:55] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:55] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:56] Client version: no bootstrapper found
+[2025-06-30 21:23:56] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:56] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:56] Log session started
+[2025-06-30 21:23:56] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:56] Log session started
+[2025-06-30 21:23:56] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:56] Log session started
+[2025-06-30 21:23:56] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:56] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:56] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:57] Client version: no bootstrapper found
+[2025-06-30 21:23:57] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:57] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:57] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:57] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:57] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:57] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:57] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:58] Client version: no bootstrapper found
+[2025-06-30 21:23:58] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:58] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:58] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:58] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:58] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:23:58] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:58] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:23:59] Client version: no bootstrapper found
+[2025-06-30 21:23:59] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:23:59] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:23:59] Log session started
+[2025-06-30 21:23:59] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:23:59] Log session started
+[2025-06-30 21:23:59] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:23:59] Log session started
+[2025-06-30 21:23:59] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:24:00] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:00] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:24:01] Client version: no bootstrapper found
+[2025-06-30 21:24:01] Log session started
+[2025-06-30 21:24:01] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:24:01] Log session started
+[2025-06-30 21:24:01] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:01] Log session started
+[2025-06-30 21:24:01] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:24:01] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:24:01] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:24:01] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:01] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:24:02] Client version: no bootstrapper found
+[2025-06-30 21:24:02] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:24:02] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:24:02] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:24:02] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:02] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:24:02] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:02] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:24:03] Client version: no bootstrapper found
+[2025-06-30 21:24:03] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:24:03] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:24:03] Log session started
+[2025-06-30 21:24:03] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:24:03] Log session started
+[2025-06-30 21:24:03] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:03] Log session started
+[2025-06-30 21:24:03] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:24:03] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:03] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:24:04] Client version: no bootstrapper found
+[2025-06-30 21:24:04] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:24:04] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:24:04] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:24:04] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:04] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:24:04] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:04] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:24:05] Client version: no bootstrapper found
+[2025-06-30 21:24:05] Log session started
+[2025-06-30 21:24:05] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:24:05] Log session started
+[2025-06-30 21:24:05] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:05] Log session started
+[2025-06-30 21:24:05] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:24:05] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:24:05] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:24:05] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:05] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:24:06] Client version: no bootstrapper found
+[2025-06-30 21:24:06] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:24:06] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:24:06] Log session started
+[2025-06-30 21:24:06] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:24:06] Log session started
+[2025-06-30 21:24:06] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:06] Log session started
+[2025-06-30 21:24:06] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:24:06] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:06] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:24:07] Client version: no bootstrapper found
+[2025-06-30 21:24:07] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:24:07] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:24:07] Log session started
+[2025-06-30 21:24:07] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:24:07] Log session started
+[2025-06-30 21:24:07] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:07] Log session started
+[2025-06-30 21:24:07] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:24:07] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:07] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:24:08] Client version: no bootstrapper found
+[2025-06-30 21:24:08] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:24:08] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:24:08] Log session started
+[2025-06-30 21:24:08] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:24:08] Log session started
+[2025-06-30 21:24:08] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:08] Log session started
+[2025-06-30 21:24:08] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:24:09] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:09] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:24:10] Client version: no bootstrapper found
+[2025-06-30 21:24:10] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:24:10] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:24:10] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:24:10] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:10] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:24:10] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:10] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:24:11] Client version: no bootstrapper found
+[2025-06-30 21:24:11] Log session started
+[2025-06-30 21:24:11] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:24:11] Log session started
+[2025-06-30 21:24:11] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:11] Log session started
+[2025-06-30 21:24:11] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:24:11] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:24:11] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:24:11] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:11] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:24:12] Client version: no bootstrapper found
+[2025-06-30 21:24:12] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:24:12] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:24:12] Log session started
+[2025-06-30 21:24:12] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:24:12] Log session started
+[2025-06-30 21:24:12] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:12] Log session started
+[2025-06-30 21:24:12] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:24:12] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:12] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:24:13] Client version: no bootstrapper found
+[2025-06-30 21:24:13] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:24:13] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:24:13] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:24:13] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:13] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:24:13] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:13] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:24:14] Client version: no bootstrapper found
+[2025-06-30 21:24:14] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:24:14] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:24:14] Log session started
+[2025-06-30 21:24:14] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:24:14] Log session started
+[2025-06-30 21:24:14] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:14] Log session started
+[2025-06-30 21:24:14] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:24:14] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:14] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:24:15] Client version: no bootstrapper found
+[2025-06-30 21:24:15] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:24:15] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:24:15] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:24:15] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:15] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:24:15] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:15] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:24:16] Client version: no bootstrapper found
+[2025-06-30 21:24:16] Log session started
+[2025-06-30 21:24:16] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:24:16] Log session started
+[2025-06-30 21:24:16] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:16] Log session started
+[2025-06-30 21:24:16] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:24:16] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:24:16] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:24:16] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:16] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:24:18] Client version: no bootstrapper found
+[2025-06-30 21:24:18] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:24:18] Log session started
+[2025-06-30 21:24:18] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:24:18] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:24:18] Log session started
+[2025-06-30 21:24:18] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:18] Log session started
+[2025-06-30 21:24:18] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:24:18] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:18] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:24:19] Client version: no bootstrapper found
+[2025-06-30 21:24:19] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:24:19] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:24:19] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:24:19] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:19] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:24:19] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:19] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:24:20] Client version: no bootstrapper found
+[2025-06-30 21:24:20] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:24:20] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:24:20] Log session started
+[2025-06-30 21:24:20] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:24:20] Log session started
+[2025-06-30 21:24:20] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:20] Log session started
+[2025-06-30 21:24:20] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:24:20] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:20] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:24:21] Client version: no bootstrapper found
+[2025-06-30 21:24:21] Log session started
+[2025-06-30 21:24:21] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:24:21] Log session started
+[2025-06-30 21:24:21] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:21] Log session started
+[2025-06-30 21:24:21] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:24:21] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:24:21] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:24:21] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:21] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:24:22] Client version: no bootstrapper found
+[2025-06-30 21:24:22] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:24:22] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:24:22] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:24:22] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:22] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:24:22] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:22] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:24:23] Client version: no bootstrapper found
+[2025-06-30 21:24:23] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:24:23] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:24:23] Log session started
+[2025-06-30 21:24:23] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:24:23] Log session started
+[2025-06-30 21:24:23] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:23] Log session started
+[2025-06-30 21:24:23] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:24:23] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:23] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:24:24] Client version: no bootstrapper found
+[2025-06-30 21:24:24] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:24:24] Log session started
+[2025-06-30 21:24:24] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:24:24] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:24:24] Log session started
+[2025-06-30 21:24:24] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:24] Log session started
+[2025-06-30 21:24:24] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:24:25] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:25] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:24:26] Client version: no bootstrapper found
+[2025-06-30 21:24:26] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:24:26] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:24:26] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:24:26] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:26] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:24:26] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:26] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:24:26] Client version: no bootstrapper found
+[2025-06-30 21:24:26] Log session started
+[2025-06-30 21:24:26] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:24:26] Log session started
+[2025-06-30 21:24:26] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:26] Log session started
+[2025-06-30 21:24:26] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:24:26] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:24:26] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:24:27] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:27] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:24:27] Client version: no bootstrapper found
+[2025-06-30 21:24:27] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:24:27] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:24:27] Log session started
+[2025-06-30 21:24:27] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:24:27] Log session started
+[2025-06-30 21:24:27] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:27] Log session started
+[2025-06-30 21:24:27] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:24:28] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:28] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:24:28] Client version: no bootstrapper found
+[2025-06-30 21:24:28] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:24:28] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:24:28] Log session started
+[2025-06-30 21:24:28] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:24:28] Log session started
+[2025-06-30 21:24:28] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:28] Log session started
+[2025-06-30 21:24:28] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:24:28] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:24:28] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:25:04] Client version: no bootstrapper found
+[2025-06-30 21:25:04] Log session started
+[2025-06-30 21:25:04] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:25:04] Log session started
+[2025-06-30 21:25:04] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:25:04] Log session started
+[2025-06-30 21:25:04] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:25:04] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:25:04] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:25:04] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:25:04] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:25:05] Client version: no bootstrapper found
+[2025-06-30 21:25:05] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:25:05] Log session started
+[2025-06-30 21:25:05] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:25:05] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:25:05] Log session started
+[2025-06-30 21:25:05] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:25:05] Log session started
+[2025-06-30 21:25:05] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:25:05] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:25:05] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:25:06] Client version: no bootstrapper found
+[2025-06-30 21:25:06] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:25:06] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:25:06] Log session started
+[2025-06-30 21:25:06] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:25:06] Log session started
+[2025-06-30 21:25:06] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:25:06] Log session started
+[2025-06-30 21:25:06] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:25:06] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:25:06] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:25:06] Client version: no bootstrapper found
+[2025-06-30 21:25:06] Log session started
+[2025-06-30 21:25:06] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:25:06] Log session started
+[2025-06-30 21:25:06] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:25:06] Log session started
+[2025-06-30 21:25:06] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:25:06] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:25:06] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:25:07] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:25:07] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:25:07] Client version: no bootstrapper found
+[2025-06-30 21:25:07] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:25:07] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:25:07] Log session started
+[2025-06-30 21:25:07] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:25:07] Log session started
+[2025-06-30 21:25:07] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:25:07] Log session started
+[2025-06-30 21:25:07] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:25:08] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:25:08] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:26:22] Client version: no bootstrapper found
+[2025-06-30 21:26:22] Log session started
+[2025-06-30 21:26:22] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:26:22] Log session started
+[2025-06-30 21:26:22] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:26:22] Log session started
+[2025-06-30 21:26:22] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:26:22] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:26:22] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:26:22] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:26:22] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:26:23] Client version: no bootstrapper found
+[2025-06-30 21:26:23] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:26:23] Log session started
+[2025-06-30 21:26:23] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:26:23] Log session started
+[2025-06-30 21:26:23] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:26:23] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:26:23] Log session started
+[2025-06-30 21:26:23] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:26:23] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:26:23] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:26:24] Client version: no bootstrapper found
+[2025-06-30 21:26:24] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:26:24] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:26:24] Log session started
+[2025-06-30 21:26:24] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:26:24] Log session started
+[2025-06-30 21:26:24] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:26:24] Log session started
+[2025-06-30 21:26:24] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:26:25] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:26:25] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:26:25] Client version: no bootstrapper found
+[2025-06-30 21:26:25] Log session started
+[2025-06-30 21:26:25] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:26:25] Log session started
+[2025-06-30 21:26:25] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:26:25] Log session started
+[2025-06-30 21:26:25] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:26:25] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:26:25] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:26:25] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:26:25] [Logged Off, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-06-30 21:27:21] Client version: no bootstrapper found
+[2025-06-30 21:27:21] Log session started
+[2025-06-30 21:27:21] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:27:21] Log session started
+[2025-06-30 21:27:21] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:27:21] Log session started
+[2025-06-30 21:27:21] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:27:21] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:27:21] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:27:21] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:27:21] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:27:21] CCMInterface::YieldingConnect -- calling ISteamDirectory/GetCMListForConnect web api
+[2025-06-30 21:27:22] GetCMListForConnect -- got 6 Netfilter CMs and 154 WebSocket CMs
+[2025-06-30 21:27:22] GetCMListForConnect -- DC 'fra1' count: 24
+[2025-06-30 21:27:22] GetCMListForConnect -- DC 'fra2' count: 22
+[2025-06-30 21:27:22] GetCMListForConnect -- DC 'sto2' count: 23
+[2025-06-30 21:27:22] GetCMListForConnect -- DC 'sto1' count: 22
+[2025-06-30 21:27:22] GetCMListForConnect -- DC 'ams1' count: 21
+[2025-06-30 21:27:22] GetCMListForConnect -- DC 'par1' count: 21
+[2025-06-30 21:27:22] GetCMListForConnect -- DC 'vie1' count: 22
+[2025-06-30 21:27:22] GetCMListForConnect -- DC 'lhr1' count: 5
+[2025-06-30 21:27:22] [Connecting, 4, 0] [A:1:0:0] CM Directory list says 96% of connections should be websockets, we rolled 53 - using WebSockets as default.
+[2025-06-30 21:27:22] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra2.steamserver.net:27019) starting...
+[2025-06-30 21:27:22] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra1.steamserver.net:27020) starting...
+[2025-06-30 21:27:22] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra2.steamserver.net:27024) starting...
+[2025-06-30 21:27:22] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra1.steamserver.net:27022) starting...
+[2025-06-30 21:27:23] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra2.steamserver.net:27024) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-30 21:27:23] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra1.steamserver.net:27022) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-30 21:27:23] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra2.steamserver.net:27019) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-30 21:27:23] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra1.steamserver.net:27020) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-30 21:27:23] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-sto1.steamserver.net:27020) starting...
+[2025-06-30 21:27:23] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto1.steamserver.net:27020) starting...
+[2025-06-30 21:27:23] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra1.steamserver.net:443) starting...
+[2025-06-30 21:27:23] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto2.steamserver.net:27018) starting...
+[2025-06-30 21:27:31] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-sto1.steamserver.net:27020) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-30 21:27:31] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra1.steamserver.net:443) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-30 21:27:31] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto2.steamserver.net:27018) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-30 21:27:31] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto1.steamserver.net:27020) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-30 21:27:31] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto1.steamserver.net:443) starting...
+[2025-06-30 21:27:31] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto1.steamserver.net:27019) starting...
+[2025-06-30 21:27:35] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto1.steamserver.net:27019) results: 42.1343ms + load 43.0000
+[2025-06-30 21:27:35] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto1.steamserver.net:443) results: 84.5270ms + load 47.0000
+[2025-06-30 21:27:35] [Connecting, 4, 3] [A:1:0:0] Connect() starting connection (eNetQOSLevelMedium, cmp2-sto1.steamserver.net:27019, WebSocket)
+[2025-06-30 21:27:35] [Connecting, 4, 3] [A:1:0:0] ConnectionCompleted() (162.254.198.69:27019, WebSocket) local address (192.168.1.101:61626)
+[2025-06-30 21:27:35] [Connecting, 4, 3] [A:1:0:0] Client thinks it can connect via: UDP - yes, TCP - yes, WebSocket:443 - yes, WebSocket:Non443 - yes
+[2025-06-30 21:27:35] [Connected, 4, 3] [A:1:0:0] Logging on [A:1:0:0]
+[2025-06-30 21:27:35] [Logging On, 4, 3] [A:1:0:0] RecvMsgClientLogOnResponse() : [A:1:2985463836:46118] 'OK'
+
+
+[2025-06-30 21:29:41] Client version: no bootstrapper found
+[2025-06-30 21:29:41] Log session started
+[2025-06-30 21:29:41] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-06-30 21:29:41] Log session started
+[2025-06-30 21:29:41] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:29:41] Log session started
+[2025-06-30 21:29:41] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-06-30 21:29:41] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-06-30 21:29:41] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-06-30 21:29:41] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-06-30 21:29:41] CCMInterface::YieldingConnect -- calling ISteamDirectory/GetCMListForConnect web api
+[2025-06-30 21:29:42] GetCMListForConnect -- got 8 Netfilter CMs and 152 WebSocket CMs
+[2025-06-30 21:29:42] GetCMListForConnect -- DC 'fra1' count: 24
+[2025-06-30 21:29:42] GetCMListForConnect -- DC 'fra2' count: 23
+[2025-06-30 21:29:42] GetCMListForConnect -- DC 'sto2' count: 22
+[2025-06-30 21:29:42] GetCMListForConnect -- DC 'sto1' count: 22
+[2025-06-30 21:29:42] GetCMListForConnect -- DC 'ams1' count: 21
+[2025-06-30 21:29:42] GetCMListForConnect -- DC 'vie1' count: 21
+[2025-06-30 21:29:42] GetCMListForConnect -- DC 'par1' count: 20
+[2025-06-30 21:29:42] GetCMListForConnect -- DC 'lhr1' count: 7
+[2025-06-30 21:29:42] [Connecting, 4, 0] [A:1:0:0] CM Directory list says 95% of connections should be websockets, we rolled 9 - using WebSockets as default.
+[2025-06-30 21:29:42] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra1.steamserver.net:27024) starting...
+[2025-06-30 21:29:42] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra1.steamserver.net:27019) starting...
+[2025-06-30 21:29:42] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra2.steamserver.net:27018) starting...
+[2025-06-30 21:29:42] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra1.steamserver.net:27023) starting...
+[2025-06-30 21:29:43] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra2.steamserver.net:27018) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-30 21:29:43] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra1.steamserver.net:27023) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-30 21:29:43] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra1.steamserver.net:27024) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-30 21:29:43] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra1.steamserver.net:27019) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-30 21:29:43] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto1.steamserver.net:443) starting...
+[2025-06-30 21:29:43] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto2.steamserver.net:27020) starting...
+[2025-06-30 21:29:43] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-sto1.steamserver.net:27021) starting...
+[2025-06-30 21:29:43] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-sto2.steamserver.net:27018) starting...
+[2025-06-30 21:29:51] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto1.steamserver.net:443) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-30 21:29:51] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-sto1.steamserver.net:27021) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-30 21:29:51] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-sto2.steamserver.net:27018) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-30 21:29:51] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto2.steamserver.net:27020) failed talking to cm (timeout/neterror - Invalid)
+[2025-06-30 21:29:51] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto1.steamserver.net:27019) starting...
+[2025-06-30 21:29:51] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra1.steamserver.net:443) starting...
+[2025-06-30 21:29:59] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto1.steamserver.net:27019) results: 89.4146ms + load 45.0000
+[2025-06-30 21:29:59] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra1.steamserver.net:443) results: 89.4222ms + load 46.0000
+[2025-06-30 21:29:59] [Connecting, 4, 3] [A:1:0:0] Connect() starting connection (eNetQOSLevelMedium, cmp2-sto1.steamserver.net:27019, WebSocket)
+[2025-06-30 21:29:59] [Connecting, 4, 3] [A:1:0:0] ConnectionCompleted() (162.254.198.69:27019, WebSocket) local address (192.168.1.101:61654)
+[2025-06-30 21:29:59] [Connecting, 4, 3] [A:1:0:0] Client thinks it can connect via: UDP - yes, TCP - yes, WebSocket:443 - yes, WebSocket:Non443 - yes
+[2025-06-30 21:29:59] [Connected, 4, 3] [A:1:0:0] Logging on [A:1:0:0]
+[2025-06-30 21:29:59] [Logging On, 4, 3] [A:1:0:0] RecvMsgClientLogOnResponse() : [A:1:3467789340:46118] 'OK'
