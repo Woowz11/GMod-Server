@@ -1,0 +1,15 @@
+[14:34:05] New map: gm_construct
+
+
+
+[14:35:04] New map: gm_construct
+[14:35:14] Client "Woowz11" connected.
+[14:36:16] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 62 seconds).
+[14:36:37] Woowz11 suicided!
+[14:37:01] Woowz11: !menu
+[14:39:03] Woowz11<STEAM_0:0:158204257> spawned sent item_ammo_ar2_large
+[14:39:04] Woowz11<STEAM_0:0:158204257> spawned sent item_ammo_ar2_large
+[14:39:04] Woowz11<STEAM_0:0:158204257> spawned sent item_ammo_ar2_large
+[14:39:04] Woowz11<STEAM_0:0:158204257> spawned sent item_ammo_ar2_large
+[14:39:04] Woowz11<STEAM_0:0:158204257> spawned sent item_ammo_ar2_large
+[14:39:20] Dropped "Woowz11" from server<STEAM_0:0:158204257>

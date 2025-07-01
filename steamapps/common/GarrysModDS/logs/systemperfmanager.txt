@@ -274,3 +274,27 @@
 [2025-07-01 00:59:53] CSystemPerfManager::UpdateCurrentGame: setting current gameid: 769
 [2025-07-01 00:59:53] CSystemPerfManager::MaybeUpdateActiveGame: loading profile for gameid: 769
 [2025-07-01 00:59:53] Initialized system perf manager
+
+
+[2025-07-01 14:33:33] Client version: no bootstrapper found
+[2025-07-01 14:33:33] CSystemPerfManager::UpdateCurrentGame: setting current gameid: 769
+[2025-07-01 14:33:33] CSystemPerfManager::MaybeUpdateActiveGame: loading profile for gameid: 769
+[2025-07-01 14:33:33] Initialized system perf manager
+
+
+[2025-07-01 14:34:05] Client version: no bootstrapper found
+[2025-07-01 14:34:05] CSystemPerfManager::UpdateCurrentGame: setting current gameid: 769
+[2025-07-01 14:34:05] CSystemPerfManager::MaybeUpdateActiveGame: loading profile for gameid: 769
+[2025-07-01 14:34:05] Initialized system perf manager
+
+
+[2025-07-01 14:34:59] Client version: no bootstrapper found
+[2025-07-01 14:34:59] CSystemPerfManager::UpdateCurrentGame: setting current gameid: 769
+[2025-07-01 14:34:59] CSystemPerfManager::MaybeUpdateActiveGame: loading profile for gameid: 769
+[2025-07-01 14:34:59] Initialized system perf manager
+
+
+[2025-07-01 14:35:04] Client version: no bootstrapper found
+[2025-07-01 14:35:04] CSystemPerfManager::UpdateCurrentGame: setting current gameid: 769
+[2025-07-01 14:35:04] CSystemPerfManager::MaybeUpdateActiveGame: loading profile for gameid: 769
+[2025-07-01 14:35:04] Initialized system perf manager
