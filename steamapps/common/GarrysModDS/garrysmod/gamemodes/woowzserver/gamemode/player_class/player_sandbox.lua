@@ -1,4 +1,3 @@
-
 AddCSLuaFile()
 DEFINE_BASECLASS( "player_default" )
 
@@ -26,15 +25,13 @@ PLAYER.TauntCam = TauntCamera()
 --
 PLAYER.SlowWalkSpeed		= 100
 PLAYER.WalkSpeed 			= 200
-PLAYER.RunSpeed				= 400
+PLAYER.RunSpeed				= 20000
 
 --
 -- Set up the network table accessors
 --
 function PLAYER:SetupDataTables()
-
 	BaseClass.SetupDataTables( self )
-
 end
 
 
@@ -63,12 +60,6 @@ function PLAYER:Loadout()
 		self.Player:Give( "weapon_357" )
 		self.Player:Give( "weapon_rpg" )
 		self.Player:Give( "weapon_ar2" )
-
-		-- The only reason I'm leaving this out is because
-		-- I don't want to add too many weapons to the first
-		-- row because that's where the gravgun is.
-		--pl:Give( "weapon_stunstick" )
-
 	end
 
 	self.Player:Give( "gmod_tool" )

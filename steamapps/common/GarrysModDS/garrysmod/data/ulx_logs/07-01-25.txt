@@ -154,3 +154,22 @@
 
 
 [17:55:46] New map: gm_construct
+[17:56:49] Client "Woowz11" connected.
+[17:56:57] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 8 seconds).
+[17:57:20] Woowz11<STEAM_0:0:158204257> spawned model models/props_c17/furniturecouch002a.mdl
+[17:57:58] Woowz11 was killed by prop_physics
+[17:58:11] Woowz11<STEAM_0:0:158204257> spawned model models/props_wasteland/prison_bedframe001b.mdl
+[17:58:24] Woowz11<STEAM_0:0:158204257> spawned model models/props_combine/combine_barricade_short02a.mdl
+[18:00:04] Woowz11 suicided!
+[18:01:50] Woowz11 suicided!
+[18:02:09] Woowz11 suicided!
+[18:02:28] Woowz11 suicided!
+[18:08:19] Woowz11 suicided!
+[18:08:29] Dropped "Woowz11" from server<STEAM_0:0:158204257>
+[18:08:29] Client "Woowz11" connected.
+[18:08:36] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 7 seconds).
+[18:11:58] Client "PavkaLakar" connected.
+[18:12:43] Client "PavkaLakar" spawned in server <STEAM_0:0:210400220> (took 45 seconds).
+[18:13:02] PavkaLakar suicided!
+[18:18:13] Dropped "Woowz11" from server<STEAM_0:0:158204257>
+[18:18:58] Dropped "PavkaLakar" from server<STEAM_0:0:210400220>

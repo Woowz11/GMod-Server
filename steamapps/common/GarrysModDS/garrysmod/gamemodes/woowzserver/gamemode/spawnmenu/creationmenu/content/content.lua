@@ -1,4 +1,3 @@
-
 include( "contenticon.lua" )
 include( "postprocessicon.lua" )
 
@@ -54,9 +53,7 @@ function PANEL:EnableSearch( ... )
 end
 
 function PANEL:CallPopulateHook( HookName )
-
 	hook.Call( HookName, GAMEMODE, self, self.ContentNavBar.Tree, self.OldSpawnlists )
-
 end
 
 function PANEL:SwitchPanel( panel )

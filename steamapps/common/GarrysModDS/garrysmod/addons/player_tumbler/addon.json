@@ -1,0 +1,14 @@
+{
+  "title": "Player Tumbler",
+  "type": "ServerContent",
+  "tags": [
+    "fun",
+    "realism",
+    "comic"
+  ],
+  "ignore": [
+    "lua/.git/*",
+    "lua/.workspace/*",
+    "*.bak"
+  ]
+}

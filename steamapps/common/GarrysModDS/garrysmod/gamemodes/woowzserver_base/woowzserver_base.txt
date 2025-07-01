@@ -1,5 +1,5 @@
 "woowzserver_base"
 {
-	"title"		"WoowzServer Base"
 	"base"		""
+	"title"		"WoowzServer Base"
 }

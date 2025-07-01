@@ -1,4 +1,3 @@
-
 local PANEL = {}
 
 DEFINE_BASECLASS( "DScrollPanel" )

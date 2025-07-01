@@ -1,4 +1,3 @@
-
 local spawnmenu_border = CreateConVar( "spawnmenu_border", "0.1", { FCVAR_ARCHIVE }, "Amount of empty space around the Sandbox spawn menu." )
 
 include( "toolmenu.lua" )
@@ -8,7 +7,6 @@ include( "creationmenu.lua" )
 local PANEL = {}
 
 function PANEL:Init()
-
 	self:Dock( FILL )
 
 	self.HorizontalDivider = vgui.Create( "DHorizontalDivider", self )
@@ -33,77 +31,61 @@ function PANEL:Init()
 	self.ToolToggle:SetImage( "gui/spawnmenu_toggle" )
 	self.ToolToggle:SetSize( 16, 16 )
 	self.ToolToggle.DoClick = function()
-
 		self.ToolMenu:SetVisible( !self.ToolMenu:IsVisible() )
 		self:InvalidateLayout()
-
+		
 		if ( self.ToolMenu:IsVisible() ) then
 			self.ToolToggle:SetImage( "gui/spawnmenu_toggle" )
-			self.CreateMenu:Dock( NODOCK ) -- What an ugly hack
+			self.CreateMenu:Dock( NODOCK )
 			self.HorizontalDivider:SetRight( self.ToolMenu )
 			self.HorizontalDivider:SetLeft( self.CreateMenu )
 		else
 			self.ToolToggle:SetImage( "gui/spawnmenu_toggle_back" )
-			self.HorizontalDivider:SetRight( nil ) -- What an ugly hack
+			self.HorizontalDivider:SetRight( nil )
 			self.HorizontalDivider:SetLeft( nil )
 			self.CreateMenu:SetParent( self.HorizontalDivider )
 			self.CreateMenu:Dock( FILL )
 		end
-
 	end
-
 end
 
 function PANEL:OpenCreationMenuTab( name )
-
 	self.CreateMenu:SwitchToName( name )
-
 end
 
 function PANEL:GetToolMenu()
-
 	return self.ToolMenu
-
 end
 
 function PANEL:GetCreationMenu()
-
 	return self.CreateMenu
-
 end
 
 --[[---------------------------------------------------------
 	Name: OnClick
 -----------------------------------------------------------]]
 function PANEL:OnMousePressed()
-
 	self:Close()
-
 end
 
 --[[---------------------------------------------------------
 	Name: HangOpen
 -----------------------------------------------------------]]
 function PANEL:HangOpen( bHang )
-
 	self.m_bHangOpen = bHang
-
 end
 
 --[[---------------------------------------------------------
 	Name: HangingOpen
 -----------------------------------------------------------]]
 function PANEL:HangingOpen()
-
 	return self.m_bHangOpen
-
 end
 
 --[[---------------------------------------------------------
 	Name: Paint
 -----------------------------------------------------------]]
 function PANEL:Open()
-
 	RestoreCursorPosition()
 
 	self.m_bHangOpen = false
@@ -130,14 +112,12 @@ function PANEL:Open()
 		spawnmenu.ActivateTool( self.StartupTool.Name, true )
 		self.StartupTool = nil
 	end
-
 end
 
 --[[---------------------------------------------------------
 	Name: Paint
 -----------------------------------------------------------]]
 function PANEL:Close()
-
 	if ( self.m_bHangOpen ) then
 		self.m_bHangOpen = false
 		return
@@ -150,16 +130,14 @@ function PANEL:Close()
 	self:SetKeyboardInputEnabled( false )
 	self:SetMouseInputEnabled( false )
 	self:SetVisible( false )
-
 end
 
 function PANEL:PerformLayout()
-
-	local MarginX = math.Clamp( ( ScrW() - 1024 ) * spawnmenu_border:GetFloat(), 25, 256 )
-	local MarginY = math.Clamp( ( ScrH() - 768 ) * spawnmenu_border:GetFloat(), 25, 256 )
+	local MarginX = math.Clamp((ScrW() - 1024) * spawnmenu_border:GetFloat(), 25, 256)
+	local MarginY = math.Clamp((ScrH() - 768 ) * spawnmenu_border:GetFloat(), 25, 256)
 
 	-- At this size we can't spare any space for emptiness
-	if ( ScrW() < 1024 || ScrH() < 768 ) then
+	if (ScrW() < 1024 || ScrH() < 768) then
 		MarginX = 0
 		MarginY = 0
 	end
@@ -170,22 +148,17 @@ function PANEL:PerformLayout()
 
 	self.ToolToggle:AlignRight( 6 )
 	self.ToolToggle:AlignTop( 6 )
-
 end
 
 function PANEL:StartKeyFocus( pPanel )
-
 	self.m_pKeyFocus = pPanel
-	self:SetKeyboardInputEnabled( true )
-	self:HangOpen( true )
-
+	self:SetKeyboardInputEnabled(true)
+	self:HangOpen(true)
 end
 
 function PANEL:EndKeyFocus( pPanel )
-
-	if ( self.m_pKeyFocus != pPanel ) then return end
-	self:SetKeyboardInputEnabled( false )
-
+	if (self.m_pKeyFocus != pPanel) then return end
+	self:SetKeyboardInputEnabled(false)
 end
 
 function PANEL:OnSizeChanged( newW, newH )
@@ -206,8 +179,7 @@ vgui.Register( "SpawnMenu", PANEL, "EditablePanel" )
 	Called to create the spawn menu..
 -----------------------------------------------------------]]
 local function CreateSpawnMenu()
-
-	if ( !hook.Run( "SpawnMenuEnabled" ) ) then return end
+	if (!hook.Run("SpawnMenuEnabled")) then return end
 
 	-- If we have an old spawn menu remove it.
 	if ( IsValid( g_SpawnMenu ) ) then
@@ -250,14 +222,12 @@ local function CreateSpawnMenu()
 	CreateContextMenu()
 
 	hook.Run( "PostReloadToolsMenu" )
-
 end
 -- Hook to create the spawnmenu at the appropriate time (when all sents and sweps are loaded)
 hook.Add( "OnGamemodeLoaded", "CreateSpawnMenu", CreateSpawnMenu )
 concommand.Add( "spawnmenu_reload", CreateSpawnMenu )
 
 function GM:OnSpawnMenuOpen()
-
 	-- Let the gamemode decide whether we should open or not..
 	if ( !hook.Call( "SpawnMenuOpen", self ) ) then return end
 
@@ -267,14 +237,11 @@ function GM:OnSpawnMenuOpen()
 	end
 
 	hook.Call( "SpawnMenuOpened", self )
-
 end
 
 function GM:OnSpawnMenuClose()
-
 	if ( IsValid( g_SpawnMenu ) ) then g_SpawnMenu:Close() end
 	hook.Call( "SpawnMenuClosed", self )
-
 end
 
 --[[---------------------------------------------------------

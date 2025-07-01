@@ -1,4 +1,3 @@
-
 local function BuildWeaponCategories()
 	local weapons = list.Get( "Weapon" )
 	local Categorised = {}
