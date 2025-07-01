@@ -1840,3 +1840,255 @@
 [2025-07-01 16:13:21] [Logged On, 4, 3] [A:1:2515868700:46132] LogOff()
 [2025-07-01 16:13:21] [Logging Off, 4, 3] [A:1:2515868700:46132] AsyncDisconnect( bDontWaitOnTCPShutdown: false )
 [2025-07-01 16:13:21] [Logging Off, 0, 3] [A:1:2515868700:46132] Log session ended
+
+
+[2025-07-01 16:23:42] Client version: no bootstrapper found
+[2025-07-01 16:23:42] Log session started
+[2025-07-01 16:23:42] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-07-01 16:23:42] Log session started
+[2025-07-01 16:23:42] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-07-01 16:23:42] Log session started
+[2025-07-01 16:23:42] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-07-01 16:23:43] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-07-01 16:23:43] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-07-01 16:23:43] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-07-01 16:23:43] CCMInterface::YieldingConnect -- calling ISteamDirectory/GetCMListForConnect web api
+[2025-07-01 16:23:44] GetCMListForConnect -- got 6 Netfilter CMs and 154 WebSocket CMs
+[2025-07-01 16:23:44] GetCMListForConnect -- DC 'fra1' count: 24
+[2025-07-01 16:23:44] GetCMListForConnect -- DC 'fra2' count: 23
+[2025-07-01 16:23:44] GetCMListForConnect -- DC 'sto2' count: 23
+[2025-07-01 16:23:44] GetCMListForConnect -- DC 'sto1' count: 21
+[2025-07-01 16:23:44] GetCMListForConnect -- DC 'ams1' count: 21
+[2025-07-01 16:23:44] GetCMListForConnect -- DC 'vie1' count: 21
+[2025-07-01 16:23:44] GetCMListForConnect -- DC 'par1' count: 21
+[2025-07-01 16:23:44] GetCMListForConnect -- DC 'lhr1' count: 6
+[2025-07-01 16:23:44] [Connecting, 4, 0] [A:1:0:0] CM Directory list says 96% of connections should be websockets, we rolled 29 - using WebSockets as default.
+[2025-07-01 16:23:44] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra2.steamserver.net:27020) starting...
+[2025-07-01 16:23:44] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra1.steamserver.net:27020) starting...
+[2025-07-01 16:23:44] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra2.steamserver.net:27022) starting...
+[2025-07-01 16:23:44] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra2.steamserver.net:27021) starting...
+[2025-07-01 16:23:44] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra1.steamserver.net:27020) results: 87.7529ms + load 43.0000
+[2025-07-01 16:23:44] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto2.steamserver.net:27021) starting...
+[2025-07-01 16:23:44] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra2.steamserver.net:27022) results: 79.5641ms + load 40.0000
+[2025-07-01 16:23:44] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra2.steamserver.net:27021) results: 71.1929ms + load 40.0000
+[2025-07-01 16:23:44] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-sto2.steamserver.net:27021) starting...
+[2025-07-01 16:23:44] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto1.steamserver.net:443) starting...
+[2025-07-01 16:23:44] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra2.steamserver.net:27020) results: 68.1810ms + load 44.0000
+[2025-07-01 16:23:44] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto2.steamserver.net:27018) starting...
+[2025-07-01 16:23:44] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto2.steamserver.net:27018) results: 90.9151ms + load 43.0000
+[2025-07-01 16:23:44] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() stopping after 400.00ms timeout and using good enough host (cmp1-fra2.steamserver.net:27021)
+[2025-07-01 16:23:44] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-sto2.steamserver.net:27021) results: 82.6234ms + load 42.0000
+[2025-07-01 16:23:44] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto2.steamserver.net:27021) results: 78.3080ms + load 43.0000
+[2025-07-01 16:23:44] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto1.steamserver.net:443) results: 69.6818ms + load 43.0000
+[2025-07-01 16:23:44] [Connecting, 4, 3] [A:1:0:0] Connect() starting connection (eNetQOSLevelMedium, cmp1-fra2.steamserver.net:27021, WebSocket)
+[2025-07-01 16:23:44] [Connecting, 4, 3] [A:1:0:0] ConnectionCompleted() (155.133.229.4:27021, WebSocket) local address (192.168.1.101:60578)
+[2025-07-01 16:23:44] [Connecting, 4, 3] [A:1:0:0] Client thinks it can connect via: UDP - yes, TCP - yes, WebSocket:443 - yes, WebSocket:Non443 - yes
+[2025-07-01 16:23:44] [Connected, 4, 3] [A:1:0:0] Logging on [A:1:0:0]
+[2025-07-01 16:23:45] [Logging On, 4, 3] [A:1:0:0] RecvMsgClientLogOnResponse() : [A:1:2702844956:46132] 'OK'
+[2025-07-01 16:24:11] [Logged On, 4, 3] [A:1:2702844956:46132] LogOff()
+[2025-07-01 16:24:11] [Logging Off, 4, 3] [A:1:2702844956:46132] AsyncDisconnect( bDontWaitOnTCPShutdown: false )
+[2025-07-01 16:24:11] [Logging Off, 0, 3] [A:1:2702844956:46132] Log session ended
+
+
+[2025-07-01 16:28:16] Client version: no bootstrapper found
+[2025-07-01 16:28:16] Log session started
+[2025-07-01 16:28:16] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-07-01 16:28:16] Log session started
+[2025-07-01 16:28:16] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-07-01 16:28:16] Log session started
+[2025-07-01 16:28:16] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-07-01 16:28:16] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-07-01 16:28:16] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-07-01 16:28:16] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-07-01 16:28:17] CCMInterface::YieldingConnect -- calling ISteamDirectory/GetCMListForConnect web api
+[2025-07-01 16:28:17] GetCMListForConnect -- got 7 Netfilter CMs and 153 WebSocket CMs
+[2025-07-01 16:28:17] GetCMListForConnect -- DC 'fra1' count: 24
+[2025-07-01 16:28:17] GetCMListForConnect -- DC 'sto2' count: 22
+[2025-07-01 16:28:17] GetCMListForConnect -- DC 'fra2' count: 23
+[2025-07-01 16:28:17] GetCMListForConnect -- DC 'sto1' count: 21
+[2025-07-01 16:28:17] GetCMListForConnect -- DC 'ams1' count: 21
+[2025-07-01 16:28:17] GetCMListForConnect -- DC 'vie1' count: 21
+[2025-07-01 16:28:17] GetCMListForConnect -- DC 'par1' count: 21
+[2025-07-01 16:28:17] GetCMListForConnect -- DC 'lhr1' count: 7
+[2025-07-01 16:28:17] [Connecting, 4, 0] [A:1:0:0] CM Directory list says 95% of connections should be websockets, we rolled 61 - using WebSockets as default.
+[2025-07-01 16:28:17] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto1.steamserver.net:27021) starting...
+[2025-07-01 16:28:17] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra2.steamserver.net:27019) starting...
+[2025-07-01 16:28:17] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra2.steamserver.net:27018) starting...
+[2025-07-01 16:28:17] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra2.steamserver.net:443) starting...
+[2025-07-01 16:28:18] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto1.steamserver.net:27021) results: 88.7253ms + load 42.0000
+[2025-07-01 16:28:18] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-sto1.steamserver.net:27021) starting...
+[2025-07-01 16:28:18] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra2.steamserver.net:27019) results: 80.8592ms + load 44.0000
+[2025-07-01 16:28:18] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra2.steamserver.net:27021) starting...
+[2025-07-01 16:28:18] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra2.steamserver.net:443) results: 73.0385ms + load 42.0000
+[2025-07-01 16:28:18] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra1.steamserver.net:27023) starting...
+[2025-07-01 16:28:18] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra2.steamserver.net:27018) results: 68.7954ms + load 39.0000
+[2025-07-01 16:28:18] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto1.steamserver.net:27019) starting...
+[2025-07-01 16:28:18] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto1.steamserver.net:27019) results: 65.1141ms + load 43.0000
+[2025-07-01 16:28:18] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() stopping after 400.00ms timeout and using good enough host (cmp2-fra2.steamserver.net:27018)
+[2025-07-01 16:28:18] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-sto1.steamserver.net:27021) results: 90.8695ms + load 42.0000
+[2025-07-01 16:28:18] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra1.steamserver.net:27023) results: 83.0716ms + load 41.0000
+[2025-07-01 16:28:18] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra2.steamserver.net:27021) results: 78.9760ms + load 40.0000
+[2025-07-01 16:28:18] [Connecting, 4, 3] [A:1:0:0] Connect() starting connection (eNetQOSLevelMedium, cmp2-fra2.steamserver.net:27018, WebSocket)
+[2025-07-01 16:28:18] [Connecting, 4, 3] [A:1:0:0] ConnectionCompleted() (155.133.229.20:27018, WebSocket) local address (192.168.1.101:61098)
+[2025-07-01 16:28:18] [Connecting, 4, 3] [A:1:0:0] Client thinks it can connect via: UDP - yes, TCP - yes, WebSocket:443 - yes, WebSocket:Non443 - yes
+[2025-07-01 16:28:18] [Connected, 4, 3] [A:1:0:0] Logging on [A:1:0:0]
+[2025-07-01 16:28:18] [Logging On, 4, 3] [A:1:0:0] RecvMsgClientLogOnResponse() : [A:1:2915840028:46132] 'OK'
+[2025-07-01 16:28:19] [Logged On, 4, 3] [A:1:2915840028:46132] LogOff()
+[2025-07-01 16:28:19] [Logging Off, 4, 3] [A:1:2915840028:46132] AsyncDisconnect( bDontWaitOnTCPShutdown: false )
+[2025-07-01 16:28:19] [Logging Off, 0, 3] [A:1:2915840028:46132] Log session ended
+
+
+[2025-07-01 16:30:46] Client version: no bootstrapper found
+[2025-07-01 16:30:46] Log session started
+[2025-07-01 16:30:46] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-07-01 16:30:46] Log session started
+[2025-07-01 16:30:46] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-07-01 16:30:46] Log session started
+[2025-07-01 16:30:46] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-07-01 16:30:47] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-07-01 16:30:47] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-07-01 16:30:47] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-07-01 16:30:47] CCMInterface::YieldingConnect -- calling ISteamDirectory/GetCMListForConnect web api
+[2025-07-01 16:30:57] [Connecting, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-07-01 16:31:14] Client version: no bootstrapper found
+[2025-07-01 16:31:14] Log session started
+[2025-07-01 16:31:14] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-07-01 16:31:14] Log session started
+[2025-07-01 16:31:14] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-07-01 16:31:14] Log session started
+[2025-07-01 16:31:14] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-07-01 16:31:14] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-07-01 16:31:14] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-07-01 16:31:14] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-07-01 16:31:14] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-07-01 16:31:14] CCMInterface::YieldingConnect -- calling ISteamDirectory/GetCMListForConnect web api
+[2025-07-01 16:31:25] [Connecting, 4, 0] [A:1:0:0] Log session ended
+
+
+[2025-07-01 16:32:37] Client version: no bootstrapper found
+[2025-07-01 16:32:37] Log session started
+[2025-07-01 16:32:37] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-07-01 16:32:37] Log session started
+[2025-07-01 16:32:37] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-07-01 16:32:37] Log session started
+[2025-07-01 16:32:37] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-07-01 16:32:37] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-07-01 16:32:37] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-07-01 16:32:37] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-07-01 16:32:37] CCMInterface::YieldingConnect -- calling ISteamDirectory/GetCMListForConnect web api
+[2025-07-01 16:32:38] GetCMListForConnect -- got 5 Netfilter CMs and 155 WebSocket CMs
+[2025-07-01 16:32:38] GetCMListForConnect -- DC 'fra1' count: 23
+[2025-07-01 16:32:38] GetCMListForConnect -- DC 'fra2' count: 24
+[2025-07-01 16:32:38] GetCMListForConnect -- DC 'sto2' count: 21
+[2025-07-01 16:32:38] GetCMListForConnect -- DC 'sto1' count: 21
+[2025-07-01 16:32:38] GetCMListForConnect -- DC 'ams1' count: 21
+[2025-07-01 16:32:38] GetCMListForConnect -- DC 'vie1' count: 21
+[2025-07-01 16:32:38] GetCMListForConnect -- DC 'par1' count: 20
+[2025-07-01 16:32:38] GetCMListForConnect -- DC 'lhr1' count: 9
+[2025-07-01 16:32:38] [Connecting, 4, 0] [A:1:0:0] CM Directory list says 96% of connections should be websockets, we rolled 35 - using WebSockets as default.
+[2025-07-01 16:32:38] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra1.steamserver.net:27020) starting...
+[2025-07-01 16:32:38] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra1.steamserver.net:27020) starting...
+[2025-07-01 16:32:38] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-sto2.steamserver.net:27019) starting...
+[2025-07-01 16:32:38] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra2.steamserver.net:27024) starting...
+[2025-07-01 16:32:38] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-sto2.steamserver.net:27019) results: 88.7462ms + load 43.0000
+[2025-07-01 16:32:38] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra1.steamserver.net:27021) starting...
+[2025-07-01 16:32:38] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra1.steamserver.net:27020) results: 90.0003ms + load 45.0000
+[2025-07-01 16:32:38] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra2.steamserver.net:27024) results: 81.8301ms + load 41.0000
+[2025-07-01 16:32:38] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto2.steamserver.net:27022) starting...
+[2025-07-01 16:32:38] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-sto1.steamserver.net:27022) starting...
+[2025-07-01 16:32:38] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra1.steamserver.net:27020) results: 77.2916ms + load 41.0000
+[2025-07-01 16:32:38] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra2.steamserver.net:443) starting...
+[2025-07-01 16:32:38] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto2.steamserver.net:27022) results: 50.2816ms + load 42.0000
+[2025-07-01 16:32:38] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() stopping after 400.00ms timeout and using good enough host (cmp2-sto2.steamserver.net:27022)
+[2025-07-01 16:32:38] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra1.steamserver.net:27021) results: 71.9165ms + load 40.0000
+[2025-07-01 16:32:38] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-sto1.steamserver.net:27022) results: 42.3206ms + load 44.0000
+[2025-07-01 16:32:38] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra2.steamserver.net:443) results: 91.5625ms + load 43.0000
+[2025-07-01 16:32:38] [Connecting, 4, 3] [A:1:0:0] Connect() starting connection (eNetQOSLevelMedium, cmp1-sto1.steamserver.net:27022, WebSocket)
+[2025-07-01 16:32:38] [Connecting, 4, 3] [A:1:0:0] ConnectionCompleted() (162.254.198.68:27022, WebSocket) local address (192.168.1.101:61274)
+[2025-07-01 16:32:38] [Connecting, 4, 3] [A:1:0:0] Client thinks it can connect via: UDP - yes, TCP - yes, WebSocket:443 - yes, WebSocket:Non443 - yes
+[2025-07-01 16:32:38] [Connected, 4, 3] [A:1:0:0] Logging on [A:1:0:0]
+[2025-07-01 16:32:39] [Logging On, 4, 3] [A:1:0:0] RecvMsgClientLogOnResponse() : [A:1:2918713372:46132] 'OK'
+[2025-07-01 16:32:48] [Logged On, 4, 3] [A:1:2918713372:46132] LogOff()
+[2025-07-01 16:32:48] [Logging Off, 4, 3] [A:1:2918713372:46132] AsyncDisconnect( bDontWaitOnTCPShutdown: false )
+[2025-07-01 16:32:48] [Logging Off, 0, 3] [A:1:2918713372:46132] Log session ended
+
+
+[2025-07-01 16:51:34] Client version: no bootstrapper found
+[2025-07-01 16:51:34] Log session started
+[2025-07-01 16:51:34] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-07-01 16:51:34] Log session started
+[2025-07-01 16:51:34] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-07-01 16:51:34] Log session started
+[2025-07-01 16:51:34] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-07-01 16:51:34] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-07-01 16:51:34] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-07-01 16:51:34] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-07-01 16:51:34] CCMInterface::YieldingConnect -- calling ISteamDirectory/GetCMListForConnect web api
+[2025-07-01 16:51:35] GetCMListForConnect -- got 6 Netfilter CMs and 154 WebSocket CMs
+[2025-07-01 16:51:35] GetCMListForConnect -- DC 'fra1' count: 23
+[2025-07-01 16:51:35] GetCMListForConnect -- DC 'fra2' count: 23
+[2025-07-01 16:51:35] GetCMListForConnect -- DC 'sto2' count: 21
+[2025-07-01 16:51:35] GetCMListForConnect -- DC 'sto1' count: 22
+[2025-07-01 16:51:35] GetCMListForConnect -- DC 'ams1' count: 21
+[2025-07-01 16:51:35] GetCMListForConnect -- DC 'vie1' count: 21
+[2025-07-01 16:51:35] GetCMListForConnect -- DC 'par1' count: 21
+[2025-07-01 16:51:35] GetCMListForConnect -- DC 'lhr1' count: 8
+[2025-07-01 16:51:35] [Connecting, 4, 0] [A:1:0:0] CM Directory list says 96% of connections should be websockets, we rolled 30 - using WebSockets as default.
+[2025-07-01 16:51:35] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra1.steamserver.net:27020) starting...
+[2025-07-01 16:51:35] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra1.steamserver.net:27019) starting...
+[2025-07-01 16:51:35] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra1.steamserver.net:27023) starting...
+[2025-07-01 16:51:35] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra2.steamserver.net:27023) starting...
+[2025-07-01 16:51:35] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra1.steamserver.net:27020) results: 80.5658ms + load 44.0000
+[2025-07-01 16:51:35] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto1.steamserver.net:27020) starting...
+[2025-07-01 16:51:35] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra2.steamserver.net:27023) results: 72.6026ms + load 41.0000
+[2025-07-01 16:51:35] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto1.steamserver.net:27018) starting...
+[2025-07-01 16:51:35] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-fra1.steamserver.net:27019) results: 64.7534ms + load 44.0000
+[2025-07-01 16:51:35] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto1.steamserver.net:27021) starting...
+[2025-07-01 16:51:35] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp1-fra1.steamserver.net:27023) results: 67.7030ms + load 40.0000
+[2025-07-01 16:51:35] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto1.steamserver.net:27018) starting...
+[2025-07-01 16:51:35] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto1.steamserver.net:27018) results: 90.4619ms + load 43.0000
+[2025-07-01 16:51:35] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() stopping after 400.00ms timeout and using good enough host (cmp1-fra1.steamserver.net:27023)
+[2025-07-01 16:51:35] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto1.steamserver.net:27021) results: 85.9079ms + load 41.0000
+[2025-07-01 16:51:35] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto1.steamserver.net:27020) results: 80.9349ms + load 41.0000
+[2025-07-01 16:51:35] [Connecting, 4, 0] [A:1:0:0] PingWebSocketCM() (cmp2-sto1.steamserver.net:27018) results: 44.5882ms + load 43.0000
+[2025-07-01 16:51:35] [Connecting, 4, 3] [A:1:0:0] Connect() starting connection (eNetQOSLevelMedium, cmp2-sto1.steamserver.net:27018, WebSocket)
+[2025-07-01 16:51:35] [Connecting, 4, 3] [A:1:0:0] ConnectionCompleted() (162.254.198.69:27018, WebSocket) local address (192.168.1.101:61521)
+[2025-07-01 16:51:35] [Connecting, 4, 3] [A:1:0:0] Client thinks it can connect via: UDP - yes, TCP - yes, WebSocket:443 - yes, WebSocket:Non443 - yes
+[2025-07-01 16:51:35] [Connected, 4, 3] [A:1:0:0] Logging on [A:1:0:0]
+[2025-07-01 16:51:36] [Logging On, 4, 3] [A:1:0:0] RecvMsgClientLogOnResponse() : [A:1:3428827164:46132] 'OK'
+[2025-07-01 16:51:37] [Logged On, 4, 3] [A:1:3428827164:46132] LogOff()
+[2025-07-01 16:51:37] [Logging Off, 4, 3] [A:1:3428827164:46132] AsyncDisconnect( bDontWaitOnTCPShutdown: false )
+[2025-07-01 16:51:37] [Logging Off, 0, 3] [A:1:3428827164:46132] Log session ended
+
+
+[2025-07-01 16:52:35] Client version: no bootstrapper found
+[2025-07-01 16:52:35] Log session started
+[2025-07-01 16:52:35] [Logged Off, 0, 0] [A:1:0:0] CCMInterface::SetSteamID( [A:1:0:0] )
+[2025-07-01 16:52:35] Log session started
+[2025-07-01 16:52:35] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-07-01 16:52:35] Log session started
+[2025-07-01 16:52:35] [Logged Off, 4, 0] [A:1:0:0] LogOn() called; not connected yet, scheduling connection. Schedule init returned 22
+[2025-07-01 16:52:35] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / 0.0.0.0:80 (0.0.0.0:80)) - TIMEOUT
+[2025-07-01 16:52:35] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net) - FAILED, no addresses resolved
+[2025-07-01 16:52:35] [Logged Off, 4, 0] [A:1:0:0] EConnect called - scheduling connection for 50ms from now
+[2025-07-01 16:52:36] CCMInterface::YieldingConnect -- calling ISteamDirectory/GetCMListForConnect web api
+[2025-07-01 16:52:36] GetCMListForConnect -- got 8 Netfilter CMs and 152 WebSocket CMs
+[2025-07-01 16:52:36] GetCMListForConnect -- DC 'fra1' count: 23
+[2025-07-01 16:52:36] GetCMListForConnect -- DC 'fra2' count: 23
+[2025-07-01 16:52:36] GetCMListForConnect -- DC 'sto2' count: 22
+[2025-07-01 16:52:36] GetCMListForConnect -- DC 'sto1' count: 23
+[2025-07-01 16:52:36] GetCMListForConnect -- DC 'ams1' count: 21
+[2025-07-01 16:52:36] GetCMListForConnect -- DC 'vie1' count: 21
+[2025-07-01 16:52:36] GetCMListForConnect -- DC 'par1' count: 20
+[2025-07-01 16:52:36] GetCMListForConnect -- DC 'lhr1' count: 7
+[2025-07-01 16:52:36] [Connecting, 4, 0] [A:1:0:0] CM Directory list says 95% of connections should be websockets, we rolled 99 - using UDP as default.
+[2025-07-01 16:52:36] [Connecting, 4, 2] [A:1:0:0] Connect() starting connection (eNetQOSLevelMedium, 162.254.197.38:27017, UDP)
+[2025-07-01 16:52:36] [Connecting, 4, 2] [A:1:0:0] ConnectionCompleted() (155.133.252.40:27017, UDP) local address (0.0.0.0:56384)
+[2025-07-01 16:52:36] [Connecting, 4, 2] [A:1:0:0] Client thinks it can connect via: UDP - yes, TCP - yes, WebSocket:443 - yes, WebSocket:Non443 - yes
+[2025-07-01 16:52:36] [Connected, 4, 2] [A:1:0:0] Logging on [A:1:0:0]
+[2025-07-01 16:52:37] [Logging On, 4, 2] [A:1:0:0] RecvMsgClientLogOnResponse() : [A:1:3429508124:46132] 'OK'
+[2025-07-01 16:52:38] [Logged On, 4, 2] [A:1:3429508124:46132] LogOff()
+[2025-07-01 16:52:38] [Logging Off, 4, 2] [A:1:3429508124:46132] AsyncDisconnect( bDontWaitOnTCPShutdown: false )
+[2025-07-01 16:52:38] [Logging Off, 0, 2] [A:1:3429508124:46132] Log session ended

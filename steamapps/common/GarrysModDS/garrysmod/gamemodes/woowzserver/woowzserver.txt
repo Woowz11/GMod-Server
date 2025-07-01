@@ -1,6 +1,6 @@
 "woowzserver"
 {
-	"base"		"base"
+	"base"		"woowzserver_base"
 	"title"		"WoowzServer"
 	"category"	"other"
 	"maps"		"^gm_|^gmod_|^phys_"

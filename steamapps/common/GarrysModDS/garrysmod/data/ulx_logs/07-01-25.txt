@@ -70,3 +70,50 @@
 [16:14:22] Client "Woowz11" connected.
 [16:14:38] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 16 seconds).
 [16:14:55] Dropped "Woowz11" from server<STEAM_0:0:158204257>
+
+
+
+[16:24:13] New map: gm_construct
+[16:24:47] Client "Woowz11" connected.
+[16:25:01] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 14 seconds).
+[16:27:12] Dropped "Woowz11" from server<STEAM_0:0:158204257>
+
+
+
+[16:28:22] New map: gm_construct
+[16:28:33] Client "Woowz11" connected.
+[16:28:41] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 8 seconds).
+[16:28:55] Dropped "Woowz11" from server<STEAM_0:0:158204257>
+
+
+
+[16:30:59] New map: gm_construct
+
+
+
+[16:31:27] New map: gm_construct
+
+
+
+[16:32:50] New map: gm_construct
+[16:36:08] Client "Woowz11" connected.
+[16:36:18] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 10 seconds).
+[16:45:43] Woowz11 suicided!
+[16:51:27] Dropped "Woowz11" from server<STEAM_0:0:158204257>
+
+
+
+[16:51:39] New map: gm_construct
+[16:51:42] Client "Woowz11" connected.
+[16:51:49] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 7 seconds).
+
+
+
+[16:52:40] New map: gm_construct
+[16:52:42] Client "Woowz11" connected.
+[16:52:48] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 6 seconds).
+[16:52:57] Woowz11<STEAM_0:0:158204257> spawned model models/combine_helicopter/helicopter_bomb01.mdl
+[16:53:21] Dropped "Woowz11" from server<STEAM_0:0:158204257>
+[16:53:22] Client "Woowz11" connected.
+[16:53:28] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 6 seconds).
+[16:53:40] Dropped "Woowz11" from server<STEAM_0:0:158204257>
