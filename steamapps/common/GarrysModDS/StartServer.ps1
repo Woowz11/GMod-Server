@@ -1,5 +1,5 @@
 $process = Start-Process -FilePath "W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\srcds.exe" `
-    -ArgumentList '-game garrysmod -console +maxplayers 32 +gamemode woowzserver +map gm_construct +sv_setsteamaccount A211DD220CBD7700835189E06EFA29AC +host_workshop_collection 3511288266' `
+    -ArgumentList '-game garrysmod -console -insecure +maxplayers 32 +gamemode woowzserver +map gm_construct +sv_setsteamaccount A211DD220CBD7700835189E06EFA29AC +host_workshop_collection 3511288266' `
     -WindowStyle Normal -PassThru
 
 Start-Sleep -Seconds 2

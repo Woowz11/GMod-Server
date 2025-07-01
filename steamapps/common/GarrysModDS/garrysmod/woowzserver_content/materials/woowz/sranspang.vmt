@@ -1,6 +1,6 @@
 "UnlitGeneric"
 {
-	"$basetexture" 		"vgui/entities/pist_weagon"
+	"$basetexture" 		"woowz/sranspang"
 	"$vertexcolor"		1
 	"$vertexalpha"		1
 	"$nolod"			1

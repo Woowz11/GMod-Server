@@ -666,3 +666,706 @@ Woowz11|4|STEAM_0:0:158204257
 
 
 
+32141ツ|3|STEAM_0:1:518555037
+
+[ulx_ulib] addons/ulx_ulib/lua/ulx/xgui/commands.lua:302: [ULIB] Unauthed player
+  1. query - [C]:-1
+   2. refresh - addons/ulx_ulib/lua/ulx/xgui/commands.lua:302
+    3. unknown - addons/ulx_ulib/lua/ulx/xgui/commands.lua:391
+     4. include - [C]:-1
+      5. fn - addons/ulx_ulib/lua/ulx/modules/cl/xgui_client.lua:142
+       6. Call - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+        7. fn - addons/ulx_ulib/lua/ulib/cl_init.lua:49
+         8. unknown - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+
+
+
+32141ツ|3|STEAM_0:1:518555037
+
+[ulx_ulib] addons/ulx_ulib/lua/ulx/xgui/maps.lua:88: [ULIB] Unauthed player
+  1. query - [C]:-1
+   2. updateVoteMaps - addons/ulx_ulib/lua/ulx/xgui/maps.lua:88
+    3. unknown - addons/ulx_ulib/lua/ulx/xgui/maps.lua:163
+     4. include - [C]:-1
+      5. fn - addons/ulx_ulib/lua/ulx/modules/cl/xgui_client.lua:142
+       6. Call - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+        7. fn - addons/ulx_ulib/lua/ulib/cl_init.lua:49
+         8. unknown - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+
+
+
+32141ツ|3|STEAM_0:1:518555037
+
+[ulx_ulib] addons/ulx_ulib/lua/ulx/modules/cl/xgui_client.lua:235: [ULIB] Unauthed player
+  1. query - [C]:-1
+   2. processModules - addons/ulx_ulib/lua/ulx/modules/cl/xgui_client.lua:235
+    3. fn - addons/ulx_ulib/lua/ulx/modules/cl/xgui_client.lua:189
+     4. Call - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+      5. fn - addons/ulx_ulib/lua/ulib/cl_init.lua:49
+       6. unknown - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+
+
+
+32141ツ|3|STEAM_0:1:518555037
+
+[ulx_ulib] addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455: [ULIB] Unauthed player
+  1. query - [C]:-1
+   2. fn - addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455
+    3. unknown - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+
+
+
+32141ツ|3|STEAM_0:1:518555037
+
+[ulx_ulib] addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455: [ULIB] Unauthed player
+  1. query - [C]:-1
+   2. fn - addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455
+    3. unknown - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+
+
+
+32141ツ|3|STEAM_0:1:518555037
+
+[ulx_ulib] addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455: [ULIB] Unauthed player
+  1. query - [C]:-1
+   2. fn - addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455
+    3. unknown - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+
+
+
+32141ツ|3|STEAM_0:1:518555037
+
+[ulx_ulib] addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455: [ULIB] Unauthed player
+  1. query - [C]:-1
+   2. fn - addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455
+    3. unknown - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+
+
+
+32141ツ|3|STEAM_0:1:518555037
+
+[ulx_ulib] addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455: [ULIB] Unauthed player
+  1. query - [C]:-1
+   2. fn - addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455
+    3. unknown - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+
+
+
+32141ツ|3|STEAM_0:1:518555037
+
+[ulx_ulib] addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455: [ULIB] Unauthed player
+  1. query - [C]:-1
+   2. fn - addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455
+    3. unknown - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+
+
+
+32141ツ|3|STEAM_0:1:518555037
+
+[ulx_ulib] addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455: [ULIB] Unauthed player
+  1. query - [C]:-1
+   2. fn - addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455
+    3. unknown - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+
+
+
+32141ツ|3|STEAM_0:1:518555037
+
+[ulx_ulib] addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455: [ULIB] Unauthed player
+  1. query - [C]:-1
+   2. fn - addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455
+    3. unknown - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+
+
+
+32141ツ|3|STEAM_0:1:518555037
+
+[ulx_ulib] addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455: [ULIB] Unauthed player
+  1. query - [C]:-1
+   2. fn - addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455
+    3. unknown - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+
+
+
+32141ツ|3|STEAM_0:1:518555037
+
+[ulx_ulib] addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455: [ULIB] Unauthed player
+  1. query - [C]:-1
+   2. fn - addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455
+    3. unknown - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+
+
+
+32141ツ|3|STEAM_0:1:518555037
+
+[ulx_ulib] addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455: [ULIB] Unauthed player
+  1. query - [C]:-1
+   2. fn - addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455
+    3. unknown - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+
+
+
+32141ツ|3|STEAM_0:1:518555037
+
+[ulx_ulib] addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455: [ULIB] Unauthed player
+  1. query - [C]:-1
+   2. fn - addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455
+    3. unknown - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+
+
+
+32141ツ|3|STEAM_0:1:518555037
+
+[ulx_ulib] addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455: [ULIB] Unauthed player
+  1. query - [C]:-1
+   2. fn - addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455
+    3. unknown - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+
+
+
+32141ツ|3|STEAM_0:1:518555037
+
+[ulx_ulib] addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455: [ULIB] Unauthed player
+  1. query - [C]:-1
+   2. fn - addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455
+    3. unknown - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+
+
+
+32141ツ|3|STEAM_0:1:518555037
+
+[ulx_ulib] addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455: [ULIB] Unauthed player
+  1. query - [C]:-1
+   2. fn - addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455
+    3. unknown - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+
+
+
+32141ツ|3|STEAM_0:1:518555037
+
+[ulx_ulib] addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455: [ULIB] Unauthed player
+  1. query - [C]:-1
+   2. fn - addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455
+    3. unknown - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+
+
+
+32141ツ|3|STEAM_0:1:518555037
+
+[ulx_ulib] addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455: [ULIB] Unauthed player
+  1. query - [C]:-1
+   2. fn - addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455
+    3. unknown - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+
+
+
+32141ツ|3|STEAM_0:1:518555037
+
+[ulx_ulib] addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455: [ULIB] Unauthed player
+  1. query - [C]:-1
+   2. fn - addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455
+    3. unknown - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+
+
+
+32141ツ|3|STEAM_0:1:518555037
+
+[ulx_ulib] addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455: [ULIB] Unauthed player
+  1. query - [C]:-1
+   2. fn - addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455
+    3. unknown - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+
+
+
+32141ツ|3|STEAM_0:1:518555037
+
+[ulx_ulib] addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455: [ULIB] Unauthed player
+  1. query - [C]:-1
+   2. fn - addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455
+    3. unknown - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+
+
+
+32141ツ|3|STEAM_0:1:518555037
+
+[ulx_ulib] addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455: [ULIB] Unauthed player
+  1. query - [C]:-1
+   2. fn - addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455
+    3. unknown - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+
+
+
+32141ツ|3|STEAM_0:1:518555037
+
+[ulx_ulib] addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455: [ULIB] Unauthed player
+  1. query - [C]:-1
+   2. fn - addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455
+    3. unknown - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+
+
+
+32141ツ|3|STEAM_0:1:518555037
+
+[ulx_ulib] addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455: [ULIB] Unauthed player
+  1. query - [C]:-1
+   2. fn - addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455
+    3. unknown - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+
+
+
+32141ツ|3|STEAM_0:1:518555037
+
+[ulx_ulib] addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455: [ULIB] Unauthed player
+  1. query - [C]:-1
+   2. fn - addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455
+    3. unknown - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+
+
+
+32141ツ|3|STEAM_0:1:518555037
+
+[ulx_ulib] addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455: [ULIB] Unauthed player
+  1. query - [C]:-1
+   2. fn - addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455
+    3. unknown - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+
+
+
+32141ツ|3|STEAM_0:1:518555037
+
+[ulx_ulib] addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455: [ULIB] Unauthed player
+  1. query - [C]:-1
+   2. fn - addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455
+    3. unknown - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+
+
+
+32141ツ|3|STEAM_0:1:518555037
+
+[ulx_ulib] addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455: [ULIB] Unauthed player
+  1. query - [C]:-1
+   2. fn - addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455
+    3. unknown - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+
+
+
+32141ツ|3|STEAM_0:1:518555037
+
+[ulx_ulib] addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455: [ULIB] Unauthed player
+  1. query - [C]:-1
+   2. fn - addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455
+    3. unknown - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+
+
+
+32141ツ|3|STEAM_0:1:518555037
+
+[ulx_ulib] addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455: [ULIB] Unauthed player
+  1. query - [C]:-1
+   2. fn - addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455
+    3. unknown - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+
+
+
+32141ツ|3|STEAM_0:1:518555037
+
+[ulx_ulib] addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455: [ULIB] Unauthed player
+  1. query - [C]:-1
+   2. fn - addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455
+    3. unknown - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+
+
+
+32141ツ|3|STEAM_0:1:518555037
+
+[ulx_ulib] addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455: [ULIB] Unauthed player
+  1. query - [C]:-1
+   2. fn - addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455
+    3. unknown - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+
+
+
+32141ツ|3|STEAM_0:1:518555037
+
+[ulx_ulib] addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455: [ULIB] Unauthed player
+  1. query - [C]:-1
+   2. fn - addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455
+    3. unknown - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+
+
+
+32141ツ|3|STEAM_0:1:518555037
+
+[ulx_ulib] addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455: [ULIB] Unauthed player
+  1. query - [C]:-1
+   2. fn - addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455
+    3. unknown - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+
+
+
+32141ツ|3|STEAM_0:1:518555037
+
+[ulx_ulib] addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455: [ULIB] Unauthed player
+  1. query - [C]:-1
+   2. fn - addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455
+    3. unknown - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+
+
+
+32141ツ|3|STEAM_0:1:518555037
+
+[ulx_ulib] addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455: [ULIB] Unauthed player
+  1. query - [C]:-1
+   2. fn - addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455
+    3. unknown - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+
+
+
+32141ツ|3|STEAM_0:1:518555037
+
+[ulx_ulib] addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455: [ULIB] Unauthed player
+  1. query - [C]:-1
+   2. fn - addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455
+    3. unknown - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+
+
+
+32141ツ|3|STEAM_0:1:518555037
+
+[ulx_ulib] addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455: [ULIB] Unauthed player
+  1. query - [C]:-1
+   2. fn - addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455
+    3. unknown - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+
+
+
+32141ツ|3|STEAM_0:1:518555037
+
+[ulx_ulib] addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455: [ULIB] Unauthed player
+  1. query - [C]:-1
+   2. fn - addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455
+    3. unknown - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+
+
+
+32141ツ|3|STEAM_0:1:518555037
+
+[ulx_ulib] addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455: [ULIB] Unauthed player
+  1. query - [C]:-1
+   2. fn - addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455
+    3. unknown - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+
+
+
+32141ツ|3|STEAM_0:1:518555037
+
+[ulx_ulib] addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455: [ULIB] Unauthed player
+  1. query - [C]:-1
+   2. fn - addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455
+    3. unknown - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+
+
+
+32141ツ|3|STEAM_0:1:518555037
+
+[ulx_ulib] addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455: [ULIB] Unauthed player
+  1. query - [C]:-1
+   2. fn - addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455
+    3. unknown - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+
+
+
+32141ツ|3|STEAM_0:1:518555037
+
+[ulx_ulib] addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455: [ULIB] Unauthed player
+  1. query - [C]:-1
+   2. fn - addons/ulx_ulib/lua/ulx/modules/sh/util.lua:455
+    3. unknown - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+
+
+
+Woowz11|2|STEAM_0:0:158204257
+
+[the_ultimate_admin_gun_fixed] addons/the_ultimate_admin_gun_fixed/lua/weapons/weapon_admingun/shared.lua:55: bad argument #1 to 'PrecacheSound' (string expected, got nil)
+  1. PrecacheSound - [C]:-1
+   2. unknown - addons/the_ultimate_admin_gun_fixed/lua/weapons/weapon_admingun/shared.lua:55
+
+
+
+Woowz11|2|STEAM_0:0:158204257
+
+[the_ultimate_admin_gun_fixed] addons/the_ultimate_admin_gun_fixed/lua/weapons/weapon_admingun/shared.lua:55: bad argument #1 to 'PrecacheSound' (string expected, got nil)
+  1. PrecacheSound - [C]:-1
+   2. unknown - addons/the_ultimate_admin_gun_fixed/lua/weapons/weapon_admingun/shared.lua:55
+
+
+
+Woowz11|2|STEAM_0:0:158204257
+
+[the_ultimate_admin_gun_fixed] lua/includes/util.lua:147: bad argument #1 to 'PrecacheSound' (string expected, got nil)
+  1. PrecacheSound - [C]:-1
+   2. Sound - lua/includes/util.lua:147
+    3. unknown - addons/the_ultimate_admin_gun_fixed/lua/weapons/weapon_admingun/shared.lua:74
+
+
+
+Woowz11|2|STEAM_0:0:158204257
+
+[the_ultimate_admin_gun_fixed] lua/includes/util.lua:147: bad argument #1 to 'PrecacheSound' (string expected, got nil)
+  1. PrecacheSound - [C]:-1
+   2. Sound - lua/includes/util.lua:147
+    3. unknown - addons/the_ultimate_admin_gun_fixed/lua/weapons/weapon_admingun/shared.lua:74
+
+
+
+Woowz11|2|STEAM_0:0:158204257
+
+[the_ultimate_admin_gun_fixed] lua/includes/util.lua:147: bad argument #1 to 'PrecacheSound' (string expected, got nil)
+  1. PrecacheSound - [C]:-1
+   2. Sound - lua/includes/util.lua:147
+    3. unknown - addons/the_ultimate_admin_gun_fixed/lua/weapons/weapon_admingun/shared.lua:74
+
+
+
+Woowz11|2|STEAM_0:0:158204257
+
+[the_ultimate_admin_gun_fixed] lua/includes/util.lua:147: bad argument #1 to 'PrecacheSound' (string expected, got nil)
+  1. PrecacheSound - [C]:-1
+   2. Sound - lua/includes/util.lua:147
+    3. unknown - addons/the_ultimate_admin_gun_fixed/lua/weapons/weapon_admingun/shared.lua:74
+
+
+
+Woowz11|2|STEAM_0:0:158204257
+
+[the_ultimate_admin_gun_fixed] lua/includes/util.lua:147: bad argument #1 to 'PrecacheSound' (string expected, got nil)
+  1. PrecacheSound - [C]:-1
+   2. Sound - lua/includes/util.lua:147
+    3. unknown - addons/the_ultimate_admin_gun_fixed/lua/weapons/weapon_admingun/shared.lua:74
+
+
+
+Woowz11|2|STEAM_0:0:158204257
+
+[the_ultimate_admin_gun_fixed] lua/includes/util.lua:147: bad argument #1 to 'PrecacheSound' (string expected, got nil)
+  1. PrecacheSound - [C]:-1
+   2. Sound - lua/includes/util.lua:147
+    3. unknown - addons/the_ultimate_admin_gun_fixed/lua/weapons/weapon_admingun/shared.lua:74
+
+
+
+Woowz11|2|STEAM_0:0:158204257
+
+[the_ultimate_admin_gun_fixed] lua/includes/util.lua:147: bad argument #1 to 'PrecacheSound' (string expected, got nil)
+  1. PrecacheSound - [C]:-1
+   2. Sound - lua/includes/util.lua:147
+    3. unknown - addons/the_ultimate_admin_gun_fixed/lua/weapons/weapon_admingun/shared.lua:74
+
+
+
+Woowz11|2|STEAM_0:0:158204257
+
+[the_ultimate_admin_gun_fixed] lua/includes/util.lua:147: bad argument #1 to 'PrecacheSound' (string expected, got nil)
+  1. PrecacheSound - [C]:-1
+   2. Sound - lua/includes/util.lua:147
+    3. unknown - addons/the_ultimate_admin_gun_fixed/lua/weapons/weapon_admingun/shared.lua:74
+
+
+
+Woowz11|2|STEAM_0:0:158204257
+
+[the_ultimate_admin_gun_fixed] lua/includes/util.lua:147: bad argument #1 to 'PrecacheSound' (string expected, got nil)
+  1. PrecacheSound - [C]:-1
+   2. Sound - lua/includes/util.lua:147
+    3. unknown - addons/the_ultimate_admin_gun_fixed/lua/weapons/weapon_admingun/shared.lua:74
+
+
+
+Woowz11|2|STEAM_0:0:158204257
+
+[the_ultimate_admin_gun_fixed] lua/includes/util.lua:147: bad argument #1 to 'PrecacheSound' (string expected, got nil)
+  1. PrecacheSound - [C]:-1
+   2. Sound - lua/includes/util.lua:147
+    3. unknown - addons/the_ultimate_admin_gun_fixed/lua/weapons/weapon_admingun/shared.lua:74
+
+
+
+Woowz11|2|STEAM_0:0:158204257
+
+[the_ultimate_admin_gun_fixed] lua/includes/util.lua:147: bad argument #1 to 'PrecacheSound' (string expected, got nil)
+  1. PrecacheSound - [C]:-1
+   2. Sound - lua/includes/util.lua:147
+    3. unknown - addons/the_ultimate_admin_gun_fixed/lua/weapons/weapon_admingun/shared.lua:74
+
+
+
+Woowz11|2|STEAM_0:0:158204257
+
+[the_ultimate_admin_gun_fixed] lua/includes/util.lua:147: bad argument #1 to 'PrecacheSound' (string expected, got nil)
+  1. PrecacheSound - [C]:-1
+   2. Sound - lua/includes/util.lua:147
+    3. unknown - addons/the_ultimate_admin_gun_fixed/lua/weapons/weapon_admingun/shared.lua:74
+
+
+
+Woowz11|2|STEAM_0:0:158204257
+
+[the_ultimate_admin_gun_fixed] lua/includes/util.lua:147: bad argument #1 to 'PrecacheSound' (string expected, got nil)
+  1. PrecacheSound - [C]:-1
+   2. Sound - lua/includes/util.lua:147
+    3. unknown - addons/the_ultimate_admin_gun_fixed/lua/weapons/weapon_admingun/shared.lua:74
+
+
+
+Woowz11|2|STEAM_0:0:158204257
+
+[the_ultimate_admin_gun_fixed] lua/includes/util.lua:147: bad argument #1 to 'PrecacheSound' (string expected, got nil)
+  1. PrecacheSound - [C]:-1
+   2. Sound - lua/includes/util.lua:147
+    3. unknown - addons/the_ultimate_admin_gun_fixed/lua/weapons/weapon_admingun/shared.lua:74
+
+
+
+Woowz11|2|STEAM_0:0:158204257
+
+[the_ultimate_admin_gun_fixed] lua/includes/util.lua:147: bad argument #1 to 'PrecacheSound' (string expected, got nil)
+  1. PrecacheSound - [C]:-1
+   2. Sound - lua/includes/util.lua:147
+    3. unknown - addons/the_ultimate_admin_gun_fixed/lua/weapons/weapon_admingun/shared.lua:74
+
+
+
+Woowz11|2|STEAM_0:0:158204257
+
+[the_ultimate_admin_gun_fixed] lua/includes/util.lua:147: bad argument #1 to 'PrecacheSound' (string expected, got nil)
+  1. PrecacheSound - [C]:-1
+   2. Sound - lua/includes/util.lua:147
+    3. unknown - addons/the_ultimate_admin_gun_fixed/lua/weapons/weapon_admingun/shared.lua:74
+
+
+
+Woowz11|2|STEAM_0:0:158204257
+
+[the_ultimate_admin_gun_fixed] lua/includes/util.lua:147: bad argument #1 to 'PrecacheSound' (string expected, got nil)
+  1. PrecacheSound - [C]:-1
+   2. Sound - lua/includes/util.lua:147
+    3. unknown - addons/the_ultimate_admin_gun_fixed/lua/weapons/weapon_admingun/shared.lua:74
+
+
+
+Woowz11|2|STEAM_0:0:158204257
+
+[the_ultimate_admin_gun_fixed] lua/includes/util.lua:147: bad argument #1 to 'PrecacheSound' (string expected, got nil)
+  1. PrecacheSound - [C]:-1
+   2. Sound - lua/includes/util.lua:147
+    3. unknown - addons/the_ultimate_admin_gun_fixed/lua/weapons/weapon_admingun/shared.lua:74
+
+
+
+Woowz11|2|STEAM_0:0:158204257
+
+[the_ultimate_admin_gun_fixed] lua/includes/util.lua:147: bad argument #1 to 'PrecacheSound' (string expected, got nil)
+  1. PrecacheSound - [C]:-1
+   2. Sound - lua/includes/util.lua:147
+    3. unknown - addons/the_ultimate_admin_gun_fixed/lua/weapons/weapon_admingun/shared.lua:74
+
+
+
+Woowz11|2|STEAM_0:0:158204257
+
+[the_ultimate_admin_gun_fixed] lua/includes/util.lua:147: bad argument #1 to 'PrecacheSound' (string expected, got nil)
+  1. PrecacheSound - [C]:-1
+   2. Sound - lua/includes/util.lua:147
+    3. unknown - addons/the_ultimate_admin_gun_fixed/lua/weapons/weapon_admingun/shared.lua:74
+
+
+
+Woowz11|2|STEAM_0:0:158204257
+
+[the_ultimate_admin_gun_fixed] lua/includes/util.lua:147: bad argument #1 to 'PrecacheSound' (string expected, got nil)
+  1. PrecacheSound - [C]:-1
+   2. Sound - lua/includes/util.lua:147
+    3. unknown - addons/the_ultimate_admin_gun_fixed/lua/weapons/weapon_admingun/shared.lua:74
+
+
+
+Woowz11|2|STEAM_0:0:158204257
+
+[the_ultimate_admin_gun_fixed] lua/includes/util.lua:147: bad argument #1 to 'PrecacheSound' (string expected, got nil)
+  1. PrecacheSound - [C]:-1
+   2. Sound - lua/includes/util.lua:147
+    3. unknown - addons/the_ultimate_admin_gun_fixed/lua/weapons/weapon_admingun/shared.lua:74
+
+
+
+Woowz11|2|STEAM_0:0:158204257
+
+[the_ultimate_admin_gun_fixed] lua/includes/util.lua:147: bad argument #1 to 'PrecacheSound' (string expected, got nil)
+  1. PrecacheSound - [C]:-1
+   2. Sound - lua/includes/util.lua:147
+    3. unknown - addons/the_ultimate_admin_gun_fixed/lua/weapons/weapon_admingun/shared.lua:74
+
+
+
+Woowz11|2|STEAM_0:0:158204257
+
+[the_ultimate_admin_gun_fixed] lua/includes/util.lua:147: bad argument #1 to 'PrecacheSound' (string expected, got nil)
+  1. PrecacheSound - [C]:-1
+   2. Sound - lua/includes/util.lua:147
+    3. unknown - addons/the_ultimate_admin_gun_fixed/lua/weapons/weapon_admingun/shared.lua:74
+
+
+
+Woowz11|2|STEAM_0:0:158204257
+
+[the_ultimate_admin_gun_fixed] lua/includes/util.lua:147: bad argument #1 to 'PrecacheSound' (string expected, got nil)
+  1. PrecacheSound - [C]:-1
+   2. Sound - lua/includes/util.lua:147
+    3. unknown - addons/the_ultimate_admin_gun_fixed/lua/weapons/weapon_admingun/shared.lua:74
+
+
+
+Woowz11|2|STEAM_0:0:158204257
+
+[the_ultimate_admin_gun_fixed] lua/includes/util.lua:147: bad argument #1 to 'PrecacheSound' (string expected, got nil)
+  1. PrecacheSound - [C]:-1
+   2. Sound - lua/includes/util.lua:147
+    3. unknown - addons/the_ultimate_admin_gun_fixed/lua/weapons/weapon_admingun/shared.lua:74
+
+
+
+Woowz11|2|STEAM_0:0:158204257
+
+[the_ultimate_admin_gun_fixed] lua/includes/util.lua:147: bad argument #1 to 'PrecacheSound' (string expected, got nil)
+  1. PrecacheSound - [C]:-1
+   2. Sound - lua/includes/util.lua:147
+    3. unknown - addons/the_ultimate_admin_gun_fixed/lua/weapons/weapon_admingun/shared.lua:74
+
+
+
+Woowz11|2|STEAM_0:0:158204257
+
+[the_ultimate_admin_gun_fixed] lua/includes/util.lua:147: bad argument #1 to 'PrecacheSound' (string expected, got nil)
+  1. PrecacheSound - [C]:-1
+   2. Sound - lua/includes/util.lua:147
+    3. unknown - addons/the_ultimate_admin_gun_fixed/lua/weapons/weapon_admingun/shared.lua:74
+
+
+
+Woowz11|3|STEAM_0:0:158204257
+
+[ERROR] gamemodes/woowzserver/gamemode/spawnmenu/creationmenu/content/contenticon.lua:523: unexpected symbol near ')'
+  1. unknown - gamemodes/woowzserver/gamemode/spawnmenu/creationmenu/content/content.lua:1
+   2. include - [C]:-1
+    3. unknown - gamemodes/woowzserver/gamemode/spawnmenu/creationmenu/manifest.lua:1
+     4. include - [C]:-1
+      5. unknown - gamemodes/woowzserver/gamemode/spawnmenu/creationmenu.lua:2
+       6. include - [C]:-1
+        7. unknown - gamemodes/woowzserver/gamemode/spawnmenu/spawnmenu.lua:5
+         8. include - [C]:-1
+          9. unknown - gamemodes/woowzserver/gamemode/cl_spawnmenu.lua:1
+           10. include - [C]:-1
+            11. unknown - gamemodes/woowzserver/gamemode/cl_init.lua:10
+
+
+

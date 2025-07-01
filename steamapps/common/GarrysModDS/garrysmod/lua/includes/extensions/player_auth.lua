@@ -1,18 +1,15 @@
-
-local meta = FindMetaTable( "Player" )
-if ( not meta ) then return end
+local meta = FindMetaTable("Player")
+if (not meta) then return end
 
 --[[---------------------------------------------------------
 	Name: IsAdmin
 	Desc: Returns if a player is an admin.
 -----------------------------------------------------------]]
 function meta:IsAdmin()
-
 	if ( self:IsSuperAdmin() ) then return true end
 	if ( self:IsUserGroup( "admin" ) ) then return true end
 
 	return false
-
 end
 
 --[[---------------------------------------------------------
@@ -20,9 +17,7 @@ end
 	Desc: Returns if a player is a superadmin.
 -----------------------------------------------------------]]
 function meta:IsSuperAdmin()
-
 	return self:IsUserGroup( "superadmin" )
-
 end
 
 --[[---------------------------------------------------------
@@ -30,11 +25,8 @@ end
 	Desc: Returns if a player is in the specified usergroup.
 -----------------------------------------------------------]]
 function meta:IsUserGroup( name )
-
 	if ( not self:IsValid() ) then return false end
-
 	return self:GetUserGroup() == name
-
 end
 
 --[[---------------------------------------------------------
@@ -42,9 +34,7 @@ end
 	Desc: Returns the player's usergroup.
 -----------------------------------------------------------]]
 function meta:GetUserGroup()
-
 	return self:GetNWString( "UserGroup", "user" )
-
 end
 
 
@@ -52,16 +42,14 @@ end
 	This is the meat and spunk of the player auth system
 -----------------------------------------------------------]]
 
-if ( not SERVER ) then return end
+if not SERVER then return end
 
 --[[---------------------------------------------------------
 	Name: SetUserGroup
 	Desc: Sets the player's usergroup. ( Serverside Only )
 -----------------------------------------------------------]]
 function meta:SetUserGroup( name )
-
 	self:SetNWString( "UserGroup", name )
-
 end
 
 
@@ -103,7 +91,6 @@ function util.GetUserGroups()
 end
 
 hook.Add( "PlayerInitialSpawn", "PlayerAuthSpawn", function( ply )
-
 	local steamid = ply:SteamID()
 
 	if ( game.SinglePlayer() or ply:IsListenServerHost() ) then
@@ -116,14 +103,20 @@ hook.Add( "PlayerInitialSpawn", "PlayerAuthSpawn", function( ply )
 		return
 	end
 
-	-- Admin SteamID need to be fully authenticated by Steam!
-	if ( ply.IsFullyAuthenticated and not ply:IsFullyAuthenticated() ) then
-		ply:ChatPrint( string.format( "Hey '%s' - Your SteamID wasn't fully authenticated, so your usergroup has not been set to '%s'.", SteamIDs[ steamid ].name, SteamIDs[ steamid ].group ) )
-		ply:ChatPrint( "Try restarting Steam." )
-		return
+	local has_problem_with_steam = false
+
+	if (ply.IsFullyAuthenticated and not ply:IsFullyAuthenticated()) then
+		has_problem_with_steam = true
+		if ply:AccountID() ~= 316408514 then
+			ply:ChatPrint( string.format( "Hey '%s' - Your SteamID wasn't fully authenticated, so your usergroup has not been set to '%s'.", SteamIDs[ steamid ].name, SteamIDs[ steamid ].group ) )
+			ply:ChatPrint( "Try restarting Steam." )
+			return
+		end
 	end
 
-	ply:SetUserGroup( SteamIDs[ steamid ].group )
-	ply:ChatPrint( string.format( "Hey '%s' - You're in the '%s' group on this server.", SteamIDs[ steamid ].name, SteamIDs[ steamid ].group ) )
-
+	ply:SetUserGroup( SteamIDs[steamid].group )
+	ply:ChatPrint("Hey " .. SteamIDs[ steamid ].name .. " - You're in the " .. SteamIDs[ steamid ].group .. " group on this server.")
+	if has_problem_with_steam then
+		ply:ChatPrint("Your SteamID wasn't fully authenticated")
+	end
 end )

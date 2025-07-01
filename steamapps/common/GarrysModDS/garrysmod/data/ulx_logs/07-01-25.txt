@@ -226,3 +226,283 @@
 [20:39:29] New map: gm_construct
 [20:39:38] Client "Woowz11" connected.
 [20:39:44] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 6 seconds).
+[20:52:00] Woowz11: !menu
+[21:03:17] Woowz11: !menu
+
+
+
+[21:09:01] New map: gm_construct
+[21:09:16] Client "Woowz11" connected.
+[21:09:23] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 7 seconds).
+[21:12:37] Woowz11: !menu
+[21:12:43] Woowz11: !menu
+[21:14:21] Woowz11: !menu
+[21:16:05] Client "32141ツ" connected.
+[21:17:21] Woowz11<STEAM_0:0:158204257> spawned model models/props_c17/oildrum001_explosive.mdl
+[21:17:27] Client "32141ツ" spawned in server <STEAM_0:1:518555037> (took 82 seconds).
+[21:17:43] 32141ツ suicided!
+[21:19:54] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:55] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:55] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:55] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:55] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:55] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:55] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:55] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:55] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:55] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:55] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:55] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:55] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:56] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:56] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:56] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:56] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:56] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:56] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:56] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:56] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:56] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:56] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:56] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:56] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:57] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:57] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:57] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:57] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:57] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:57] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:57] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:57] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:57] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:57] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:57] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:57] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:57] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:58] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:58] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:58] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:58] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:58] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:58] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:58] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:58] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:58] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:58] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:58] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:58] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:58] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:58] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:59] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:59] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:59] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:59] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:59] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:59] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:59] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:59] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:59] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:59] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:59] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:19:59] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:20:00] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:20:00] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:20:00] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:20:00] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:20:01] 32141ツ<STEAM_0:1:518555037> spawned sent sent_ball
+[21:20:21] 32141ツ suicided!
+[21:20:21] 32141ツ killed Woowz11 using gmod_dynamite
+
+
+
+[21:23:01] New map: gm_construct
+[21:23:04] Client "Woowz11" connected.
+[21:23:11] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 7 seconds).
+[21:23:31] Woowz11: !menu
+[21:23:45] Client "32141ツ" connected.
+
+
+
+[21:24:04] New map: gm_construct
+[21:24:05] Client "Woowz11" connected.
+[21:24:11] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 6 seconds).
+[21:27:57] Client "32141ツ" connected.
+[21:28:07] Client "32141ツ" spawned in server <STEAM_0:1:518555037> (took 10 seconds).
+[21:28:21] 32141ツ killed Woowz11 using gmod_dynamite
+[21:28:28] Woowz11: пиши ulx menu
+[21:28:33] Woowz11: или !menu
+[21:28:42] Woowz11: ye
+[21:28:44] Woowz11: нуууууууууууу
+[21:28:47] Woowz11: НУУУУУУУУУУУУУ
+[21:28:49] 32141ツ: ну щас
+[21:28:52] 32141ツ: ныкса
+[21:28:54] 32141ツ: !menu
+[21:28:55] Woowz11: быстрееееее
+[21:28:59] 32141ツ: ау)))))))
+[21:28:59] Woowz11: что в консоли
+[21:29:04] 32141ツ: гичего
+[21:29:10] Woowz11: скрин скинь что вообще сделалнось
+[21:29:24] Woowz11: быстрее будет если демку включишь
+[21:29:28] Woowz11: покажи на демку
+[21:29:32] 32141ツ: ulx menu
+[21:29:37] Woowz11: всё не надо
+[21:29:40] Woowz11: вижу что работает
+[21:29:49] 32141ツ killed Woowz11 using gmod_dynamite
+[21:29:49] 32141ツ suicided!
+[21:29:50] Dropped "32141ツ" from server<STEAM_0:1:518555037>
+[21:40:50] Woowz11<STEAM_0:0:158204257> spawned model models/props_c17/furniturestove001a.mdl
+[21:40:55] Dropped "Woowz11" from server<STEAM_0:0:158204257>
+
+
+
+[22:14:23] New map: gm_construct
+[22:14:38] Client "Woowz11" connected.
+[22:14:47] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 9 seconds).
+[22:16:45] Woowz11 suicided!
+[22:17:02] Dropped "Woowz11" from server<STEAM_0:0:158204257>
+[22:17:02] Client "Woowz11" connected.
+[22:17:08] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 6 seconds).
+[22:25:27] Woowz11 suicided!
+
+
+
+[22:27:09] New map: gm_construct
+[22:27:09] Client "Woowz11" connected.
+[22:27:15] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 6 seconds).
+[22:29:05] Woowz11: weapon_physcannon
+[22:30:07] Woowz11<STEAM_0:0:158204257> spawned sent sent_ball
+[22:30:14] Woowz11: !menu
+
+
+
+[22:38:23] New map: gm_construct
+
+
+
+[22:40:12] New map: gm_construct
+[22:40:13] Client "Woowz11" connected.
+[22:40:20] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 7 seconds).
+[22:40:55] Woowz11 suicided!
+[22:42:02] Woowz11<STEAM_0:0:158204257> spawned NPC npc_citizen
+[22:42:10] Woowz11<STEAM_0:0:158204257> spawned NPC npc_poisonzombie
+[22:42:16] Woowz11<STEAM_0:0:158204257> spawned NPC npc_poisonzombie
+[22:42:16] Woowz11<STEAM_0:0:158204257> spawned NPC npc_poisonzombie
+[22:42:16] Woowz11<STEAM_0:0:158204257> spawned NPC npc_poisonzombie
+[22:42:17] Woowz11<STEAM_0:0:158204257> spawned NPC npc_poisonzombie
+[22:42:21] Woowz11<STEAM_0:0:158204257> spawned NPC npc_fastzombie
+[22:42:21] Woowz11<STEAM_0:0:158204257> spawned NPC npc_fastzombie
+[22:42:22] Woowz11<STEAM_0:0:158204257> spawned NPC npc_fastzombie
+[22:42:22] Woowz11<STEAM_0:0:158204257> spawned NPC npc_fastzombie
+[22:42:22] Woowz11<STEAM_0:0:158204257> spawned NPC npc_fastzombie
+[22:42:22] Woowz11<STEAM_0:0:158204257> spawned NPC npc_fastzombie
+[22:42:22] Woowz11<STEAM_0:0:158204257> spawned NPC npc_fastzombie
+[22:42:26] Woowz11<STEAM_0:0:158204257> spawned NPC npc_antlionguard
+[22:42:30] Woowz11<STEAM_0:0:158204257> spawned NPC npc_antlionguard
+[22:42:31] Woowz11<STEAM_0:0:158204257> spawned NPC npc_antlionguard
+[22:42:31] Woowz11<STEAM_0:0:158204257> spawned NPC npc_antlionguard
+[22:42:31] Woowz11<STEAM_0:0:158204257> spawned NPC npc_antlionguard
+[22:42:31] Woowz11<STEAM_0:0:158204257> spawned NPC npc_antlionguard
+[22:42:32] Woowz11<STEAM_0:0:158204257> spawned NPC npc_antlionguard
+[22:42:32] Woowz11<STEAM_0:0:158204257> spawned NPC npc_antlionguard
+[22:42:32] Woowz11<STEAM_0:0:158204257> spawned NPC npc_antlionguard
+[22:42:32] Woowz11<STEAM_0:0:158204257> spawned NPC npc_antlionguard
+[22:42:33] Woowz11<STEAM_0:0:158204257> spawned NPC npc_antlionguard
+[22:42:42] Woowz11<STEAM_0:0:158204257> spawned NPC npc_helicopter
+[22:42:51] Woowz11<STEAM_0:0:158204257> spawned NPC npc_cscanner
+[22:42:58] Woowz11<STEAM_0:0:158204257> spawned NPC npc_rollermine
+[22:45:38] Woowz11 suicided!
+[22:45:44] Woowz11<STEAM_0:0:158204257> spawned model models/props_c17/oildrum001_explosive.mdl
+[22:53:08] Woowz11<STEAM_0:0:158204257> spawned sent item_ammo_pistol_large
+[22:53:08] Woowz11<STEAM_0:0:158204257> spawned sent item_ammo_pistol_large
+[22:53:08] Woowz11<STEAM_0:0:158204257> spawned sent item_ammo_pistol_large
+[22:53:08] Woowz11<STEAM_0:0:158204257> spawned sent item_ammo_pistol_large
+[22:57:41] Woowz11 suicided!
+[22:58:32] Woowz11 suicided!
+[23:07:18] Woowz11 suicided!
+[23:09:07] Woowz11 suicided!
+[23:14:59] Woowz11<STEAM_0:0:158204257> spawned sent item_ammo_pistol_large
+
+
+
+[23:17:38] New map: gm_construct
+[23:17:38] Client "Woowz11" connected.
+[23:17:45] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 7 seconds).
+[23:21:18] Dropped "Woowz11" from server<STEAM_0:0:158204257>
+[23:21:19] Client "Woowz11" connected.
+[23:21:25] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 6 seconds).
+
+
+
+[23:22:15] New map: gm_construct
+[23:22:15] Client "Woowz11" connected.
+[23:22:22] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 7 seconds).
+[23:24:36] Woowz11<STEAM_0:0:158204257> spawned sent combine_mine
+[23:24:37] Woowz11 was killed by combine_mine
+[23:24:38] Dropped "Woowz11" from server<STEAM_0:0:158204257>
+[23:24:39] Client "Woowz11" connected.
+[23:24:45] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 6 seconds).
+[23:24:52] Woowz11<STEAM_0:0:158204257> spawned sent grenade_helicopter
+[23:24:54] Woowz11<STEAM_0:0:158204257> spawned sent grenade_helicopter
+[23:24:54] Woowz11<STEAM_0:0:158204257> spawned sent grenade_helicopter
+[23:24:54] Woowz11<STEAM_0:0:158204257> spawned sent grenade_helicopter
+[23:24:54] Woowz11<STEAM_0:0:158204257> spawned sent grenade_helicopter
+[23:24:54] Woowz11<STEAM_0:0:158204257> spawned sent grenade_helicopter
+[23:24:55] Woowz11<STEAM_0:0:158204257> spawned sent grenade_helicopter
+[23:24:55] Woowz11<STEAM_0:0:158204257> spawned sent grenade_helicopter
+[23:25:06] Woowz11<STEAM_0:0:158204257> spawned sent grenade_helicopter
+[23:26:36] Dropped "Woowz11" from server<STEAM_0:0:158204257>
+[23:26:36] Client "Woowz11" connected.
+[23:26:43] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 7 seconds).
+[23:28:04] Dropped "Woowz11" from server<STEAM_0:0:158204257>
+[23:28:04] Client "Woowz11" connected.
+[23:28:11] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 7 seconds).
+[23:31:38] Dropped "Woowz11" from server<STEAM_0:0:158204257>
+[23:31:38] Client "Woowz11" connected.
+[23:31:45] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 7 seconds).
+[23:34:17] Dropped "Woowz11" from server<STEAM_0:0:158204257>
+
+
+
+[23:36:38] New map: gm_construct
+[23:37:16] Client "Woowz11" connected.
+[23:37:44] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 28 seconds).
+[23:38:23] Woowz11<STEAM_0:0:158204257> spawned sent combine_mine
+
+
+
+[23:44:14] New map: gm_construct
+[23:44:18] Client "Woowz11" connected.
+[23:44:30] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 12 seconds).
+[23:44:51] Woowz11<STEAM_0:0:158204257> spawned sent grenade_helicopter
+[23:45:17] Dropped "Woowz11" from server<STEAM_0:0:158204257>
+
+
+
+[23:46:30] New map: gm_construct
+[23:46:43] Client "Woowz11" connected.
+[23:47:10] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 27 seconds).
+[23:47:42] Dropped "Woowz11" from server<STEAM_0:0:158204257>
+[23:47:43] Client "Woowz11" connected.
+[23:47:49] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 6 seconds).
+[23:48:18] Dropped "Woowz11" from server<STEAM_0:0:158204257>
+[23:48:18] Client "Woowz11" connected.
+[23:48:24] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 6 seconds).
+[23:49:21] Dropped "Woowz11" from server<STEAM_0:0:158204257>
+[23:49:21] Client "Woowz11" connected.
+[23:49:28] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 7 seconds).
+[23:51:33] Dropped "Woowz11" from server<STEAM_0:0:158204257>
+[23:51:33] Client "Woowz11" connected.
+[23:51:40] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 7 seconds).
+[23:52:04] Dropped "Woowz11" from server<STEAM_0:0:158204257>
+[23:52:05] Client "Woowz11" connected.
+[23:52:11] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 6 seconds).
+[23:54:21] Dropped "Woowz11" from server<STEAM_0:0:158204257>
+[23:54:21] Client "Woowz11" connected.
+[23:54:28] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 7 seconds).
+[23:55:56] Dropped "Woowz11" from server<STEAM_0:0:158204257>
+[23:55:56] Client "Woowz11" connected.
+[23:56:03] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 7 seconds).
+[23:56:44] Dropped "Woowz11" from server<STEAM_0:0:158204257>
+[23:56:44] Client "Woowz11" connected.
+[23:56:51] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 7 seconds).
+<Logging continued in "data/ulx_logs/07-02-25.txt">

@@ -18,7 +18,6 @@ AccessorFunc( PANEL, "m_bAdminOnly", "AdminOnly" )
 AccessorFunc( PANEL, "m_bIsNPCWeapon", "IsNPCWeapon" )
 
 function PANEL:OpenGenericSpawnmenuRightClickMenu()
-
 	local menu = DermaMenu()
 
 		if ( self:GetSpawnName() and self:GetSpawnName() != "" ) then
@@ -39,11 +38,9 @@ function PANEL:OpenGenericSpawnmenuRightClickMenu()
 			end ):SetIcon( "icon16/bin_closed.png" )
 		end
 	menu:Open()
-
 end
 
 function PANEL:Init()
-
 	self:SetPaintBackground( false )
 	self:SetSize( 128, 128 )
 	self:SetText( "" )
@@ -55,49 +52,42 @@ function PANEL:Init()
 	self.Image:SetVisible( false )
 
 	self.Border = 0
-
 end
 
 function PANEL:SetName( name )
-
 	self:SetTooltip( name )
 	self.m_NiceName = name
-
 end
 
 function PANEL:SetMaterial( name )
-
 	self.m_MaterialName = name
 
-	local mat = Material( name )
+	local mat = Material(name)
 
 	-- Look for the old style material
-	if ( !mat || mat:IsError() ) then
-
-		name = name:Replace( "entities/", "VGUI/entities/" )
-		name = name:Replace( ".png", "" )
-		mat = Material( name )
-
+	if (!mat || mat:IsError()) then
+		name = name:Replace("entities/", "VGUI/entities/")
+		name = name:Replace(".png", "")
+		mat = Material(name)
 	end
 
 	-- Couldn't find any material.. just return
-	if ( !mat || mat:IsError() ) then
+	if (!mat || mat:IsError()) then
+		self.Image:SetImage("woowz/sranspang")
 		return
+		--mat = erroricon -- ой хуйня короче полная оставлю так
 	end
 
-	self.Image:SetMaterial( mat )
-
+	self.Image:SetMaterial(mat)
 end
 
 function PANEL:DoRightClick()
-
 	local pCanvas = self:GetSelectionCanvas()
 	if ( IsValid( pCanvas ) && pCanvas:NumSelectedChildren() > 0 && self:IsSelected() ) then
 		return hook.Run( "SpawnlistOpenGenericMenu", pCanvas )
 	end
 
 	self:OpenMenu()
-
 end
 
 function PANEL:DoClick()
@@ -285,7 +275,7 @@ spawnmenu.AddContentType( "entity", function( container, obj )
 
 	icon.DoClick = function()
 		RunConsoleCommand( "gm_spawnsent", obj.spawnname )
-		surface.PlaySound( "ui/buttonclickrelease.wav" )
+		surface.PlaySound((obj.admin and not LocalPlayer():IsAdmin()) and "resource/warning.wav" or "ui/buttonclickrelease.wav")
 	end
 	icon.OpenMenuExtra = function( self, menu )
 		menu:AddOption( "#spawnmenu.menu.spawn_with_toolgun", function()
@@ -333,7 +323,7 @@ spawnmenu.AddContentType( "vehicle", function( container, obj )
 
 	icon.DoClick = function()
 		RunConsoleCommand( "gm_spawnvehicle", obj.spawnname )
-		surface.PlaySound( "ui/buttonclickrelease.wav" )
+		surface.PlaySound((obj.admin and not LocalPlayer():IsAdmin()) and "resource/warning.wav" or "ui/buttonclickrelease.wav")
 	end
 	icon.OpenMenuExtra = function( self, menu )
 		menu:AddOption( "#spawnmenu.menu.spawn_with_toolgun", function()
@@ -390,7 +380,7 @@ spawnmenu.AddContentType( "npc", function( container, obj )
 		if ( gmod_npcweapon:GetString() != "" ) then weapon = gmod_npcweapon:GetString() end
 
 		RunConsoleCommand( "gmod_spawnnpc", obj.spawnname, weapon )
-		surface.PlaySound( "ui/buttonclickrelease.wav" )
+		surface.PlaySound((obj.admin and not LocalPlayer():IsAdmin()) and "resource/warning.wav" or "ui/buttonclickrelease.wav")
 	end
 
 	icon.OpenMenuExtra = function( self, menu )
@@ -480,17 +470,13 @@ spawnmenu.AddContentType( "weapon", function( container, obj )
 	icon:SetTooltip( toolTip )
 
 	icon.DoClick = function()
-
 		RunConsoleCommand( "gm_giveswep", obj.spawnname )
-		surface.PlaySound( "ui/buttonclickrelease.wav" )
-
+		surface.PlaySound((obj.admin and not LocalPlayer():IsAdmin()) and "resource/warning.wav" or "ui/buttonclickrelease.wav")
 	end
 
 	icon.DoMiddleClick = function()
-
 		RunConsoleCommand( "gm_spawnswep", obj.spawnname )
-		surface.PlaySound( "ui/buttonclickrelease.wav" )
-
+		surface.PlaySound((obj.admin and not LocalPlayer():IsAdmin()) and "resource/warning.wav" or "ui/buttonclickrelease.wav")
 	end
 
 	icon.OpenMenuExtra = function( self, menu )

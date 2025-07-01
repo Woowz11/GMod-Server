@@ -90,7 +90,6 @@ gamemodes\woowzserver\entities\weapons\gmod_tool\stools\thruster.lua
 gamemodes\woowzserver\entities\weapons\gmod_tool\stools\weld.lua
 gamemodes\woowzserver\entities\weapons\gmod_tool\stools\wheel.lua
 gamemodes\woowzserver\entities\weapons\gmod_tool\stools\winch.lua
-gamemodes\woowzserver\entities\weapons\manhack_welder.lua
 gamemodes\woowzserver\entities\entities\base_gmodentity.lua
 gamemodes\woowzserver\entities\entities\gmod_balloon.lua
 gamemodes\woowzserver\entities\entities\gmod_button.lua

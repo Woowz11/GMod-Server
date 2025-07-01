@@ -120,7 +120,7 @@ cvars.AddChangeCallback("ptumbler_water_down_thresh", function(_, old, new)
 end)
 
 local function SetRagVel(ply, vel)
-    local rag = ragmod:GetRagmodRagdoll(ply)
+    --[[local rag = ragmod:GetRagmodRagdoll(ply)
     if !IsValid(rag) then return end
 
     for i = 0, rag:GetPhysicsObjectCount() - 1 do
@@ -128,7 +128,7 @@ local function SetRagVel(ply, vel)
 
         phys:SetVelocityInstantaneous(vel)
         phys:SetVelocity(vel)
-    end
+    end]]
 end
 
 local function RagdollPlayerPhysCollide(ply, vel)
@@ -141,7 +141,7 @@ local function RagdollPlayerPhysCollide(ply, vel)
 
     timer.Simple(0, function()
         info[ply]["DelVel"] = vel
-        ragmod:TryToRagdoll(ply)
+        --ragmod:TryToRagdoll(ply)
         SetRagVel(ply, vel)
     end)
 end
@@ -233,7 +233,7 @@ local function PhysicsCollide(ply, tab)
         local velocity = ent_old_vel:Length()
         local momentum_threshold = 150
 
-        if ragmod:IsRagmodRagdoll(hit_ent) then momentum_threshold = 50 end
+        --if ragmod:IsRagmodRagdoll(hit_ent) then momentum_threshold = 50 end
 
         if not_ground_ent and momentum >= momentum_threshold and velocity >= 100 then
             --print("\n PROP HIT PLAYER", momentum, "\n ENT", ent_old_vel, "\n PLAYER", ply_old_vel, "\n DIFF", velocity_diff, "\n")--, momentum_ply)
@@ -427,17 +427,17 @@ local function CheckPlayer(info, ply, vel, delvel, time)
 
     if on_ground and ((hit_wall and ((ALLOW_TRIPPING and (has_tripped or hit_player) and change_momentum_hori >= ground_threshold) or TestZDirection(true, false, change_momentum_vert))) or hori_vel >= maxspeed) then
         info["GoingToBeRagdoll"] = true
-        ragmod:TryToRagdoll(ply)
+        --ragmod:TryToRagdoll(ply)
         SetRagVel(ply, delvel)
         
     elseif !on_ground and hit_wall and !in_water and (change_momentum_hori >= air_threshold or TestZDirection(false, false, change_momentum_vert)) then
         info["GoingToBeRagdoll"] = true
-        ragmod:TryToRagdoll(ply)
+        --ragmod:TryToRagdoll(ply)
         SetRagVel(ply, delvel)
 
     elseif WATER_ENABLED and !on_ground and in_water and (change_momentum_hori >= water_threshold or TestZDirection(false, true, change_momentum_vert)) then
         info["GoingToBeRagdoll"] = true
-        ragmod:TryToRagdoll(ply)
+        --ragmod:TryToRagdoll(ply)
         SetRagVel(ply, delvel)
     end
 end
@@ -485,12 +485,12 @@ local action_blacklist = {
     ["unpossess"] = true
 }
 local function PreventGettingUp(ply, action)
-    if !action_blacklist[action] or !info[ply]["IsRagdoll"] then return end
+    --[[if !action_blacklist[action] or !info[ply]["IsRagdoll"] then return end
     local rag = ragmod:GetRagmodRagdoll(ply)
 
     local vel = rag:GetPhysicsObject():GetVelocity():Length()
 
-    if vel > getup_threshold then return false end
+    if vel > getup_threshold then return false end]]
 end
 
 local function GetVelocity(ply)
@@ -526,11 +526,6 @@ local function InitialSpawn(ply)
             GetConVar("rm_drop_weapons"):SetInt(0)
 
             convars.AutoConfigured:SetInt(1)
-        elseif RAGMOD_V3 then
-            GetConVar("rm_rag_onfall"):SetInt(0)
-            GetConVar("rm_rag_onspeed"):SetInt(0)
-
-            convars.AutoConfiguredRagmodV3:SetInt(1)
         end
 
         CONFIGURED_RAGMOD = true
@@ -592,7 +587,7 @@ local function FinalExit(ply)
 
     info["GoingToBeRagdoll"] = true
     info["DelVel"] = vel
-    ragmod:TryToRagdoll(ply)
+    --ragmod:TryToRagdoll(ply)
     SetRagVel(ply, vel)
 
     table.Empty(info["VehicleInfo"])

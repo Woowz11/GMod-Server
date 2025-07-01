@@ -177,7 +177,7 @@ function arc9_dwr_detour(args)
     timer.Simple(engine.TickInterval()*2, function() attacker.dwr_shotThisTick = false end)
 end
 
-// rpg, other entities that might use env_explosion
+-- rpg, other entities that might use env_explosion
 hook.Add("OnEntityCreated", "dwr_OnEntityCreated_explosiondetect", function(ent) 
     timer.Simple(0, function() 
         if IsValid(ent) and ent:GetClass() == "env_explosion" then
@@ -196,7 +196,7 @@ hook.Add("OnEntityCreated", "dwr_OnEntityCreated_explosiondetect", function(ent)
     end)
 end)
 
-// smg and regular grenade
+-- smg and regular grenade
 hook.Add("EntityRemoved", "dwr_EntityRemoved_explosiondetect", function(ent)
     if IsValid(ent) and (ent:GetClass() == "grenade_ar2" or ent:GetClass() == "npc_grenade_frag" or ent:GetClass() == "env_explosion") then
         local data = {}
@@ -213,7 +213,7 @@ hook.Add("EntityRemoved", "dwr_EntityRemoved_explosiondetect", function(ent)
     end
 end)
 
-// whatever lua mod that creates an explosion
+-- whatever lua mod that creates an explosion
 local function effect_dwr_detour(args)
     if args[1] != "Explosion" then return end
 
@@ -424,7 +424,7 @@ hook.Add("EntityFireBullets", "dwr_EntityFireBullets", function(attacker, data)
             end
         end
 
-        // https://github.com/HaodongMo/tacrp/blob/e69df9e7d81b33065f1a2087cc8da14550ada365/lua/weapons/tacrp_base/sh_shoot.lua#L262
+        -- https:--github.com/HaodongMo/tacrp/blob/e69df9e7d81b33065f1a2087cc8da14550ada365/lua/weapons/tacrp_base/sh_shoot.lua#L262
         if string.StartWith(weaponClass, "tacrp_") and not entity:IsNPC() then
             local hitscan = !TacRP.ConVars["physbullet"]:GetBool()
             local dist = 100000
