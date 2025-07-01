@@ -13,3 +13,39 @@
 [14:39:04] Woowz11<STEAM_0:0:158204257> spawned sent item_ammo_ar2_large
 [14:39:04] Woowz11<STEAM_0:0:158204257> spawned sent item_ammo_ar2_large
 [14:39:20] Dropped "Woowz11" from server<STEAM_0:0:158204257>
+
+
+
+[15:26:07] New map: gm_construct
+
+
+
+[15:27:18] New map: gm_construct
+
+
+
+[15:27:43] New map: gm_construct
+
+
+
+[15:30:31] New map: gm_construct
+
+
+
+[15:30:41] New map: gm_construct
+
+
+
+[15:32:14] New map: gm_construct
+
+
+
+[15:43:58] New map: gm_construct
+
+
+
+[15:47:08] New map: gm_construct
+
+
+
+[15:48:04] New map: gm_construct

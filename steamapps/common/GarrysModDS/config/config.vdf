@@ -8,45 +8,43 @@
 			{
 				"ipv6check_http_state"		"bad"
 				"ipv6check_udp_state"		"bad"
-				"RecentWebSocket443Failures"		"1751316652,1751316701,1751316749,1751316803,1751316857,1751316906,1751316971,1751317037,1751317103,1751317359"
+				"RecentWebSocket443Failures"		""
 				"RecentWebSocketNon443Failures"		""
 				"RecentUDPFailures"		""
 				"RecentTCPFailures"		""
 				"CMWebSocket"
 				{
-					"cmp1-sto2.steamserver.net:27018"
+					"cmp1-sto1.steamserver.net:443"
 					{
-						"LastPingTimestamp"		"1751369706"
-						"LastPingValue"		"98"
+						"LastPingTimestamp"		"1751374085"
+						"LastPingValue"		"80"
 						"LastLoadValue"		"42"
 					}
-					"cmp1-sto1.steamserver.net:27020"
+					"cmp2-sto2.steamserver.net:27019"
 					{
 						"LastPingTimestamp"		"0"
-						"LastPingValue"		"57"
-						"LastLoadValue"		"41"
+						"LastPingValue"		"85"
+						"LastLoadValue"		"43"
 					}
-					"cmp2-sto2.steamserver.net:27021"
+					"cmp2-fra2.steamserver.net:27019"
 					{
 						"LastPingTimestamp"		"0"
-						"LastPingValue"		"75"
-						"LastLoadValue"		"41"
+						"LastPingValue"		"76"
+						"LastLoadValue"		"42"
 					}
-					"cmp1-vie1.steamserver.net:443"
-					{
-						"LastPingTimestamp"		"0"
-					}
-					"cmp2-lhr1.steamserver.net:27018"
+					"cmp1-sto2.steamserver.net:443"
 					{
 						"LastPingTimestamp"		"0"
 					}
-					"cmp1-fra1.steamserver.net:27022"
+					"ext1-par1.steamserver.net:27022"
 					{
-						"LastPingTimestamp"		"1751369706"
-						"LastPingValue"		"94"
-						"LastLoadValue"		"40"
+						"LastPingTimestamp"		"0"
 					}
-					"cmp2-fra1.steamserver.net:27024"
+					"cmp1-fra2.steamserver.net:27018"
+					{
+						"LastPingTimestamp"		"0"
+					}
+					"cmp1-sto2.steamserver.net:27021"
 					{
 						"LastPingTimestamp"		"0"
 					}
@@ -54,89 +52,37 @@
 					{
 						"LastPingTimestamp"		"0"
 					}
-					"ext2-par1.steamserver.net:27023"
+					"cmp1-vie1.steamserver.net:443"
 					{
 						"LastPingTimestamp"		"0"
 					}
-					"ext1-par1.steamserver.net:27035"
+					"ext2-par1.steamserver.net:27025"
 					{
 						"LastPingTimestamp"		"0"
 					}
-					"cmp2-fra2.steamserver.net:27023"
-					{
-						"LastPingTimestamp"		"0"
-						"LastPingValue"		"76"
-						"LastLoadValue"		"41"
-					}
-					"cmp2-fra1.steamserver.net:27021"
+					"cmp1-fra1.steamserver.net:27019"
 					{
 						"LastPingTimestamp"		"0"
 					}
-					"cmp1-fra2.steamserver.net:27024"
+					"cmp1-fra2.steamserver.net:27020"
 					{
-						"LastPingTimestamp"		"0"
-					}
-					"cmp2-fra1.steamserver.net:27022"
-					{
-						"LastPingTimestamp"		"0"
-					}
-					"cmp2-sto2.steamserver.net:27018"
-					{
-						"LastPingTimestamp"		"0"
-					}
-					"cmp2-ams1.steamserver.net:27018"
-					{
-						"LastPingTimestamp"		"0"
-					}
-					"ext1-par1.steamserver.net:27038"
-					{
-						"LastPingTimestamp"		"0"
-					}
-					"ext2-par1.steamserver.net:27020"
-					{
-						"LastPingTimestamp"		"0"
-					}
-					"ext1-par1.steamserver.net:27028"
-					{
-						"LastPingTimestamp"		"0"
-					}
-					"cmp1-lhr1.steamserver.net:27020"
-					{
-						"LastPingTimestamp"		"0"
-					}
-					"cmp1-lhr1.steamserver.net:443"
-					{
-						"LastPingTimestamp"		"0"
-					}
-					"cmp2-fra2.steamserver.net:27018"
-					{
-						"LastPingTimestamp"		"0"
-					}
-					"cmp1-sto2.steamserver.net:27022"
-					{
-						"LastPingTimestamp"		"0"
-					}
-					"cmp2-sto1.steamserver.net:27020"
-					{
-						"LastPingTimestamp"		"0"
-					}
-					"cmp2-fra2.steamserver.net:443"
-					{
-						"LastPingTimestamp"		"0"
-						"LastPingValue"		"86"
-						"LastLoadValue"		"42"
-					}
-					"cmp2-fra2.steamserver.net:27024"
-					{
-						"LastPingTimestamp"		"0"
-						"LastPingValue"		"77"
-						"LastLoadValue"		"41"
+						"LastPingTimestamp"		"1751374085"
+						"LastPingValue"		"90"
+						"LastLoadValue"		"43"
 					}
 					"cmp1-sto1.steamserver.net:27022"
 					{
 						"LastPingTimestamp"		"0"
+						"LastPingValue"		"69"
+						"LastLoadValue"		"44"
 					}
-					"cmp1-fra2.steamserver.net:27022"
+					"cmp1-sto2.steamserver.net:27018"
+					{
+						"LastPingTimestamp"		"1751374085"
+						"LastPingValue"		"49"
+						"LastLoadValue"		"42"
+					}
+					"cmp1-fra2.steamserver.net:27021"
 					{
 						"LastPingTimestamp"		"0"
 					}
@@ -144,71 +90,33 @@
 					{
 						"LastPingTimestamp"		"0"
 					}
-					"cmp2-sto1.steamserver.net:443"
+					"cmp2-ams1.steamserver.net:27018"
 					{
 						"LastPingTimestamp"		"0"
 					}
-					"cmp2-sto2.steamserver.net:443"
+					"ext2-par1.steamserver.net:27028"
 					{
 						"LastPingTimestamp"		"0"
 					}
-					"cmp1-fra1.steamserver.net:27021"
+					"ext2-par1.steamserver.net:27024"
 					{
 						"LastPingTimestamp"		"0"
 					}
-					"cmp1-sto2.steamserver.net:443"
-					{
-						"LastPingTimestamp"		"0"
-					}
-					"cmp2-sto1.steamserver.net:27019"
-					{
-						"LastPingTimestamp"		"0"
-					}
-					"cmp2-vie1.steamserver.net:443"
-					{
-						"LastPingTimestamp"		"0"
-					}
-					"ext2-par1.steamserver.net:27034"
-					{
-						"LastPingTimestamp"		"0"
-					}
-					"ext2-par1.steamserver.net:443"
-					{
-						"LastPingTimestamp"		"0"
-					}
-					"ext1-par1.steamserver.net:27020"
-					{
-						"LastPingTimestamp"		"0"
-					}
-					"ext1-par1.steamserver.net:27033"
-					{
-						"LastPingTimestamp"		"0"
-					}
-					"ext1-par1.steamserver.net:27037"
-					{
-						"LastPingTimestamp"		"0"
-					}
-					"ext1-par1.steamserver.net:27029"
-					{
-						"LastPingTimestamp"		"0"
-					}
-					"cmp2-lhr1.steamserver.net:27019"
+					"ext2-par1.steamserver.net:27033"
 					{
 						"LastPingTimestamp"		"0"
 					}
 					"cmp2-fra2.steamserver.net:27020"
 					{
-						"LastPingTimestamp"		"1751369706"
+						"LastPingTimestamp"		"0"
 						"LastPingValue"		"94"
-						"LastLoadValue"		"42"
+						"LastLoadValue"		"43"
 					}
-					"cmp1-fra2.steamserver.net:27020"
+					"cmp2-fra2.steamserver.net:27023"
 					{
-						"LastPingTimestamp"		"1751369706"
-						"LastPingValue"		"90"
-						"LastLoadValue"		"42"
+						"LastPingTimestamp"		"0"
 					}
-					"cmp2-fra1.steamserver.net:27020"
+					"cmp1-fra1.steamserver.net:27020"
 					{
 						"LastPingTimestamp"		"0"
 					}
@@ -216,61 +124,23 @@
 					{
 						"LastPingTimestamp"		"0"
 					}
-					"cmp2-fra1.steamserver.net:27018"
+					"cmp1-sto1.steamserver.net:27020"
 					{
 						"LastPingTimestamp"		"0"
-					}
-					"cmp1-sto2.steamserver.net:27021"
-					{
-						"LastPingTimestamp"		"1751369706"
-						"LastPingValue"		"94"
-						"LastLoadValue"		"42"
-					}
-					"cmp1-fra1.steamserver.net:27019"
-					{
-						"LastPingTimestamp"		"0"
-					}
-					"cmp1-fra1.steamserver.net:443"
-					{
-						"LastPingTimestamp"		"1751369706"
-						"LastPingValue"		"86"
-						"LastLoadValue"		"40"
-					}
-					"cmp1-fra2.steamserver.net:27021"
-					{
-						"LastPingTimestamp"		"1751369706"
-						"LastPingValue"		"90"
+						"LastPingValue"		"73"
 						"LastLoadValue"		"41"
 					}
-					"cmp2-sto2.steamserver.net:27020"
+					"cmp2-sto1.steamserver.net:27021"
 					{
 						"LastPingTimestamp"		"0"
 					}
-					"cmp1-sto2.steamserver.net:27020"
+					"cmp2-sto1.steamserver.net:443"
 					{
-						"LastPingTimestamp"		"0"
+						"LastPingTimestamp"		"1751374080"
+						"LastPingValue"		"81"
+						"LastLoadValue"		"43"
 					}
-					"cmp2-sto2.steamserver.net:27022"
-					{
-						"LastPingTimestamp"		"0"
-					}
-					"cmp1-fra1.steamserver.net:27024"
-					{
-						"LastPingTimestamp"		"0"
-					}
-					"cmp1-sto1.steamserver.net:27018"
-					{
-						"LastPingTimestamp"		"0"
-					}
-					"cmp2-sto1.steamserver.net:27022"
-					{
-						"LastPingTimestamp"		"0"
-					}
-					"cmp2-fra2.steamserver.net:27019"
-					{
-						"LastPingTimestamp"		"0"
-					}
-					"cmp1-sto1.steamserver.net:27019"
+					"cmp2-sto2.steamserver.net:27018"
 					{
 						"LastPingTimestamp"		"0"
 					}
@@ -278,15 +148,153 @@
 					{
 						"LastPingTimestamp"		"0"
 					}
-					"cmp1-sto2.steamserver.net:27019"
+					"cmp2-sto2.steamserver.net:27022"
 					{
 						"LastPingTimestamp"		"0"
 					}
-					"cmp2-sto2.steamserver.net:27019"
+					"cmp1-sto1.steamserver.net:27019"
+					{
+						"LastPingTimestamp"		"0"
+					}
+					"cmp1-ams1.steamserver.net:27018"
+					{
+						"LastPingTimestamp"		"0"
+					}
+					"ext1-par1.steamserver.net:27031"
+					{
+						"LastPingTimestamp"		"0"
+					}
+					"ext2-par1.steamserver.net:27034"
+					{
+						"LastPingTimestamp"		"0"
+					}
+					"ext2-par1.steamserver.net:27032"
+					{
+						"LastPingTimestamp"		"0"
+					}
+					"ext2-par1.steamserver.net:27020"
+					{
+						"LastPingTimestamp"		"0"
+					}
+					"ext1-par1.steamserver.net:443"
+					{
+						"LastPingTimestamp"		"0"
+					}
+					"ext2-par1.steamserver.net:27019"
+					{
+						"LastPingTimestamp"		"0"
+					}
+					"cmp2-vie1.steamserver.net:27018"
+					{
+						"LastPingTimestamp"		"0"
+					}
+					"ext1-par1.steamserver.net:27036"
+					{
+						"LastPingTimestamp"		"0"
+					}
+					"cmp1-vie1.steamserver.net:27018"
+					{
+						"LastPingTimestamp"		"0"
+					}
+					"cmp1-lhr1.steamserver.net:27018"
+					{
+						"LastPingTimestamp"		"0"
+					}
+					"cmp2-fra1.steamserver.net:27020"
+					{
+						"LastPingTimestamp"		"1751374085"
+						"LastPingValue"		"78"
+						"LastLoadValue"		"42"
+					}
+					"cmp1-fra1.steamserver.net:27023"
+					{
+						"LastPingTimestamp"		"1751374085"
+						"LastPingValue"		"94"
+						"LastLoadValue"		"43"
+					}
+					"cmp1-fra2.steamserver.net:27023"
+					{
+						"LastPingTimestamp"		"1751374085"
+						"LastPingValue"		"86"
+						"LastLoadValue"		"43"
+					}
+					"cmp1-fra2.steamserver.net:27024"
+					{
+						"LastPingTimestamp"		"0"
+					}
+					"cmp2-sto2.steamserver.net:27020"
+					{
+						"LastPingTimestamp"		"1751374085"
+						"LastPingValue"		"85"
+						"LastLoadValue"		"41"
+					}
+					"cmp1-fra2.steamserver.net:27019"
+					{
+						"LastPingTimestamp"		"0"
+					}
+					"cmp2-fra1.steamserver.net:27022"
+					{
+						"LastPingTimestamp"		"0"
+					}
+					"cmp2-sto1.steamserver.net:27022"
+					{
+						"LastPingTimestamp"		"1751374085"
+						"LastPingValue"		"92"
+						"LastLoadValue"		"42"
+					}
+					"cmp1-fra1.steamserver.net:27021"
+					{
+						"LastPingTimestamp"		"0"
+					}
+					"cmp2-fra1.steamserver.net:27021"
+					{
+						"LastPingTimestamp"		"0"
+					}
+					"cmp2-fra1.steamserver.net:27024"
+					{
+						"LastPingTimestamp"		"0"
+					}
+					"cmp2-fra2.steamserver.net:27024"
 					{
 						"LastPingTimestamp"		"0"
 					}
 					"cmp2-sto1.steamserver.net:27018"
+					{
+						"LastPingTimestamp"		"0"
+					}
+					"cmp1-sto1.steamserver.net:27018"
+					{
+						"LastPingTimestamp"		"0"
+					}
+					"cmp2-sto1.steamserver.net:27020"
+					{
+						"LastPingTimestamp"		"0"
+					}
+					"cmp2-fra1.steamserver.net:27018"
+					{
+						"LastPingTimestamp"		"0"
+					}
+					"cmp1-sto2.steamserver.net:27019"
+					{
+						"LastPingTimestamp"		"0"
+					}
+					"cmp1-sto2.steamserver.net:27022"
+					{
+						"LastPingTimestamp"		"0"
+					}
+					"cmp2-sto2.steamserver.net:27021"
+					{
+						"LastPingTimestamp"		"0"
+					}
+					"cmp2-fra1.steamserver.net:443"
+					{
+						"LastPingTimestamp"		"0"
+					}
+					"cmp1-sto2.steamserver.net:27020"
+					{
+						"LastPingTimestamp"		"0"
+					}
+					"cmp2-sto2.steamserver.net:443"
 					{
 						"LastPingTimestamp"		"0"
 					}
@@ -298,7 +306,11 @@
 					{
 						"LastPingTimestamp"		"0"
 					}
-					"cmp1-ams1.steamserver.net:27018"
+					"ext2-par1.steamserver.net:27022"
+					{
+						"LastPingTimestamp"		"0"
+					}
+					"cmp2-vie1.steamserver.net:443"
 					{
 						"LastPingTimestamp"		"0"
 					}
@@ -310,23 +322,11 @@
 					{
 						"LastPingTimestamp"		"0"
 					}
-					"ext1-par1.steamserver.net:27023"
+					"ext2-par1.steamserver.net:27030"
 					{
 						"LastPingTimestamp"		"0"
 					}
-					"ext2-par1.steamserver.net:27024"
-					{
-						"LastPingTimestamp"		"0"
-					}
-					"ext1-par1.steamserver.net:27032"
-					{
-						"LastPingTimestamp"		"0"
-					}
-					"ext2-par1.steamserver.net:27025"
-					{
-						"LastPingTimestamp"		"0"
-					}
-					"ext1-par1.steamserver.net:27031"
+					"ext1-par1.steamserver.net:27034"
 					{
 						"LastPingTimestamp"		"0"
 					}
@@ -334,15 +334,11 @@
 					{
 						"LastPingTimestamp"		"0"
 					}
-					"ext2-par1.steamserver.net:27038"
+					"ext1-par1.steamserver.net:27021"
 					{
 						"LastPingTimestamp"		"0"
 					}
-					"ext2-par1.steamserver.net:27033"
-					{
-						"LastPingTimestamp"		"0"
-					}
-					"ext1-par1.steamserver.net:443"
+					"ext2-par1.steamserver.net:27031"
 					{
 						"LastPingTimestamp"		"0"
 					}
@@ -350,15 +346,23 @@
 					{
 						"LastPingTimestamp"		"0"
 					}
-					"ext2-par1.steamserver.net:27032"
+					"ext2-par1.steamserver.net:443"
 					{
 						"LastPingTimestamp"		"0"
 					}
-					"cmp1-vie1.steamserver.net:27018"
+					"ext1-par1.steamserver.net:27037"
+					{
+						"LastPingTimestamp"		"0"
+					}
+					"cmp1-lhr1.steamserver.net:443"
 					{
 						"LastPingTimestamp"		"0"
 					}
 					"cmp1-lhr1.steamserver.net:27019"
+					{
+						"LastPingTimestamp"		"0"
+					}
+					"cmp2-lhr1.steamserver.net:27020"
 					{
 						"LastPingTimestamp"		"0"
 					}
