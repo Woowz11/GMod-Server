@@ -187,3 +187,23 @@
 [2025-07-01 15:48:00] [AppID 4000] Loaded workshop items in "w:\programs\steam\steamapps\common\garrysmod\gmod-server\steamapps\common\garrysmodds\steam_cache" (1 installed, 1 needed)
 [2025-07-01 15:48:00] [AppID 4000] GetDetails request 0x1 - batch (0-1 of 1) => not in cache, requesting from Steam
 [2025-07-01 15:48:01] [AppID 4000] GetDetails request 0x2 - batch (0-1 of 1) => not in cache, requesting from Steam
+
+
+[2025-07-01 16:01:12] Client version: no bootstrapper found
+[2025-07-01 16:01:12] [AppID 4000] Loaded workshop items in "w:\programs\steam\steamapps\common\garrysmod\gmod-server\steamapps\common\garrysmodds\steam_cache" (1 installed, 1 needed)
+[2025-07-01 16:01:12] [AppID 4000] GetDetails request 0x1 - batch (0-1 of 1) => not in cache, requesting from Steam
+[2025-07-01 16:01:12] [AppID 4000] GetDetails request 0x2 - batch (0-1 of 1) => not in cache, requesting from Steam
+[2025-07-01 16:01:13] [AppID 4000] Updating workshop item details failed with No Connection
+
+
+[2025-07-01 16:13:00] Client version: no bootstrapper found
+[2025-07-01 16:13:00] [AppID 4000] Loaded workshop items in "w:\programs\steam\steamapps\common\garrysmod\gmod-server\steamapps\common\garrysmodds\steam_cache" (1 installed, 1 needed)
+[2025-07-01 16:13:00] [AppID 4000] GetDetails request 0x1 - batch (0-1 of 1) => not in cache, requesting from Steam
+[2025-07-01 16:13:00] [AppID 4000] GetDetails request 0x2 - batch (0-1 of 1) => not in cache, requesting from Steam
+[2025-07-01 16:13:01] [AppID 4000] Download item 3511283606 requested by app
+[2025-07-01 16:13:01] [AppID 4000] Starting Workshop download job (requested item 3511283606 )
+[2025-07-01 16:13:01] [AppID 4000] Detected workshop change (latest from server) : changed cached item 3511283606, new manifest 8565227635406961064
+[2025-07-01 16:13:01] [AppID 4000] Workshop update job started while app is running, commit : yes
+[2025-07-01 16:13:20] [AppID 4000] Download item 3511283606 result : OK
+[2025-07-01 16:13:20] [AppID 4000] Finished Workshop download job : No Error
+[2025-07-01 16:13:20] [AppID 4000] Updating workshop item details failed with Access Denied

@@ -14,7 +14,7 @@
 				"alibaba.cdn.steampipe.steamcontent.com"
 				{
 					"token"		""
-					"Expires"		"1751380414"
+					"Expires"		"1751386379"
 				}
 				"edgenext.cdn.steampipe.steamcontent.com"
 				{
@@ -24,7 +24,7 @@
 				"steampipe.akamaized.net"
 				{
 					"token"		""
-					"Expires"		"1751380426"
+					"Expires"		"1751386389"
 				}
 			}
 		}

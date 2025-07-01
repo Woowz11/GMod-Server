@@ -49,3 +49,24 @@
 
 
 [15:48:04] New map: gm_construct
+
+
+
+[16:01:16] New map: gm_construct
+[16:04:09] Client "Woowz11" connected.
+[16:04:22] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 13 seconds).
+[16:07:21] Woowz11: !menu
+[16:07:42] Woowz11 сменил карту на gm_flatgrass с модом woowzserver
+[16:07:42] Server is shutting down/changing levels.
+
+
+
+[16:07:44] New map: gm_flatgrass
+[16:07:52] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 8 seconds).
+
+
+
+[16:13:23] New map: gm_construct
+[16:14:22] Client "Woowz11" connected.
+[16:14:38] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 16 seconds).
+[16:14:55] Dropped "Woowz11" from server<STEAM_0:0:158204257>

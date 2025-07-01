@@ -1,4 +1,9 @@
 "CVars"
 {
 	"gmod_physiterations"		"4"
+	"downloader_gui_enabled"		"0"
+	"downloader_dump_workshop_cache"		"0"
+	"downloader_legacy_scan_danger"		"0"
+	"downloader_dump_legacy_cache"		"0"
+	"downloader_disable_telemetry"		"0"
 }
