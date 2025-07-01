@@ -1013,3 +1013,31 @@
 [2025-07-01 17:40:55] Load failed: W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\config\libraryfolders.vdf.
 [2025-07-01 17:40:55] Steam library folders configuration will be reset.
 [2025-07-01 17:40:55] No install folder configuration files found.
+
+
+[2025-07-01 17:54:40] Client version: no bootstrapper found
+[2025-07-01 17:54:40] Load failed: W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\steamapps\libraryfolders.vdf.
+[2025-07-01 17:54:40] Load failed: W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\config\libraryfolders.vdf.
+[2025-07-01 17:54:40] Steam library folders configuration will be reset.
+[2025-07-01 17:54:40] No install folder configuration files found.
+
+
+[2025-07-01 17:54:45] Client version: no bootstrapper found
+[2025-07-01 17:54:45] Load failed: W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\steamapps\libraryfolders.vdf.
+[2025-07-01 17:54:45] Load failed: W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\config\libraryfolders.vdf.
+[2025-07-01 17:54:45] Steam library folders configuration will be reset.
+[2025-07-01 17:54:45] No install folder configuration files found.
+
+
+[2025-07-01 17:55:41] Client version: no bootstrapper found
+[2025-07-01 17:55:41] Load failed: W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\steamapps\libraryfolders.vdf.
+[2025-07-01 17:55:41] Load failed: W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\config\libraryfolders.vdf.
+[2025-07-01 17:55:41] Steam library folders configuration will be reset.
+[2025-07-01 17:55:41] No install folder configuration files found.
+
+
+[2025-07-01 17:55:46] Client version: no bootstrapper found
+[2025-07-01 17:55:46] Load failed: W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\steamapps\libraryfolders.vdf.
+[2025-07-01 17:55:46] Load failed: W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\config\libraryfolders.vdf.
+[2025-07-01 17:55:46] Steam library folders configuration will be reset.
+[2025-07-01 17:55:46] No install folder configuration files found.

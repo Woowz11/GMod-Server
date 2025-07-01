@@ -145,3 +145,12 @@
 [17:40:55] New map: gm_construct
 [17:41:20] Client "Woowz11" connected.
 [17:41:29] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 9 seconds).
+[17:49:02] Dropped "Woowz11" from server<STEAM_0:0:158204257>
+
+
+
+[17:54:45] New map: gm_construct
+
+
+
+[17:55:46] New map: gm_construct
