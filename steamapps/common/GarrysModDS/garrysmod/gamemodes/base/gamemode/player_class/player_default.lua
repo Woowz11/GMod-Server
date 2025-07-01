@@ -1,4 +1,3 @@
-
 AddCSLuaFile()
 
 include( "taunt_camera.lua" )

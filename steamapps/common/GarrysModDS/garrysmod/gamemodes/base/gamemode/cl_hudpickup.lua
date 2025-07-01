@@ -1,4 +1,3 @@
-
 GM.PickupHistory = {}
 GM.PickupHistoryLast = 0
 GM.PickupHistoryTop = ScrH() / 2

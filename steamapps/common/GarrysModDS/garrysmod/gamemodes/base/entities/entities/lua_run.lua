@@ -1,4 +1,3 @@
-
 -- A spawnflag constant for addons
 SF_LUA_RUN_ON_SPAWN = 1
 

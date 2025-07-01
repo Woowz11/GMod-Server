@@ -1,4 +1,3 @@
-
 function GM:HandlePlayerJumping( ply, velocity, plyTable )
 
 	if ( !plyTable ) then plyTable = ply:GetTable() end

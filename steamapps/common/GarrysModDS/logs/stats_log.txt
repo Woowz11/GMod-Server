@@ -60,3 +60,15 @@
 [2025-07-01 18:08:29] [AppID 4000] CAPIJobStoreUserStats::BInit() - no stats found, aborting
 [2025-07-01 18:18:13] [AppID 4000] CAPIJobStoreUserStats::BInit() - no stats found, aborting
 [2025-07-01 18:18:58] [AppID 4000] CAPIJobStoreUserStats::BInit() - no stats found, aborting
+
+
+[2025-07-01 20:12:42] Client version: no bootstrapper found
+[2025-07-01 20:12:42] [AppID 4000] CAPIJobStoreUserStats::BInit() - no stats found, aborting
+
+
+[2025-07-01 20:25:22] Client version: no bootstrapper found
+[2025-07-01 20:25:22] [AppID 4000] CAPIJobStoreUserStats::BInit() - no stats found, aborting
+[2025-07-01 20:26:14] [AppID 4000] CAPIJobStoreUserStats::BInit() - no stats found, aborting
+[2025-07-01 20:26:51] [AppID 4000] CAPIJobStoreUserStats::BInit() - no stats found, aborting
+[2025-07-01 20:35:05] [AppID 4000] CAPIJobStoreUserStats::BInit() - no stats found, aborting
+[2025-07-01 20:35:50] [AppID 4000] CAPIJobStoreUserStats::BInit() - no stats found, aborting

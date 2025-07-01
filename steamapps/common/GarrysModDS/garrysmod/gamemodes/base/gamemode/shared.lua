@@ -1,4 +1,3 @@
-
 --[[---------------------------------------------------------
 
   This file should contain variables and functions that are
@@ -17,10 +16,8 @@ include( "player_shd.lua" )
 include( "animations.lua" )
 include( "player_class/player_default.lua" )
 
-GM.Name			= "Base Gamemode"
-GM.Author		= "Garry Newman"
-GM.Email		= "garrynewman@gmail.com"
-GM.Website		= "www.garry.tv"
+GM.Name			= "WoowzServer Base"
+GM.Author		= "Woowz11"
 GM.TeamBased	= false
 
 --[[---------------------------------------------------------

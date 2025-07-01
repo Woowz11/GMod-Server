@@ -1,4 +1,3 @@
-
 EFFECT.Mat = Material( "pp/dof" )
 
 function EFFECT:Init( data )

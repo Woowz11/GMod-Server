@@ -1,4 +1,3 @@
-
 --[[---------------------------------------------------------
 	Name: gamemode:PlayerTraceAttack( )
 	Desc: A bullet has been fired and hit this player

@@ -642,3 +642,27 @@ Woowz11|2|STEAM_0:0:158204257
 
 
 
+Woowz11|3|STEAM_0:0:158204257
+
+[ulx_ulib] gamemodes/woowzserver/gamemode/spawnmenu/creationmenu/content/contenttypes/weapons.lua:8: attempt to call global 'printTable' (a nil value)
+  1. BuildWeaponCategories - gamemodes/woowzserver/gamemode/spawnmenu/creationmenu/content/contenttypes/weapons.lua:8
+   2. fn - gamemodes/woowzserver/gamemode/spawnmenu/creationmenu/content/contenttypes/weapons.lua:79
+    3. Call - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+     4. CallPopulateHook - gamemodes/woowzserver/gamemode/spawnmenu/creationmenu/content/content.lua:56
+      5. Function - gamemodes/woowzserver/gamemode/spawnmenu/creationmenu/content/contenttypes/weapons.lua:158
+       6. unknown - gamemodes/woowzserver/gamemode/spawnmenu/creationmenu.lua:48
+
+
+
+Woowz11|4|STEAM_0:0:158204257
+
+[ulx_ulib] gamemodes/woowzserver/gamemode/spawnmenu/creationmenu/content/contenttypes/weapons.lua:10: attempt to call global 'printTable' (a nil value)
+  1. BuildWeaponCategories - gamemodes/woowzserver/gamemode/spawnmenu/creationmenu/content/contenttypes/weapons.lua:10
+   2. fn - gamemodes/woowzserver/gamemode/spawnmenu/creationmenu/content/contenttypes/weapons.lua:82
+    3. Call - addons/ulx_ulib/lua/ulib/shared/hook.lua:109
+     4. CallPopulateHook - gamemodes/woowzserver/gamemode/spawnmenu/creationmenu/content/content.lua:56
+      5. Function - gamemodes/woowzserver/gamemode/spawnmenu/creationmenu/content/contenttypes/weapons.lua:161
+       6. unknown - gamemodes/woowzserver/gamemode/spawnmenu/creationmenu.lua:48
+
+
+

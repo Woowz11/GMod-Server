@@ -1,6 +1,6 @@
 "woowzserver"
 {
-	"base"		"woowzserver_base"
+	"base"		"base"
 	"title"		"WoowzServer"
 	"category"	"other"
 	"maps"		"^gm_|^gmod_|^phys_"
@@ -23,7 +23,7 @@
 			"text"		"enable_weapons"
 			"help"		"If enabled, each player will receive default Half-Life 2 weapons on each spawn"
 			"type"		"CheckBox"
-			"default"	"1"
+			"default"	"0"
 			"replicate"	"0"
 			"singleplayer" "1"
 		}
@@ -248,9 +248,8 @@
 			"text"		"realistic_falldamage"
 			"help"		"Enable realistic fall damage"
 			"type"		"CheckBox"
-			"default"	"0"
+			"default"	"1"
 			"singleplayer"	"1"
-			"dontcreate"	"1"
 		}
 
 		27

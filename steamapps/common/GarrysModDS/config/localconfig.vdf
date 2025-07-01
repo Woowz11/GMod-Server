@@ -9,22 +9,22 @@
 				"fastly.cdn.steampipe.steamcontent.com"
 				{
 					"token"		""
-					"Expires"		"1751326927"
+					"Expires"		"1751399696"
 				}
 				"alibaba.cdn.steampipe.steamcontent.com"
 				{
 					"token"		""
-					"Expires"		"1751387023"
+					"Expires"		"1751399635"
 				}
 				"edgenext.cdn.steampipe.steamcontent.com"
 				{
 					"token"		""
-					"Expires"		"1751387557"
+					"Expires"		"1751399634"
 				}
 				"steampipe.akamaized.net"
 				{
 					"token"		""
-					"Expires"		"1751387036"
+					"Expires"		"1751399696"
 				}
 			}
 		}

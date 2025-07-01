@@ -1,17 +1,28 @@
 local function BuildWeaponCategories()
-	local weapons = list.Get( "Weapon" )
+	local weapons = list.Get("Weapon")
 	local Categorised = {}
 
+	local category_other = "#spawnmenu.category.other"
+
 	-- Build into categories
-	for _, weapon in pairs( weapons ) do
+	for _, weapon in pairs(weapons) do
 
-		if ( !weapon.Spawnable ) then continue end
+		local category_id = weapon["Category"]
+		local id = weapon["ClassName"]
+		
+		if (category_id == "Half-Life 2") then
+			if (id ~= "weapon_physcannon") then continue else
+				weapon["Category"] = category_other
+			end
+		end
 
-		local Category = language.GetPhrase( weapon.Category or "#spawnmenu.category.other" )
-		if ( !isstring( Category ) ) then Category = tostring( Category ) end
+		if (!weapon.Spawnable) then continue end
 
-		Categorised[ Category ] = Categorised[ Category ] or {}
-		table.insert( Categorised[ Category ], weapon )
+		local Category = language.GetPhrase(weapon.Category or category_other)
+		if (!isstring(Category)) then Category = tostring(Category) end
+
+		Categorised[Category] = Categorised[Category] or {}
+		table.insert(Categorised[Category], weapon)
 
 	end
 
@@ -19,12 +30,12 @@ local function BuildWeaponCategories()
 end
 
 local function AddWeaponToCategory( propPanel, ent )
-	return spawnmenu.CreateContentIcon( ent.ScriptedEntityType or "weapon", propPanel, {
+	return spawnmenu.CreateContentIcon(ent.ScriptedEntityType or "weapon", propPanel, {
 		nicename	= ent.PrintName or ent.ClassName,
 		spawnname	= ent.ClassName,
-		material	= ent.IconOverride or ( "entities/" .. ent.ClassName .. ".png" ),
+		material	= ent.IconOverride or ("entities/" .. ent.ClassName .. ".png"),
 		admin		= ent.AdminOnly
-	} )
+	})
 end
 
 local function AddCategory( tree, cat )

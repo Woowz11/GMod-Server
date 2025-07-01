@@ -65,7 +65,7 @@ end
 --
 -- List the NPC as spawnable
 --
-list.Set( "NPC", "npc_tf2_ghost", {
+--[[list.Set( "NPC", "npc_tf2_ghost", {
 	Name = "Example NPC",
 	Class = "npc_tf2_ghost"
-} )
+} )]]

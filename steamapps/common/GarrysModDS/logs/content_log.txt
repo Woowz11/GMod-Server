@@ -1041,3 +1041,98 @@
 [2025-07-01 17:55:46] Load failed: W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\config\libraryfolders.vdf.
 [2025-07-01 17:55:46] Steam library folders configuration will be reset.
 [2025-07-01 17:55:46] No install folder configuration files found.
+
+
+[2025-07-01 19:53:54] Client version: no bootstrapper found
+[2025-07-01 19:53:54] Load failed: W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\steamapps\libraryfolders.vdf.
+[2025-07-01 19:53:54] Load failed: W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\config\libraryfolders.vdf.
+[2025-07-01 19:53:54] Steam library folders configuration will be reset.
+[2025-07-01 19:53:54] No install folder configuration files found.
+[2025-07-01 19:53:56] AppID 4000 update changed : Running Update,
+[2025-07-01 19:53:56] AppID 4000 update changed : Running Update,Reconfiguring,
+[2025-07-01 19:53:57] Got 4 download sources and 0 caching proxies via ContentServerDirectoryService::BYieldingGetServersForSteamPipe (CellID 7 / Launcher 9)
+[2025-07-01 19:53:57] Moving to source priority class '2'
+[2025-07-01 19:53:57] Created download interface of type 'CDN' (2) to host edgenext.cdn.steampipe.steamcontent.com (edgenext.cdn.steampipe.steamcontent.com)
+[2025-07-01 19:53:57] Created download interface of type 'CDN' (2) to host alibaba.cdn.steampipe.steamcontent.com (alibaba.cdn.steampipe.steamcontent.com)
+[2025-07-01 19:53:57] HTTP (CDN,29) - edgenext.cdn.steampipe.steamcontent.com (0.0.0.0:0 / 0.0.0.0:0, host: edgenext.cdn.steampipe.steamcontent.com): AuthenticateDepotID (4000) - Success!
+[2025-07-01 19:53:58] HTTP/2 available
+[2025-07-01 19:53:58] Created ipv4-only http client
+[2025-07-01 19:53:58] HTTP (CDN,29) - edgenext.cdn.steampipe.steamcontent.com (156.225.108.42:80 / 156.225.108.42:80, host: edgenext.cdn.steampipe.steamcontent.com): edgenext.cdn.steampipe.steamcontent.com/depot/4000/manifest/3296544108640415735/5/3819152294004264135 - received 200 (OK) HTTP response
+[2025-07-01 19:53:58] AppID 4000 update changed : Running Update,
+[2025-07-01 19:53:58] AppID 4000 update changed : Running Update,Validating,
+[2025-07-01 19:53:58] Validating active workshop item 3511283606 ...
+[2025-07-01 19:53:58] AppID 4000 update changed : Running Update,
+[2025-07-01 19:53:58] AppID 4000 update changed : Running Update,Preallocating,
+[2025-07-01 19:53:58] AppID 4000 preallocated 1 files (144 MB) 
+[2025-07-01 19:53:58] AppID 4000 update changed : Running Update,
+[2025-07-01 19:53:58] AppID 4000 update started : download 0/49174128, store 0/0, reuse 0/0, delta 0/0, stage 0/151068329 
+[2025-07-01 19:53:58] AppID 4000 update changed : Running Update,Downloading,Staging,
+[2025-07-01 19:53:58] Downloading 95 chunks from depot 4000
+[2025-07-01 19:53:59] HTTP (CDN,33) - alibaba.cdn.steampipe.steamcontent.com (0.0.0.0:0 / 0.0.0.0:0, host: alibaba.cdn.steampipe.steamcontent.com): AuthenticateDepotID (4000) - Success!
+[2025-07-01 19:54:09] IPv6 Connectivity state has changed, downgrading to ipv4-only
+[2025-07-01 19:54:59] HTTP (CDN,33) - alibaba.cdn.steampipe.steamcontent.com (0.0.0.0:80 / 0.0.0.0:80, host: alibaba.cdn.steampipe.steamcontent.com): Received 0 (Invalid) HTTP response for depot 4000
+[2025-07-01 19:54:59] HTTP (CDN,33) - alibaba.cdn.steampipe.steamcontent.com (0.0.0.0:80 / 0.0.0.0:80, host: alibaba.cdn.steampipe.steamcontent.com): Closing connection
+[2025-07-01 19:54:59] stats: (CDN, 33) alibaba.cdn.steampipe.steamcontent.com: 0 Bytes, 0 sec (0.00 Mbps). 0 Hits / 0 Misses (0 %, 0 % bytes)
+[2025-07-01 19:54:59] Moving to source priority class '1'
+[2025-07-01 19:54:59] Created download interface of type 'CDN' (2) to host steampipe.akamaized.net (steampipe.akamaized.net)
+[2025-07-01 19:54:59] Created download interface of type 'CDN' (2) to host fastly.cdn.steampipe.steamcontent.com (fastly.cdn.steampipe.steamcontent.com)
+[2025-07-01 19:54:59] HTTP (CDN,31) - fastly.cdn.steampipe.steamcontent.com (0.0.0.0:0 / 0.0.0.0:0, host: fastly.cdn.steampipe.steamcontent.com): AuthenticateDepotID (4000) - Success!
+[2025-07-01 19:54:59] HTTP (CDN,11) - steampipe.akamaized.net (0.0.0.0:0 / 0.0.0.0:0, host: steampipe.akamaized.net): AuthenticateDepotID (4000) - Success!
+[2025-07-01 19:55:00] HTTPS (CDN,11) - steampipe.akamaized.net (184.51.88.20:443 / 184.51.88.20:443, host: steampipe.akamaized.net): Negotiated HTTP/2
+[2025-07-01 19:55:19] AppID 4000 update changed : Running Update,
+[2025-07-01 19:55:19] AppID 4000 update changed : Running Update,Committing,
+[2025-07-01 19:55:19] AppID 4000 starting commit from "w:\programs\steam\steamapps\common\garrysmod\gmod-server\steamapps\common\garrysmodds\steam_cache/downloads/4000" to "w:\programs\steam\steamapps\common\garrysmod\gmod-server\steamapps\common\garrysmodds\steam_cache/content/4000" : 1 updated, 0 moved, 0 deleted files
+[2025-07-01 19:55:19] AppID 4000 update changed : Running Update,
+[2025-07-01 19:55:19] AppID 4000 update changed : None
+[2025-07-01 19:55:20] HTTPS (CDN,31) - fastly.cdn.steampipe.steamcontent.com (151.101.11.82:443 / 151.101.11.82:443, host: fastly.cdn.steampipe.steamcontent.com): Closing connection
+[2025-07-01 19:55:20] HTTP/2 (CDN,11) - steampipe.akamaized.net (184.51.88.20:443 / 184.51.88.20:443, host: steampipe.akamaized.net): Closing connection
+[2025-07-01 19:55:20] HTTP (CDN,29) - edgenext.cdn.steampipe.steamcontent.com (82.27.188.243:80 / 82.27.188.243:80, host: edgenext.cdn.steampipe.steamcontent.com): Closing connection
+
+
+[2025-07-01 19:55:23] Client version: no bootstrapper found
+[2025-07-01 19:55:23] Load failed: W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\steamapps\libraryfolders.vdf.
+[2025-07-01 19:55:23] Load failed: W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\config\libraryfolders.vdf.
+[2025-07-01 19:55:23] Steam library folders configuration will be reset.
+[2025-07-01 19:55:23] No install folder configuration files found.
+
+
+[2025-07-01 20:10:48] Client version: no bootstrapper found
+[2025-07-01 20:10:48] Load failed: W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\steamapps\libraryfolders.vdf.
+[2025-07-01 20:10:48] Load failed: W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\config\libraryfolders.vdf.
+[2025-07-01 20:10:48] Steam library folders configuration will be reset.
+[2025-07-01 20:10:48] No install folder configuration files found.
+
+
+[2025-07-01 20:10:54] Client version: no bootstrapper found
+[2025-07-01 20:10:54] Load failed: W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\steamapps\libraryfolders.vdf.
+[2025-07-01 20:10:54] Load failed: W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\config\libraryfolders.vdf.
+[2025-07-01 20:10:54] Steam library folders configuration will be reset.
+[2025-07-01 20:10:54] No install folder configuration files found.
+
+
+[2025-07-01 20:15:49] Client version: no bootstrapper found
+[2025-07-01 20:15:49] Load failed: W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\steamapps\libraryfolders.vdf.
+[2025-07-01 20:15:49] Load failed: W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\config\libraryfolders.vdf.
+[2025-07-01 20:15:49] Steam library folders configuration will be reset.
+[2025-07-01 20:15:49] No install folder configuration files found.
+
+
+[2025-07-01 20:15:56] Client version: no bootstrapper found
+[2025-07-01 20:15:56] Load failed: W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\steamapps\libraryfolders.vdf.
+[2025-07-01 20:15:56] Load failed: W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\config\libraryfolders.vdf.
+[2025-07-01 20:15:56] Steam library folders configuration will be reset.
+[2025-07-01 20:15:56] No install folder configuration files found.
+
+
+[2025-07-01 20:39:23] Client version: no bootstrapper found
+[2025-07-01 20:39:23] Load failed: W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\steamapps\libraryfolders.vdf.
+[2025-07-01 20:39:23] Load failed: W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\config\libraryfolders.vdf.
+[2025-07-01 20:39:23] Steam library folders configuration will be reset.
+[2025-07-01 20:39:23] No install folder configuration files found.
+
+
+[2025-07-01 20:39:29] Client version: no bootstrapper found
+[2025-07-01 20:39:29] Load failed: W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\steamapps\libraryfolders.vdf.
+[2025-07-01 20:39:29] Load failed: W:\Programs\Steam\steamapps\common\GarrysMod\GMod-Server\steamapps\common\GarrysModDS\config\libraryfolders.vdf.
+[2025-07-01 20:39:29] Steam library folders configuration will be reset.
+[2025-07-01 20:39:29] No install folder configuration files found.

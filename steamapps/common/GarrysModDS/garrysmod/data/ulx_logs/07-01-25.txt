@@ -173,3 +173,56 @@
 [18:13:02] PavkaLakar suicided!
 [18:18:13] Dropped "Woowz11" from server<STEAM_0:0:158204257>
 [18:18:58] Dropped "PavkaLakar" from server<STEAM_0:0:210400220>
+
+
+
+[19:55:23] New map: gm_construct
+[19:57:17] Client "Woowz11" connected.
+[19:58:01] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 44 seconds).
+[20:01:36] Woowz11<STEAM_0:0:158204257> spawned NPC npc_tf2_ghost
+[20:02:31] Woowz11 suicided!
+[20:07:07] Woowz11: !menu
+[20:07:29] Woowz11 обращается: message
+[20:07:46] Woowz11 loadouted Themself
+[20:07:59] Woowz11 loadouted Themself
+[20:07:59] Woowz11: !loadout w
+
+
+
+[20:10:54] New map: gm_construct
+[20:11:05] Client "Woowz11" connected.
+[20:11:11] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 6 seconds).
+[20:11:22] Woowz11<STEAM_0:0:158204257> spawned NPC npc_tf2_ghost
+[20:12:42] Dropped "Woowz11" from server<STEAM_0:0:158204257>
+
+
+
+[20:15:56] New map: gm_construct
+[20:16:14] Client "Woowz11" connected.
+[20:16:21] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 7 seconds).
+[20:18:55] Woowz11<STEAM_0:0:158204257> spawned model models/props_borealis/mooring_cleat01.mdl
+[20:18:55] Woowz11<STEAM_0:0:158204257> spawned model models/props_borealis/mooring_cleat01.mdl
+[20:18:55] Woowz11<STEAM_0:0:158204257> spawned model models/props_borealis/mooring_cleat01.mdl
+[20:18:55] Woowz11<STEAM_0:0:158204257> spawned model models/props_borealis/mooring_cleat01.mdl
+[20:25:22] Dropped "Woowz11" from server<STEAM_0:0:158204257>
+[20:25:22] Client "Woowz11" connected.
+[20:25:29] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 7 seconds).
+[20:26:14] Dropped "Woowz11" from server<STEAM_0:0:158204257>
+[20:26:14] Client "Woowz11" connected.
+[20:26:21] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 7 seconds).
+[20:26:51] Dropped "Woowz11" from server<STEAM_0:0:158204257>
+[20:27:04] Client "Woowz11" connected.
+[20:27:11] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 7 seconds).
+[20:35:05] Dropped "Woowz11" from server<STEAM_0:0:158204257>
+[20:35:05] Client "Woowz11" connected.
+[20:35:12] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 7 seconds).
+[20:35:50] Dropped "Woowz11" from server<STEAM_0:0:158204257>
+[20:35:50] Client "Woowz11" connected.
+[20:35:57] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 7 seconds).
+[20:38:14] Woowz11: manhack_welder
+
+
+
+[20:39:29] New map: gm_construct
+[20:39:38] Client "Woowz11" connected.
+[20:39:44] Client "Woowz11" spawned in server <STEAM_0:0:158204257> (took 6 seconds).

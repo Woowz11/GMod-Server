@@ -1,4 +1,3 @@
-
 include( 'shared.lua' )
 include( 'player.lua' )
 include( 'npc.lua' )

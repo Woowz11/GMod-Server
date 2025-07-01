@@ -1,4 +1,3 @@
-
 --[[---------------------------------------------------------
 	Name: gamemode:OnPhysgunFreeze( weapon, phys, ent, player )
 	Desc: The physgun wants to freeze a prop

@@ -1,4 +1,3 @@
-
 EFFECT.Mat = Material( "effects/tool_tracer" )
 
 function EFFECT:Init( data )
