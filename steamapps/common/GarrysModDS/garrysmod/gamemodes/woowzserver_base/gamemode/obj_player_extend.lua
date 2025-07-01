@@ -1,4 +1,3 @@
-
 local meta = FindMetaTable( "Player" )
 if ( !meta ) then return end
 

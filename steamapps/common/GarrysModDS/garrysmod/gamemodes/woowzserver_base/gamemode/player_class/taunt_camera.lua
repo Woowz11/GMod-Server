@@ -1,4 +1,3 @@
-
 AddCSLuaFile()
 
 local m_pitch = GetConVar( "m_pitch" )

@@ -1,4 +1,3 @@
-
 --[[---------------------------------------------------------
    Name: gamemode:PlayerSpawnObject( ply )
    Desc: Called to ask whether player is allowed to spawn any objects

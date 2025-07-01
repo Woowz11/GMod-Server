@@ -1,4 +1,3 @@
-
 local meta = FindMetaTable( "Player" )
 
 -- Return if there's nothing to add on to

@@ -1,4 +1,3 @@
-
 surface.CreateFont( "GModWorldtip",
 {
 	font		= "Helvetica",

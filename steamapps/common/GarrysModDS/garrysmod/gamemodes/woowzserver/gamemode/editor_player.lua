@@ -1,4 +1,3 @@
-
 if ( SERVER ) then AddCSLuaFile() return end
 
 local default_animations = { "idle_all_01", "menu_walk" }

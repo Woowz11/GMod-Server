@@ -18,10 +18,8 @@ include( "editor_player.lua" )
 --
 DEFINE_BASECLASS( "gamemode_base" )
 
-GM.Name 	= "Sandbox"
-GM.Author 	= "TEAM GARRY"
-GM.Email 	= "teamgarry@garrysmod.com"
-GM.Website 	= "www.garrysmod.com"
+GM.Name 	= "WoowzServer"
+GM.Author 	= "Woowz11"
 
 --[[
  Note: This is so that in addons you can do stuff like

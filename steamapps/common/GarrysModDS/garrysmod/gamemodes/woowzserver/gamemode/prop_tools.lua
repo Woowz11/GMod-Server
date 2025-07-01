@@ -1,4 +1,3 @@
-
 --[[---------------------------------------------------------
    If the entity is colliding with something this function
    will make it non solid and call a timer to itself.

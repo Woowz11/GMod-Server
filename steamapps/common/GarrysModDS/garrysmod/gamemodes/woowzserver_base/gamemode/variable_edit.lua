@@ -1,4 +1,3 @@
-
 --
 -- Called when we've received a call from a client who wants to edit
 -- a particular entity.

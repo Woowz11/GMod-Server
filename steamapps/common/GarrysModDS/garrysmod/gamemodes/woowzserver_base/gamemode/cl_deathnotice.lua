@@ -1,4 +1,3 @@
-
 local hud_deathnotice_time = CreateConVar( "hud_deathnotice_time", "6", FCVAR_REPLICATED, "Amount of time to show death notice (kill feed) for" )
 local cl_drawhud = GetConVar( "cl_drawhud" )
 

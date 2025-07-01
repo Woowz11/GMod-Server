@@ -261,3 +261,39 @@
 [2025-07-01 16:52:37] [AppID 4000] Loaded workshop items in "w:\programs\steam\steamapps\common\garrysmod\gmod-server\steamapps\common\garrysmodds\steam_cache" (1 installed, 1 needed)
 [2025-07-01 16:52:37] [AppID 4000] GetDetails request 0x1 - batch (0-1 of 1) => not in cache, requesting from Steam
 [2025-07-01 16:52:37] [AppID 4000] GetDetails request 0x2 - batch (0-1 of 1) => not in cache, requesting from Steam
+
+
+[2025-07-01 16:58:29] Client version: no bootstrapper found
+[2025-07-01 16:58:29] [AppID 4000] Loaded workshop items in "w:\programs\steam\steamapps\common\garrysmod\gmod-server\steamapps\common\garrysmodds\steam_cache" (1 installed, 1 needed)
+[2025-07-01 16:58:29] [AppID 4000] GetDetails request 0x1 - batch (0-1 of 1) => not in cache, requesting from Steam
+[2025-07-01 16:58:29] [AppID 4000] GetDetails request 0x2 - batch (0-1 of 1) => not in cache, requesting from Steam
+
+
+[2025-07-01 17:02:50] Client version: no bootstrapper found
+[2025-07-01 17:02:50] [AppID 4000] Loaded workshop items in "w:\programs\steam\steamapps\common\garrysmod\gmod-server\steamapps\common\garrysmodds\steam_cache" (1 installed, 1 needed)
+[2025-07-01 17:02:50] [AppID 4000] GetDetails request 0x1 - batch (0-1 of 1) => not in cache, requesting from Steam
+[2025-07-01 17:02:50] [AppID 4000] GetDetails request 0x2 - batch (0-1 of 1) => not in cache, requesting from Steam
+[2025-07-01 17:02:51] [AppID 4000] Updating workshop item details failed with No Connection
+
+
+[2025-07-01 17:04:09] Client version: no bootstrapper found
+[2025-07-01 17:04:09] [AppID 4000] Loaded workshop items in "w:\programs\steam\steamapps\common\garrysmod\gmod-server\steamapps\common\garrysmodds\steam_cache" (1 installed, 1 needed)
+[2025-07-01 17:04:09] [AppID 4000] GetDetails request 0x1 - batch (0-1 of 1) => not in cache, requesting from Steam
+[2025-07-01 17:04:09] [AppID 4000] GetDetails request 0x2 - batch (0-1 of 1) => not in cache, requesting from Steam
+
+
+[2025-07-01 17:15:45] Client version: no bootstrapper found
+[2025-07-01 17:15:45] [AppID 4000] Loaded workshop items in "w:\programs\steam\steamapps\common\garrysmod\gmod-server\steamapps\common\garrysmodds\steam_cache" (1 installed, 1 needed)
+[2025-07-01 17:15:45] [AppID 4000] GetDetails request 0x1 - batch (0-1 of 1) => not in cache, requesting from Steam
+[2025-07-01 17:15:46] [AppID 4000] GetDetails request 0x2 - batch (0-1 of 1) => not in cache, requesting from Steam
+
+
+[2025-07-01 17:28:18] Client version: no bootstrapper found
+[2025-07-01 17:28:18] [AppID 4000] Workshop depot not defined, using AppID itself
+[2025-07-01 17:28:18] [AppID 4000] Loaded workshop items in "w:\programs\steam\steamapps\common\garrysmod\gmod-server\steamapps\common\garrysmodds\steamapps\workshop" (0 installed, 0 needed)
+
+
+[2025-07-01 17:40:52] Client version: no bootstrapper found
+[2025-07-01 17:40:52] [AppID 4000] Loaded workshop items in "w:\programs\steam\steamapps\common\garrysmod\gmod-server\steamapps\common\garrysmodds\steam_cache" (1 installed, 1 needed)
+[2025-07-01 17:40:52] [AppID 4000] GetDetails request 0x1 - batch (0-1 of 1) => not in cache, requesting from Steam
+[2025-07-01 17:40:52] [AppID 4000] GetDetails request 0x2 - batch (0-1 of 1) => not in cache, requesting from Steam

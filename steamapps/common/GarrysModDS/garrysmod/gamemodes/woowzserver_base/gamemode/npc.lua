@@ -1,4 +1,3 @@
-
 -- Backwards compatibility with addons
 util.AddNetworkString( "PlayerKilledNPC" )
 util.AddNetworkString( "NPCKilledNPC" )

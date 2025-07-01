@@ -1,4 +1,3 @@
-
 --[[---------------------------------------------------------
    Name: gamemode:GravGunPunt()
    Desc: We're about to punt an entity (primary fire).

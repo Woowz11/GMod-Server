@@ -1,4 +1,3 @@
-
 include( "prop_tools.lua" )
 
 -- A little hacky function to help prevent spawning props partially inside walls
