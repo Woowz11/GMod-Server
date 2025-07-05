@@ -1,0 +1,6 @@
+UnlitGeneric
+{
+	$baseTexture "skybox/cavediver_dreamrt"
+	$ignorez "1"
+	$nofog "1"
+}
