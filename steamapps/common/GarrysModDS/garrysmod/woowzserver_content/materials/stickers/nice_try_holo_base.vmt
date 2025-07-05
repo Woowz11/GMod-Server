@@ -1,0 +1,17 @@
+"vertexlitgeneric"
+{
+	"$basetexture"	"stickers/nice_try_holo_base"
+     //"$bumpmap" 	"stickers/nice_try_holo_base_n"
+     "$alphatest"	"1"
+     "$decal"		"1"
+
+	"$envmap"		"env_cubemap"
+	"$envmaptint"		"[ 0.000000 ]"
+
+	"$phong"		"1"
+	"$phongexponent"		"1.000000"
+	"$phongfresnelranges"		"[ 0.200000 0.500000 1.000000 ]"
+	"$phongalbedotint"		"0.550000"
+	"$phongboost"		"1"
+	"$phongalbedoboost"		"10"
+}

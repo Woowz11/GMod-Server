@@ -668,3 +668,53 @@
 [2025-07-01 23:46:30] Client version: no bootstrapper found
 [2025-07-01 23:46:30] Initializing System Manager
 [2025-07-01 23:46:30] Skipping CSystemManager Init because we are in a game process
+
+
+[2025-07-05 15:43:35] Client version: no bootstrapper found
+[2025-07-05 15:43:35] Initializing System Manager
+[2025-07-05 15:43:35] Skipping CSystemManager Init because we are in a game process
+
+
+[2025-07-05 15:45:25] Client version: no bootstrapper found
+[2025-07-05 15:45:25] Initializing System Manager
+[2025-07-05 15:45:25] Skipping CSystemManager Init because we are in a game process
+
+
+[2025-07-05 15:55:59] Client version: no bootstrapper found
+[2025-07-05 15:55:59] Initializing System Manager
+[2025-07-05 15:55:59] Skipping CSystemManager Init because we are in a game process
+
+
+[2025-07-05 15:56:06] Client version: no bootstrapper found
+[2025-07-05 15:56:06] Initializing System Manager
+[2025-07-05 15:56:06] Skipping CSystemManager Init because we are in a game process
+
+
+[2025-07-05 15:57:14] Client version: no bootstrapper found
+[2025-07-05 15:57:14] Initializing System Manager
+[2025-07-05 15:57:14] Skipping CSystemManager Init because we are in a game process
+
+
+[2025-07-05 15:57:20] Client version: no bootstrapper found
+[2025-07-05 15:57:20] Initializing System Manager
+[2025-07-05 15:57:20] Skipping CSystemManager Init because we are in a game process
+
+
+[2025-07-05 15:59:15] Client version: no bootstrapper found
+[2025-07-05 15:59:15] Initializing System Manager
+[2025-07-05 15:59:15] Skipping CSystemManager Init because we are in a game process
+
+
+[2025-07-05 15:59:22] Client version: no bootstrapper found
+[2025-07-05 15:59:22] Initializing System Manager
+[2025-07-05 15:59:22] Skipping CSystemManager Init because we are in a game process
+
+
+[2025-07-05 17:08:14] Client version: no bootstrapper found
+[2025-07-05 17:08:14] Initializing System Manager
+[2025-07-05 17:08:14] Skipping CSystemManager Init because we are in a game process
+
+
+[2025-07-05 17:10:44] Client version: no bootstrapper found
+[2025-07-05 17:10:44] Initializing System Manager
+[2025-07-05 17:10:44] Skipping CSystemManager Init because we are in a game process

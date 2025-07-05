@@ -53,11 +53,11 @@
 }
 "operator"	
 {
-	"can_target"	"!%admin"
 	"allow"	
 	{
 		"ulx seeasay"
 	}
+	"can_target"	"!%admin"
 	"inherit_from"	"user"
 }
 "user"	
@@ -82,7 +82,6 @@
 }
 "admin"	
 {
-	"can_target"	"!%superadmin"
 	"allow"	
 	{
 		"ulx armor"
@@ -170,6 +169,8 @@
 		"ulx unsilence"
 		"ulx unsin"
 		"ulx veto"
+		"ulx vextinguish"
+		"ulx vextinguishall"
 		"ulx vote"
 		"ulx voteban"
 		"ulx votebanminvotes"
@@ -187,9 +188,11 @@
 		"ulx votemapsuccessratio"
 		"ulx votemapvetotime"
 		"ulx votemapwaittime"
+		"ulx vstartfire"
 		"ulx walkspeed"
 		"ulx welcomemessage"
 		"ulx whip"
 	}
+	"can_target"	"!%superadmin"
 	"inherit_from"	"operator"
 }
