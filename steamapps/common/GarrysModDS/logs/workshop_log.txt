@@ -492,3 +492,23 @@
 [2025-07-05 17:10:17] [AppID 4000] Download item 3511283606 result : OK
 [2025-07-05 17:10:17] [AppID 4000] Finished Workshop download job : No Error
 [2025-07-05 17:10:17] [AppID 4000] Updating workshop item details failed with Access Denied
+
+
+[2025-07-10 19:47:47] Client version: no bootstrapper found
+[2025-07-10 19:47:47] [AppID 4000] Loaded workshop items in "w:\programs\steam\steamapps\common\garrysmod\gmod-server\steamapps\common\garrysmodds\steam_cache" (1 installed, 1 needed)
+[2025-07-10 19:47:47] [AppID 4000] GetDetails request 0x1 - batch (0-1 of 1) => not in cache, requesting from Steam
+[2025-07-10 19:47:47] [AppID 4000] GetDetails request 0x2 - batch (0-1 of 1) => not in cache, requesting from Steam
+[2025-07-10 19:47:48] [AppID 4000] Updating workshop item details failed with Access Denied
+
+
+[2025-07-10 19:59:19] Client version: no bootstrapper found
+[2025-07-10 19:59:19] [AppID 4000] Loaded workshop items in "w:\programs\steam\steamapps\common\garrysmod\gmod-server\steamapps\common\garrysmodds\steam_cache" (1 installed, 1 needed)
+[2025-07-10 19:59:19] [AppID 4000] GetDetails request 0x1 - batch (0-1 of 1) => not in cache, requesting from Steam
+[2025-07-10 19:59:20] [AppID 4000] GetDetails request 0x2 - batch (0-1 of 1) => not in cache, requesting from Steam
+[2025-07-10 19:59:20] [AppID 4000] Download item 3511283606 requested by app
+[2025-07-10 19:59:20] [AppID 4000] Starting Workshop download job (requested item 3511283606 )
+[2025-07-10 19:59:21] [AppID 4000] Detected workshop change (latest from server) : changed cached item 3511283606, new manifest 7585485132349761829
+[2025-07-10 19:59:21] [AppID 4000] Workshop update job started while app is running, commit : yes
+[2025-07-10 19:59:49] [AppID 4000] Download item 3511283606 result : OK
+[2025-07-10 19:59:49] [AppID 4000] Finished Workshop download job : No Error
+[2025-07-10 19:59:50] [AppID 4000] Updating workshop item details failed with Access Denied

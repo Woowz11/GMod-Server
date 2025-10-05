@@ -304,3 +304,11 @@
 
 
 [2025-07-05 17:10:18] Client version: no bootstrapper found
+
+
+[2025-07-10 19:47:52] Client version: no bootstrapper found
+[2025-07-10 19:47:52] WebUITransport: Shutting down
+
+
+[2025-07-10 19:59:50] Client version: no bootstrapper found
+[2025-07-10 19:59:50] WebUITransport: Shutting down
